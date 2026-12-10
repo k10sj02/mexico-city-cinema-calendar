@@ -8,957 +8,8 @@ X-WR-TIMEZONE:America/Mexico_City
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:51255bdfb2aaad761dca67c8c2e79725@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T170000
-SUMMARY:🎬 El sentido de la vida / Soudain | Cinematógrafo del Chopo
-LOCATION:Dr. Enrique González Martínez 10\, Santa María la Ribera\, Cuau
- htémoc\, CDMX
-DESCRIPTION:Zona: Santa María la Ribera\nFuente: https://www.filmoteca.una
- m.mx/exhibiciones/80-muestra-internacional-de-cine-cineteca-nacional/el-se
- ntido-de-la-vida-soudain/
-URL:https://www.filmoteca.unam.mx/exhibiciones/80-muestra-internacional-de-
- cine-cineteca-nacional/el-sentido-de-la-vida-soudain/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:503cb7d922ae87bce55a9d2f6eee4117@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T170000
-SUMMARY:🎬 Ceniza en la boca | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52929&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52929&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:ad3f82a59e57a72b1f979b9b6f4e54fe@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T170000
-SUMMARY:🎬 Las hijas del viento | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56274&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56274&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:a0b971ae16989bedde0f7552395aad71@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T170000
-SUMMARY:🎬 Los Doors | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56275&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56275&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:0941fee8def85059c5b49342a0ba3a89@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T171000
-SUMMARY:🎬 Mi amigo el sol | Cineteca Nacional Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17671&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17671&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:ff6452342f2d3d452d18c794e3ef4a86@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T171000
-SUMMARY:🎬 Doce lunas | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56276&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56276&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:2c7e1e2b7c766c52d2e9aa85a869bf11@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T171500
-SUMMARY:🎬 MINOTAURO | Cinemanía Loreto
-LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
- /minotauro
-URL:https://www.passline.com/sitio-evento/minotauro
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:c9af46e4eeaa11a7e158ed38021375f2@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T171500
-SUMMARY:🎬 Minotauro | Cinemanía Loreto
-LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: San Ángel\nRemoved from source schedule.\nFuente: https:
- //www.passline.com/sitio-evento/minotauro
-URL:https://www.passline.com/sitio-evento/minotauro
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:291b7cb54d6f9dc07798b002345e7354@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T172000
-SUMMARY:🎬 Hasta un momento más tarde | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56290&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56290&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:c72c737e15c81432fecdfe6fac7c5c4c@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T173000
-SUMMARY:🎬 NAZA | Cine Tonalá
-LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
-DESCRIPTION:Zona: Roma Sur\nRemoved from source schedule.\nRemoved from sou
- rce schedule.\nRemoved from source schedule.\nRemoved from source schedule
- .\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved f
- rom source schedule.\nRemoved from source schedule.\nRemoved from source s
- chedule.\nRemoved from source schedule.\nRemoved from source schedule.\nFu
- ente: https://cinetonalaromasur.ordenaboletos.com.mx/cine/naza-2193
-URL:https://cinetonalaromasur.ordenaboletos.com.mx/cine/naza-2193
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:aca1c45ec87895897af58b7537217d99@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T173000
-SUMMARY:🎬 Naza | Cine Tonalá
-LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
-DESCRIPTION:Zona: Roma Sur\nFuente: https://cinetonalaromasur.ordenaboletos
- .com.mx/cine/naza-2193
-URL:https://cinetonalaromasur.ordenaboletos.com.mx/cine/naza-2193
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:ff66e2312b93ee2b2f29a4bc4002774f@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T173000
-SUMMARY:🎬 Minotauro | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52930&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52930&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:d04d99e063db3c7dac21a068a648a5d9@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T173000
-SUMMARY:🎬 ¡Behemoth! Una vida en piezas | Cineteca Nacional de las Arte
- s
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56277&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56277&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:092f3fd5b49e74869888fd07e28c2902@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T173500
-SUMMARY:🎬 Light Pillar | Cineteca Nacional Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17721&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17721&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:b0384b74d1be5d81ec9bc8bb08890ee1@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T174000
-SUMMARY:🎬 Wildwood: El Bosque Salvaje DOB | Cineteca Nacional de las Art
- es
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56278&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56278&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:b73da769dd5f70a1f87711941e185d14@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T174500
-SUMMARY:🎬 Ciudad de muertos | Cinemanía Loreto
-LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
- /ciudad-de-muertos
-URL:https://www.passline.com/sitio-evento/ciudad-de-muertos
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:52ac0157ad786a03ab89b159e1a0196b@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T174500
-SUMMARY:🎬 Hombres íntegros | Cineteca Nacional Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17667&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17667&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:4cdf84efad6bb4adb3823cd6a54a0d7e@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T175000
-SUMMARY:🎬 El circo SUB | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56279&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56279&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:72089e18dbce4d135213eafc0dd84de0@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T180000
-SUMMARY:🎬 Los sueños que compartimos | Cinemanía Loreto
-LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
- /los-suenos-que-compartimos
-URL:https://www.passline.com/sitio-evento/los-suenos-que-compartimos
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:5400aa207143370063e3759ef0a6f275@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T180000
-SUMMARY:🎬 Diplo en el reino de los dibujos perdidos | Cineteca Nacional 
- Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17680&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17680&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:af8b385287b6d9566c8215d22cd4489d@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T180000
-SUMMARY:🎬 Tierra de mi padre | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52938&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52938&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:d39f037a31a00ec3305408b27e831376@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T180000
-SUMMARY:🎬 Wildwood: El Bosque Salvaje SUB | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52931&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52931&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:39322affb4cd118be262410be46375d4@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T180000
-SUMMARY:🎬 Mi amigo el sol | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56280&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56280&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:82f271df5f0891e2f35b33ef73d5add9@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T181000
-SUMMARY:🎬 Caballo salvaje nueve | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56281&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56281&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:75f08851aa0d9b696805735f7a474928@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T181500
-SUMMARY:🎬 Marcos. Otro mundo es posible | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52917&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52917&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:2d11d57c200c116fe114cab323046a0e@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T181500
-SUMMARY:🎬 ¡Lumière! La aventura comienza | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52916&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52916&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:d2f2c9b164d8d449f3b6935bd78bb0c7@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T182000
-SUMMARY:🎬 Diplo en el reino de los dibujos perdidos | Cineteca Nacional 
- de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56262&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56262&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:54ce58af339d432a82ff8d12735dead8@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T183000
-SUMMARY:🎬 El deshielo | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56293&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56293&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:29a5e1608e2650cc91b5e7125be37566@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T183000
-SUMMARY:🎬 Light Pillar / Han ye deng zhu | Sala Julio Bracho · UNAM
-LOCATION:Centro Cultural Universitario\, Insurgentes Sur 3000\, Coyoacán\,
-  CDMX
-DESCRIPTION:Zona: Ciudad Universitaria\nFuente: https://www.filmoteca.unam.
- mx/exhibiciones/80-muestra-internacional-de-cine-cineteca-nacional/light-p
- illar-han-ye-deng-zhu/
-URL:https://www.filmoteca.unam.mx/exhibiciones/80-muestra-internacional-de-
- cine-cineteca-nacional/light-pillar-han-ye-deng-zhu/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:eff52a0650b445a8dabb02fbd97cf6be@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T184000
-SUMMARY:🎬 ¡Behemoth! Una vida en piezas | Cineteca Nacional Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17750&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17750&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:4acc1d59ea0fc7975466c7b4e2aca506@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T184000
-SUMMARY:🎬 Mi vecino Totoro DOB | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56282&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56282&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:9b4d840b78a727a29be326be3f8e4998@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T184500
-SUMMARY:🎬 El circo SUB | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52915&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52915&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:eddda3f039c70025b4fa95c776634ad2@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T184500
-SUMMARY:🎬 Frío metal | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52918&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52918&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:28c795bf387fca1c9d0fa464af6e11d9@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T185000
-SUMMARY:🎬 Wildwood: El Bosque Salvaje SUB | Cineteca Nacional Chapultepe
- c
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17684&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17684&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:5b468e72d51b28154f821ec7be3cebfa@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T185000
-SUMMARY:🎬 Las hijas del viento | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56296&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56296&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:4700afab93b35aaab6737ff31e810013@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T190000
-SUMMARY:🎬 Minotauro | Cineteca Nacional Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17664&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17664&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:8af44aeeeb42a772f81205838e9f6012@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T190000
-SUMMARY:🎬 Convivir | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52903&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52903&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:d9f9ceeaf157091d52dff53d8d80d0a0@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T191000
-SUMMARY:🎬 Boca vieja | Cineteca Nacional Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17672&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17672&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:00d09fca77044a2ae3008cdead9bb1b8@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T191000
-SUMMARY:🎬 Doce lunas | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56283&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56283&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:7a297d82fb5b6c9abe670e051a62bd85@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T192000
-SUMMARY:🎬 Hasta un momento más tarde | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56289&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56289&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:49ad8cfdbb51336d49c296155a6fc64c@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T193000
-SUMMARY:🎬 El deshielo | Cineteca Nacional Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17722&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17722&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:dd0093bcdb95f6332c15dc3b0dfcff22@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T193000
-SUMMARY:🎬 El circo SUB | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56284&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56284&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:8b5f98fcf558cc58d048e8c4cc6f863c@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T194000
-SUMMARY:🎬 Hombres íntegros | Cineteca Nacional Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17668&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17668&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:38aa2533ed39f501af13cd0311c71628@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T194000
-SUMMARY:🎬 Mi amigo el sol | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56285&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56285&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:6742cf05e19d05821913d82b1b098ed8@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T195000
-SUMMARY:🎬 Los Doors | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56286&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56286&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:c52468101f188cd5caa6033c7c333c7d@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T200000
-SUMMARY:🎬 Mi vecino Totoro SUB | Cineteca Nacional Chapultepec
-LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
-DESCRIPTION:Zona: Chapultepec\nRemoved from source schedule.\nFuente: https
- ://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=
- 001&txtSessionId=17681&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=001&txtSessionId=17681&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:b0d7aecb6ac549251695af9656bfe0d7@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T200000
-SUMMARY:🎬 ¿A dónde vamos\, coyote? | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52936&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52936&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:4f26e96ca25a6b2275aac0b0c5454f83@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T200000
-SUMMARY:🎬 ¡Behemoth! Una vida en piezas | Cineteca Nacional de las Arte
- s
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56287&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56287&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:f30f0ac5fc58949feb6d388fb061290c@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T203000
-SUMMARY:🎬 Con Hassan en Gaza | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52925&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52925&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:6d1676afd02ee4df0ca7e42f96f64139@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T203000
-SUMMARY:🎬 El sol sale para todos | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52909&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52909&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:4ae8df150afaeeca3b7e3bb1c61402a8@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T203000
-SUMMARY:🎬 Minotauro | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52905&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52905&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:e99a5d50e239a9f9167cfee6e57651a7@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T203000
-SUMMARY:🎬 Las hijas del viento | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56295&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56295&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:cd0718264d6dce4ad791f54112a4ab79@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T203000
-SUMMARY:🎬 Wildwood: El Bosque Salvaje SUB | Cineteca Nacional de las Art
- es
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56288&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56288&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:b513dc2fc66338087e945e0f2f330f63@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T204000
-SUMMARY:🎬 Caballo salvaje nueve | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56272&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56272&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:dbf1988bfa478fc330dc2233ba6e3d43@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T204500
-SUMMARY:🎬 Salvación | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nRemoved from source schedule.\nFuente: https://rbvf
- cn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txt
- SessionId=52906&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52906&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:a21d2ddc52210f7fffdaa5b5c031ec59@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T205000
-SUMMARY:🎬 Mi vecino Totoro SUB | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nRemoved from source schedule.\nFuente: https:
- //rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=0
- 02&txtSessionId=56273&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56273&visLang=1
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:d570daa642f5e9868ffbe78848e17e9c@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T210000
-SUMMARY:🎬 LA PSICÓPATA [ VICTORIAN PSYCHO ] | Cine Tonalá
-LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
-DESCRIPTION:Zona: Roma Sur\nFuente: https://cinetonalaromasur.ordenaboletos
- .com.mx/cine/la-psicopata-victorian-psycho-1000000013
-URL:https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-psicopata-victor
- ian-psycho-1000000013
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:90eb8ec785105aa6b1d026025692a85a@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T210000
-SUMMARY:🎬 El evangelio de la revolución | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
- ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52913&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52913&visLang=1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:0296fa585a07210d3b0a794fed22e9f3@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T210000
-SUMMARY:🎬 La pequeña hermana | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
- ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52912&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52912&visLang=1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:ca86a5b8c92de023d415b22c94832fec@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T210000
-SUMMARY:🎬 Marcos. Otro mundo es posible | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
- ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52911&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52911&visLang=1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:958d0c642771307320cf6739f4b54da8@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T210000
-SUMMARY:🎬 Naza | Cineteca Nacional México
-LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
-DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
- ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52910&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=003&txtSessionId=52910&visLang=1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
-UID:170c5c6e9827861b4b364eca77cb2794@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
-DTSTART;TZID=America/Mexico_City:20261209T210000
-SUMMARY:🎬 Light Pillar | Cineteca Nacional de las Artes
-LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
- X
-DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
- icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56291&visLang=1
-URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
- emacode=002&txtSessionId=56291&visLang=1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
-END:VEVENT
-BEGIN:VEVENT
 UID:4c93768fc7c9020dfc33bdde86087cc9@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T170000
 SUMMARY:🎬 Ceniza en la boca | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -972,7 +23,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:2676ea14851e4f29e3918fe59e3d44dd@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T170000
 SUMMARY:🎬 Las hijas del viento | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -987,7 +38,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:092a96fa7cbbd02ad02db9ee93c571d6@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T170000
 SUMMARY:🎬 Los Doors | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1002,7 +53,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:e70ab123a2e933f4d2eb3473de5e7d8b@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T171000
 SUMMARY:🎬 Mi amigo el sol | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1017,7 +68,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:3dc4f42b90b868425848e696df359c63@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T171000
 SUMMARY:🎬 Doce lunas | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1031,8 +82,21 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:b4f4b3831b25898103e5e09d41fe51ff@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261210T171500
+SUMMARY:🎬 Ciudad de muertos | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /ciudad-de-muertos
+URL:https://www.passline.com/sitio-evento/ciudad-de-muertos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:7c77847cf74468efac4d46dcd7dec8e0@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T172000
 SUMMARY:🎬 Hasta un momento más tarde | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1047,7 +111,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:1a9ba1f0fdcdcde1fef364f452cb0a63@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T173000
 SUMMARY:🎬 FRAGMENTOS DEL OLVIDO | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -1061,7 +125,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:fa508bfed7b92861177440b16fb11247@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T173000
 SUMMARY:🎬 Minotauro | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1075,7 +139,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:cd5363d6eb29e54e0445fa251385446e@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T173000
 SUMMARY:🎬 ¡Behemoth! Una vida en piezas | Cineteca Nacional de las Arte
  s
@@ -1091,7 +155,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:c9d439f6fbeb0f899aa8d68fcd9beb36@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T173500
 SUMMARY:🎬 Light Pillar | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1106,7 +170,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:e8cfc267be686e4787a34963876bb3f2@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T174000
 SUMMARY:🎬 Wildwood: El Bosque Salvaje DOB | Cineteca Nacional de las Art
  es
@@ -1122,7 +186,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:3010dd97759318fde15ffa1844aab3dc@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T174500
 SUMMARY:🎬 Hombres íntegros | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1137,7 +201,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:0dd7fdbe08ad40bb8c36efc655693697@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T175000
 SUMMARY:🎬 El circo SUB | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1151,8 +215,21 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:a45d1e205c72e8a1f5f1e8e4a8f691c0@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261210T180000
+SUMMARY:🎬 Àvia\, el jardín de la memoria | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /avia-el-jardin-de-la-memoria
+URL:https://www.passline.com/sitio-evento/avia-el-jardin-de-la-memoria
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:cd152ad6206e2bc2f17f0752ca422ffe@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T180000
 SUMMARY:🎬 Diplo en el reino de los dibujos perdidos | Cineteca Nacional 
  Chapultepec
@@ -1168,7 +245,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:7318618f428e65f40d60130fb6309781@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T180000
 SUMMARY:🎬 Los años heridos | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1183,7 +260,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:8b7df913fa6d3deb46965af8624a6ad4@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T180000
 SUMMARY:🎬 Punto de fuga | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1197,7 +274,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:f778f72746d873a1aed87534f7a9d458@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T180000
 SUMMARY:🎬 Tierra de mi padre | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1211,7 +288,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:265a761b157aec3c6b0ec98e9a26f9ad@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T180000
 SUMMARY:🎬 Wildwood: El Bosque Salvaje SUB | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1225,7 +302,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:a72ab2ea9a17de45127a33682d0ad60b@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T180000
 SUMMARY:🎬 Mi amigo el sol | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1240,7 +317,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:e93d20d27e0b85e1a7c13f71fd8ee76f@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T181000
 SUMMARY:🎬 Caballo salvaje nueve | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1255,7 +332,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:236d4e415fd40cfcadff5c22ae94fc86@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T181500
 SUMMARY:🎬 El circo SUB | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1270,7 +347,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:2a728425972263edc23cd97cbe193c0b@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T181500
 SUMMARY:🎬 Marcos. Otro mundo es posible | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1284,7 +361,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:da002e4ac31d3ff1524045e371efda0a@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T181500
 SUMMARY:🎬 ¡Lumière! La aventura comienza | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1298,7 +375,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:8a842d6af8d6727578e8a7684121df03@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T182000
 SUMMARY:🎬 Diplo en el reino de los dibujos perdidos | Cineteca Nacional 
  de las Artes
@@ -1314,7 +391,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:ccf095da40fa66c5b15785637f040d88@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T183000
 SUMMARY:🎬 Li Cham | Albergue del Arte
 LOCATION:Alberto Zamora N°32\, Col. Villa Coyoacán\, Alcaldía Coyoacán\
@@ -1328,7 +405,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:7e922647ac03686a7de1f5ca30ad9fa6@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T183000
 SUMMARY:🎬 Light Pillar / Han ye deng zhu | Cinematógrafo del Chopo
 LOCATION:Dr. Enrique González Martínez 10\, Santa María la Ribera\, Cuau
@@ -1344,7 +421,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:a571a1b5ec8c29d045a1c878fe9a7fa7@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T183000
 SUMMARY:🎬 El deshielo | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1359,7 +436,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:09f298496e7c6cb3c9d0fd5e943362a6@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T183000
 SUMMARY:🎬 Hasta un momento más tarde | Sala Carlos Monsiváis · UNAM
 LOCATION:Centro Cultural Universitario\, Insurgentes Sur 3000\, Coyoacán\,
@@ -1375,14 +452,15 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:f1438d8256a7325b873703b050ca2bf8@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T183000
 SUMMARY:🎬 Hasta un momento más tarde | Sala Carlos Monsiváis · UNAM
 LOCATION:Centro Cultural Universitario\, Insurgentes Sur 3000\, Coyoacán\,
   CDMX
 DESCRIPTION:Zona: Ciudad Universitaria\nRemoved from source schedule.\nRemo
- ved from source schedule.\nFuente: https://www.filmoteca.unam.mx/exhibicio
- nes/cineastas-mexicanos-contemporaneos/hasta-un-momento-mas-tarde/
+ ved from source schedule.\nRemoved from source schedule.\nFuente: https://
+ www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/hast
+ a-un-momento-mas-tarde/
 URL:https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contempo
  raneos/hasta-un-momento-mas-tarde/
 STATUS:CANCELLED
@@ -1391,14 +469,14 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:ae2d27c116dbf6e8d880a09411a72ec2@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T183000
 SUMMARY:🎬 NAZA | Sala José Revueltas · UNAM
 LOCATION:Centro Cultural Universitario\, Insurgentes Sur 3000\, Coyoacán\,
   CDMX
 DESCRIPTION:Zona: Ciudad Universitaria\nRemoved from source schedule.\nRemo
- ved from source schedule.\nFuente: https://www.filmoteca.unam.mx/exhibicio
- nes/estrenos/naza/
+ ved from source schedule.\nRemoved from source schedule.\nFuente: https://
+ www.filmoteca.unam.mx/exhibiciones/estrenos/naza/
 URL:https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/
 STATUS:CANCELLED
 TRANSP:TRANSPARENT
@@ -1406,7 +484,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:163ae488fe2244c3b39e7c5de6644581@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T183000
 SUMMARY:🎬 Naza | Sala José Revueltas · UNAM
 LOCATION:Centro Cultural Universitario\, Insurgentes Sur 3000\, Coyoacán\,
@@ -1420,7 +498,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:e1714275905f71c6822ec16f91080cac@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T183000
 SUMMARY:🎬 El deshielo | Sala Julio Bracho · UNAM
 LOCATION:Centro Cultural Universitario\, Insurgentes Sur 3000\, Coyoacán\,
@@ -1436,14 +514,15 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:a261ad2a80757a6c1b7ab4a76ad6d569@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T183000
 SUMMARY:🎬 El deshielo | Sala Julio Bracho · UNAM
 LOCATION:Centro Cultural Universitario\, Insurgentes Sur 3000\, Coyoacán\,
   CDMX
 DESCRIPTION:Zona: Ciudad Universitaria\nRemoved from source schedule.\nRemo
- ved from source schedule.\nFuente: https://www.filmoteca.unam.mx/exhibicio
- nes/80-muestra-internacional-de-cine-cineteca-nacional/el-deshielo/
+ ved from source schedule.\nRemoved from source schedule.\nFuente: https://
+ www.filmoteca.unam.mx/exhibiciones/80-muestra-internacional-de-cine-cinete
+ ca-nacional/el-deshielo/
 URL:https://www.filmoteca.unam.mx/exhibiciones/80-muestra-internacional-de-
  cine-cineteca-nacional/el-deshielo/
 STATUS:CANCELLED
@@ -1452,7 +531,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:a49c6519fb587e8bde59f6ac05afc654@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T184000
 SUMMARY:🎬 ¡Behemoth! Una vida en piezas | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1467,7 +546,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:cda6c4e3e4bae6a296f65bb44e9b82ae@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T184000
 SUMMARY:🎬 Mi vecino Totoro DOB | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1482,7 +561,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:e7a588424bb6f53e1635836d7a313baf@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T184500
 SUMMARY:🎬 El circo SUB | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1496,7 +575,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:d0aad866e4ce6fd2b4382d6d01e25533@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T184500
 SUMMARY:🎬 Frío metal | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1510,7 +589,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:934c829331c5e322a4e405b59f2b9139@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T185000
 SUMMARY:🎬 Wildwood: El Bosque Salvaje SUB | Cineteca Nacional Chapultepe
  c
@@ -1526,7 +605,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:24a6aa2e4a4bcbea5a06ab74bc09e6cc@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T185000
 SUMMARY:🎬 Las hijas del viento | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1541,7 +620,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:8f47d1d7ad7f9a7de1550582f6e36ac4@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T190000
 SUMMARY:🎬 Asfixia | Cineclub Salón rojo
 LOCATION:República de Cuba $43\, Centro Histórico de la CDMX\, Alcaldía 
@@ -1555,7 +634,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:ada5e2e24bb2b0c217711581a244d237@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T190000
 SUMMARY:🎬 Minotauro | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1570,7 +649,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:07c92a755fd462b3de573970e4e02cd4@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T190000
 SUMMARY:🎬 Convivir | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1584,7 +663,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:7f891f0183db1ebd2e30c85e889c1aaf@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T190000
 SUMMARY:🎬 Mi vecino Totoro SUB | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1598,7 +677,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:3ca5600a0d0ebe3f233761b07213c6f6@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T191000
 SUMMARY:🎬 Boca vieja | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1613,7 +692,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:103e7d5f3b0e622afa266c6946f2d4b9@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T191000
 SUMMARY:🎬 Doce lunas | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1627,8 +706,21 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:b8d458f207244de0d924afd004792682@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261210T191500
+SUMMARY:🎬 Minotauro | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /minotauro
+URL:https://www.passline.com/sitio-evento/minotauro
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:0cfdf9ad06cd6fa77c949f00334c0a5b@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T192000
 SUMMARY:🎬 Hasta un momento más tarde | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1643,7 +735,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:85aaac9b96d85e1d475869ba50add287@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T193000
 SUMMARY:🎬 PUEDES VERLO TODO | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -1657,7 +749,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:72d1f21d308336b2f9e97ce3f1a11f27@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T193000
 SUMMARY:🎬 El deshielo | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1672,7 +764,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:b36eb644bbc20f0179f1197cbf1be1f7@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T193000
 SUMMARY:🎬 El circo SUB | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1687,7 +779,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:4e1fed0d95083a30d38843b174faee9d@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T194000
 SUMMARY:🎬 Hombres íntegros | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1702,7 +794,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:fc4193246d5aeba4df611f39cb028f62@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T194000
 SUMMARY:🎬 Mi amigo el sol | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1716,8 +808,21 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:1e698165181e42f0b0d65fdf1e8c9bf3@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261210T194500
+SUMMARY:🎬 RAY GUNN | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /ray-gunn
+URL:https://www.passline.com/sitio-evento/ray-gunn
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:3b4ee10ed7a98b7e81ee31f19846dfc7@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T195000
 SUMMARY:🎬 El circo SUB | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1732,7 +837,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:2d07e32c38af469f24ea0548c042677e@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T195000
 SUMMARY:🎬 Los Doors | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1746,8 +851,21 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:0e9d0d1ef9956e21a0dca9bea825fee0@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261210T200000
+SUMMARY:🎬 LA ETERNA ADOLESCENTE | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /la-eterna-adolescente
+URL:https://www.passline.com/sitio-evento/la-eterna-adolescente
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:afcb29ddfce4a2a3f85578f07461ce23@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T200000
 SUMMARY:🎬 Mi vecino Totoro SUB | Cineteca Nacional Chapultepec
 LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
@@ -1762,7 +880,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:c07e53cfc2319ee8d12e236621593848@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T200000
 SUMMARY:🎬 ¿A dónde vamos\, coyote? | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1776,7 +894,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:5eb1d60de9dedf20e33263c12f2e7fd8@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T200000
 SUMMARY:🎬 ¡Behemoth! Una vida en piezas | Cineteca Nacional de las Arte
  s
@@ -1792,7 +910,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:84e83599df754a9a728957b908eff5a6@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T203000
 SUMMARY:🎬 Con Hassan en Gaza | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1806,7 +924,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:ae1f9682bfe11447f284071b12b7a574@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T203000
 SUMMARY:🎬 El sol sale para todos | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1820,7 +938,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:51895e569b9f6ab9932d7a9fbf48ab94@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T203000
 SUMMARY:🎬 Minotauro | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1834,7 +952,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:5f4d7371f2b9d95583d8d367f53a3e3a@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T203000
 SUMMARY:🎬 Las hijas del viento | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1849,7 +967,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:890e7a8e0f446efd1e1693a3308c9a22@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T203000
 SUMMARY:🎬 Wildwood: El Bosque Salvaje SUB | Cineteca Nacional de las Art
  es
@@ -1865,7 +983,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:cc91e2445df33a030fdf636c2dd28fa3@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T204000
 SUMMARY:🎬 Caballo salvaje nueve | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1880,7 +998,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:cb0392cae782fbd6f6a2f20eeecce6f7@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T204500
 SUMMARY:🎬 Salvación | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1894,7 +1012,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:a663efdb329b6e4caa870c7aa0838b89@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T205000
 SUMMARY:🎬 Mi vecino Totoro SUB | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1909,7 +1027,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:f8332d2604176c89d73188c5a7b744ef@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T210000
 SUMMARY:🎬 Ceniza en la boca | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1923,7 +1041,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:e2e54b6b96dab9b81815815032723ad6@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T210000
 SUMMARY:🎬 El evangelio de la revolución | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1937,7 +1055,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:724489f91361dda11f181513e72aef99@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T210000
 SUMMARY:🎬 La pequeña hermana | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1951,7 +1069,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:f6b53dfa59d3b6b157a9bcdad9a189eb@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T210000
 SUMMARY:🎬 Marcos. Otro mundo es posible | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1965,7 +1083,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:0335af42256784b6f5ef8b151afecaa0@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T210000
 SUMMARY:🎬 Naza | Cineteca Nacional México
 LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
@@ -1979,7 +1097,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:662297bc415604c91a8712f2a0112d21@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261210T210000
 SUMMARY:🎬 Light Pillar | Cineteca Nacional de las Artes
 LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
@@ -1994,7 +1112,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:57cbbf2ff64dd9c5ae55d28de8e3e722@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261211T170000
 SUMMARY:🎬 CIUDAD DE MUERTOS | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2008,7 +1126,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:f1f0953202dbc1a793d765b5f1e194c6@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261211T170000
 SUMMARY:🎬 El expreso polar | UTOPÍA Tecoloxtitlán
 LOCATION:Calle Colima S/N\, Col. San Sebastián\, Alcaldía Iztapalapa CP 0
@@ -2021,8 +1139,319 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:5a005f5733923d85fc5e609b87aaca45@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T171000
+SUMMARY:🎬 Mi amigo el sol | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17770&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17770&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:4116dae2709e3c2b23e2b6a6c31d874b@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T171000
+SUMMARY:🎬 Hasta un momento más tarde | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56389&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56389&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:695b376910dc250524ed51f3287324fc@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T171000
+SUMMARY:🎬 Las hijas del viento | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56352&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56352&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:e8a612ebc4eaa4b213525afe73957470@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T171500
+SUMMARY:🎬 CIUDAD DE MUERTOS | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /ciudad-de-muertos
+URL:https://www.passline.com/sitio-evento/ciudad-de-muertos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:96a64f915e8f429d7dd06ae27ff352d1@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T172000
+SUMMARY:🎬 Mi robot y yo | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56357&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56357&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:9f57a0d530c12bcffe8863284f8e4c1a@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T173000
+SUMMARY:🎬 ¡Behemoth! Una vida en piezas | Cineteca Nacional de las Arte
+ s
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56375&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56375&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:41c171b3708754ea54d2d67e78e3ff97@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T174000
+SUMMARY:🎬 La cena | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17759&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17759&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:d6bb4c7da7601b515ec97bd065a54a68@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T174000
+SUMMARY:🎬 Wildwood: El Bosque Salvaje DOB | Cineteca Nacional de las Art
+ es
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56386&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56386&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:11c15af3219b9f19b3acde73deed916e@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T174500
+SUMMARY:🎬 Hombres íntegros | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17766&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17766&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:b47d360013966cffc4e74b689f4a9aee@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T174500
+SUMMARY:🎬 La pequeña hermana | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53009&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53009&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:35f31c6d8d6d1a37454f8df42cf6c648@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T174500
+SUMMARY:🎬 Wildwood: El Bosque Salvaje SUB | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52981&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=52981&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:949bd9ace03b4cff361f19813cd3cfeb@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T175000
+SUMMARY:🎬 El circo SUB | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56364&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56364&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:1dd4df5781dfbb6a28f1e47ba11f58bb@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T180000
+SUMMARY:🎬 Àvia\, el jardín de la memoria | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /avia-el-jardin-de-la-memoria
+URL:https://www.passline.com/sitio-evento/avia-el-jardin-de-la-memoria
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:dee11d54c2751ec14b3705419e818e1a@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T180000
+SUMMARY:🎬 Los años heridos | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17786&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17786&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:a0b03e4f813d41abc04470b9658bfa39@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T180000
+SUMMARY:🎬 Mi robot y yo | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17780&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17780&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:2afc593408c64347259b941da3b020f4@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T180000
+SUMMARY:🎬 Mary y Max SUB | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52977&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=52977&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:58760abe6bcdaeef99d7728534705e7a@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T180000
+SUMMARY:🎬 Mi amigo el sol | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56382&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56382&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:8c55d46cd94546809af3472488cc6880@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T181000
+SUMMARY:🎬 Josephine. Fragmentos de un crimen | Cineteca Nacional de las 
+ Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56393&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56393&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:6e21006249e3f40c6ab963a2bfe609a7@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T181500
+SUMMARY:🎬 El circo SUB | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17775&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17775&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:e12b965d4eeb03a2b06724e291c9a84d@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T181500
+SUMMARY:🎬 Ceniza en la boca | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52991&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=52991&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:d022e538676888c0ce4657970051e43e@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T182000
+SUMMARY:🎬 Diplo en el reino de los dibujos perdidos | Cineteca Nacional 
+ de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56379&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56379&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:5e35eead437470202141baf8d2f2f64f@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261211T183000
 SUMMARY:🎬 El deshielo | Cinematógrafo del Chopo
 LOCATION:Dr. Enrique González Martínez 10\, Santa María la Ribera\, Cuau
@@ -2037,8 +1466,154 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:44986fb7fbf6726d9e02b33415f16b7e@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T183000
+SUMMARY:🎬 Josephine. Fragmentos de un crimen | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53018&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53018&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:582200ffe3f19935bbff30a1d60ef0c2@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T183000
+SUMMARY:🎬 Salvación | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53065&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53065&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:dbf38d604a416285f92fb731c514e678@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T183000
+SUMMARY:🎬 Ávia. El jardín de la memoria | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53014&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53014&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:7e7b644cf32ac9f5ed35a2e920074501@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T183000
+SUMMARY:🎬 Mi vecino Totoro DOB | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56361&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56361&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:b935cbe06efb9b51030f29772e83dc42@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T184000
+SUMMARY:🎬 ¡Behemoth! Una vida en piezas | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17756&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17756&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:c105d61e6e8685ada3416b9ee64e5afd@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T184000
+SUMMARY:🎬 La eterna adolescente | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56372&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56372&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:68fd5185d4ab038ae68707214f5ba0d8@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T184500
+SUMMARY:🎬 Con Hassan en Gaza | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53003&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53003&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:1d3100603b647d2f92cfd25ab2985256@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T184500
+SUMMARY:🎬 La eterna adolescente | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53021&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53021&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:ca62269c13f006ab7b3d15649da57b6b@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T185000
+SUMMARY:🎬 Wildwood: El Bosque Salvaje SUB | Cineteca Nacional Chapultepe
+ c
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17783&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17783&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:8f516fef8aea22d78044281eea06feef@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T185000
+SUMMARY:🎬 Las hijas del viento | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56353&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56353&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:84425f3e8e6f2743548d804f41826b18@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261211T190000
 SUMMARY:🎬 El expreso polar | Bibliocinema Mondragón
 LOCATION:Cda. de Micros S/N\, Col. Segunda del Periodista\, Alcaldía Benit
@@ -2052,9 +1627,24 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:7f9ee560caa00ba95dd3f4bb1f7d0280@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261211T190000
 SUMMARY:🎬 LA ETERNA ADOLESCENTE | Cine Tonalá
+LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
+DESCRIPTION:Zona: Roma Sur\nRemoved from source schedule.\nFuente: https://
+ cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescente-10000000
+ 12
+URL:https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescen
+ te-1000000012
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:e44bd9933122d7c63ec74317ffc0f572@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T190000
+SUMMARY:🎬 La eterna adolescente | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
 DESCRIPTION:Zona: Roma Sur\nFuente: https://cinetonalaromasur.ordenaboletos
  .com.mx/cine/la-eterna-adolescente-1000000012
@@ -2065,8 +1655,38 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:5b22e132c86a395bc4c565775f1f0121@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T190000
+SUMMARY:🎬 Minotauro | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17763&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17763&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:c1f831af756bffda318015b6cd9c302a@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T190000
+SUMMARY:🎬 Zona híbrida/ Soledad de los incendios/ Meyolotl | Cineteca N
+ acional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53011&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53011&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:b17ebca80de9e45e561b96c0efca165a@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261211T190000
 SUMMARY:🎬 Realmente amor | UTOPÍA Papalotl
 LOCATION:Datsun (3er. Retorno)\, Reforma Económica 52\, Reforma Política\
@@ -2079,8 +1699,66 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:1e215533acba793ed0c08146a0525d3b@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T191000
+SUMMARY:🎬 Boca vieja | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17771&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17771&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:659e12af453eb4edbd56e306b393d284@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T191000
+SUMMARY:🎬 Doce lunas | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56369&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56369&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:a7307eaa79de94b87dcc600fae83bed1@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T191500
+SUMMARY:🎬 Minotauro | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /minotauro
+URL:https://www.passline.com/sitio-evento/minotauro
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:5d18c5f871e9367495b7d4418f4cc31e@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T192000
+SUMMARY:🎬 Mi robot y yo | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56358&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56358&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:845f69a7d1f142961b83870bb7db07ad@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261211T193000
 SUMMARY:🎬 El día de la bestia | Cine de paca
 LOCATION:Privada Estroncio\, Manzana 12 Lote 7\, Fracción 1\, Col. Cuchill
@@ -2093,8 +1771,184 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:e12ac9b2e9634aca97971a66444b9287@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T193000
+SUMMARY:🎬 Hasta un momento más tarde | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56390&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56390&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:014de4b09325114f86f481dff4eb6c5a@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T194000
+SUMMARY:🎬 Hombres íntegros | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17767&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17767&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:de269eeb72881f2277354c20fe831688@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T194000
+SUMMARY:🎬 El circo DOB | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56366&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56366&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:e8a1c45f7d5a34e413eb71c21a1182d6@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T194500
+SUMMARY:🎬 RAY GUNN | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /ray-gunn
+URL:https://www.passline.com/sitio-evento/ray-gunn
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:2c4b8cbe1892b018a57e6ba2b3bfd0da@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T194500
+SUMMARY:🎬 Diplo en el reino de los dibujos perdidos | Cineteca Nacional 
+ Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17779&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17779&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:199b2b3a23974ed45063286e1ec010a9@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T195000
+SUMMARY:🎬 La cena | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17760&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17760&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:73a9638a8cf57af2d7e2ea4aa44dd92d@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T195000
+SUMMARY:🎬 Mi amigo el sol | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56383&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56383&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:39e539471fc3f3e2143f9d6589664f7d@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T200000
+SUMMARY:🎬 La eterna adolescente | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /la-eterna-adolescente
+URL:https://www.passline.com/sitio-evento/la-eterna-adolescente
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:479c9713f7163b71244baa137a9ddb90@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T200000
+SUMMARY:🎬 El circo SUB | Cineteca Nacional Chapultepec
+LOCATION:Av. Vasco de Quiroga 1401\, Santa Fe\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: Chapultepec\nFuente: https://rbvfcn.cinetecanacional.net/
+ Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=17776&visLang=
+ 1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=001&txtSessionId=17776&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:2f0317f584abbd43bb08c632549041ab@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T200000
+SUMMARY:🎬 El evangelio de la revolución | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53010&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53010&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:74ae36525cbb48dbac87fe0c1c27ce6d@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T200000
+SUMMARY:🎬 Minotauro | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52996&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=52996&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:33b836208f6186276d3e120dcb18ba79@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T200000
+SUMMARY:🎬 ¡Behemoth! Una vida en piezas | Cineteca Nacional de las Arte
+ s
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56376&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56376&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:01bdf69ecb36e345297dacceaf66483b@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261211T200000
 SUMMARY:🎬 Los que se quedan | Colectivo Ecos Entrelazados
 LOCATION:Simón Bolívar #118\, Col. Centro\, Alcaldía Cuauhtémoc\, CP 06
@@ -2107,8 +1961,112 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:c44aeee0da9d8b1a06de99a5ad9cc5df@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T203000
+SUMMARY:🎬 El sol sale para todos | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53006&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53006&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:e35200cefde28728c02e52a098bc670c@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T203000
+SUMMARY:🎬 La cena | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53022&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53022&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:2b104e0334684ae31d1fe6f9bf5ee3f1@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T203000
+SUMMARY:🎬 Marcos. Otro mundo es posible | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53008&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53008&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:177b32180f6c537246873f0703049436@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T203000
+SUMMARY:🎬 Las hijas del viento | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56354&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56354&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:23ea72073f06c726d1db5cbf798b138d@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T203000
+SUMMARY:🎬 Wildwood: El Bosque Salvaje SUB | Cineteca Nacional de las Art
+ es
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56385&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56385&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:ca699d3cbca526d20c0dc950739fca5d@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T204000
+SUMMARY:🎬 Josephine. Fragmentos de un crimen | Cineteca Nacional de las 
+ Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56394&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56394&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:9808f536fd3fb9447ab8ab442cae7e73@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T205000
+SUMMARY:🎬 La eterna adolescente | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56373&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56373&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:2914c6cc88d95163de4548f595be5d11@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261211T210000
 SUMMARY:🎬 AMANTES DE LO AJENO (I LOVE BOOSTERS) | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2120,8 +2078,79 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:369f00a4885be93b166dedcc54378cae@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T210000
+SUMMARY:🎬 Frío metal | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52989&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=52989&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:6732474b50e9b3f5e7aa84534511d76b@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T210000
+SUMMARY:🎬 Josephine. Fragmentos de un crimen | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53020&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53020&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:14f94f1466d019329a37d1c7d5688544@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T210000
+SUMMARY:🎬 Punto de fuga | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=53012&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=53012&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:1a6ecb22c53c8b0af93ebdc4a26eaa56@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T210000
+SUMMARY:🎬 Salvación | Cineteca Nacional México
+LOCATION:Av. México Coyoacán 389\, Xoco\, Benito Juárez\, CDMX
+DESCRIPTION:Zona: Xoco\nFuente: https://rbvfcn.cinetecanacional.net/Ticketi
+ ng/visSelectTickets.aspx?cinemacode=003&txtSessionId=52997&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=003&txtSessionId=52997&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:8a6c469d5bcf949beb6c6996dcf16742@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261211T210000
+SUMMARY:🎬 Mi vecino Totoro SUB | Cineteca Nacional de las Artes
+LOCATION:Av. Río Churubusco 79\, Country Club Churubusco\, Coyoacán\, CDM
+ X
+DESCRIPTION:Zona: Churubusco\nFuente: https://rbvfcn.cinetecanacional.net/T
+ icketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56362&visLang=1
+URL:https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cin
+ emacode=002&txtSessionId=56362&visLang=1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:09fc6edca4bbd682e0fead12c0d21948@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261212T170000
 SUMMARY:🎬 BOCA VIEJA | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2133,8 +2162,21 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:22590e48d64eb73472182e5085afe2ae@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261212T173000
+SUMMARY:🎬 PETARDOS & MAGNOLIAS | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /petardos-magnolias
+URL:https://www.passline.com/sitio-evento/petardos-magnolias
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:77af38cba5a24ec226440d13a9980f19@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261212T180000
 SUMMARY:🎬 El día de la bestia | UTOPÍA Atzintli
 LOCATION:Av Ermita Iztapalapa s/n Local 4 Xalapa\, Col. Xalpa\, Alcaldía I
@@ -2148,7 +2190,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:2942bd23494328d442f4a1e75cd28d5e@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261212T183000
 SUMMARY:🎬 WILDWOOD: EL BOSQUE SALVAJE | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2161,8 +2203,60 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:b2c8929681133bbefe9c0997d898c11c@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261212T183000
+SUMMARY:🎬 BOCA VIEJA | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /boca-vieja
+URL:https://www.passline.com/sitio-evento/boca-vieja
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:6d0fba1de60413738849053b65220ff9@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261212T191500
+SUMMARY:🎬 MINOTAURO | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /minotauro
+URL:https://www.passline.com/sitio-evento/minotauro
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:b4248e8c65f2f5235a23b00e56f14aba@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261212T194500
+SUMMARY:🎬 Ciudad de muertos | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /ciudad-de-muertos
+URL:https://www.passline.com/sitio-evento/ciudad-de-muertos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:4527902048e39dc5e7262b7bc8b63e7f@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261212T203000
+SUMMARY:🎬 NAZA | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /naza
+URL:https://www.passline.com/sitio-evento/naza
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:52de5c071f632a061db0316fb7e01874@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261212T210000
 SUMMARY:🎬 JOSEPHINE | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2175,8 +2269,47 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:4a2ca2d1ce326a6a3850b4fbd85153bd@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261213T173000
+SUMMARY:🎬 LA VENUS ELÉCTRICA | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /la-venus-electrica
+URL:https://www.passline.com/sitio-evento/la-venus-electrica
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:353bd20cf003fb6579d46619ce6f1d4c@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261213T174500
+SUMMARY:🎬 Ciudad de muertos | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /ciudad-de-muertos
+URL:https://www.passline.com/sitio-evento/ciudad-de-muertos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:0d4f2a409f37189dc4db9fe48381e209@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261213T181500
+SUMMARY:🎬 HASTA UN MOMENTO MÁS TARDE | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /hasta-un-momento-mas-tarde
+URL:https://www.passline.com/sitio-evento/hasta-un-momento-mas-tarde
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:6e473775f8bde793298636e6fc5a38f0@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261213T195000
 SUMMARY:🎬 HOMBRES ÍNTEGROS | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2189,8 +2322,34 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:0021f5e7f42553f6421b46ba8ed2eb7b@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261215T171500
+SUMMARY:🎬 MINOTAURO | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /minotauro
+URL:https://www.passline.com/sitio-evento/minotauro
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:2244d6fc82ff8b6759768ec5e02cff54@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261215T174500
+SUMMARY:🎬 Ciudad de muertos | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /ciudad-de-muertos
+URL:https://www.passline.com/sitio-evento/ciudad-de-muertos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:2003153330783ee614859dc4acc849fd@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261215T180000
 SUMMARY:🎬 LA PSICÓPATA [ VICTORIAN PSYCHO ] | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2203,8 +2362,21 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:92b55500178c02afc8a40e171844c1d4@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261215T180000
+SUMMARY:🎬 Los sueños que compartimos | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /los-suenos-que-compartimos
+URL:https://www.passline.com/sitio-evento/los-suenos-que-compartimos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:d45d3f87f0da8bfb334a0a079f3e2d91@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261216T170000
 SUMMARY:🎬 El expreso polar | FARO Azcapotzalco
 LOCATION:Cultura Nte.\, Col. El Rosario\, Alcaldía Azcapotzalco\, CP 02100
@@ -2217,8 +2389,34 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:85bfc249aa446cf84c0a73dcfc105ef0@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261216T174000
+SUMMARY:🎬 Ciudad de muertos | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /ciudad-de-muertos
+URL:https://www.passline.com/sitio-evento/ciudad-de-muertos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3a45101c6db5bdcd6c23cd2e45c8b6@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261216T174500
+SUMMARY:🎬 LA VENUS ELÉCTRICA | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /la-venus-electrica
+URL:https://www.passline.com/sitio-evento/la-venus-electrica
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:87639bdf0786994c0729d0e400b6152b@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261216T180000
 SUMMARY:🎬 DOCE LUNAS | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2230,8 +2428,21 @@ TRANSP:TRANSPARENT
 X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
+UID:c4c439ee552b98281d69db41e086e4ba@mexico-city-cinema-calendar
+DTSTAMP:20261210T233214Z
+DTSTART;TZID=America/Mexico_City:20261216T180000
+SUMMARY:🎬 LA ETERNA ADOLESCENTE | Cinemanía Loreto
+LOCATION:Altamirano 46\, Tizapán San Ángel\, Álvaro Obregón\, CDMX
+DESCRIPTION:Zona: San Ángel\nFuente: https://www.passline.com/sitio-evento
+ /la-eterna-adolescente
+URL:https://www.passline.com/sitio-evento/la-eterna-adolescente
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
+END:VEVENT
+BEGIN:VEVENT
 UID:0a73c18a31ef875a2567544be99a4a83@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261216T203000
 SUMMARY:🎬 LA ETERNA ADOLESCENTE | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2245,7 +2456,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:710c3b6458856aa3a3c6e1894f9ca859@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261217T183000
 SUMMARY:🎬 BOCA VIEJA | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2258,7 +2469,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:c686ee6347f86027f183386fda787ee3@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261217T190000
 SUMMARY:🎬 ANIMASIVO: Programa de cortos | Cineclub Salón rojo
 LOCATION:República de Cuba $43\, Centro Histórico de la CDMX\, Alcaldía 
@@ -2273,7 +2484,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:9a56b9513bdaf18bcba38a822de25b97@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261217T203000
 SUMMARY:🎬 JOSEPHINE | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2287,7 +2498,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:df0deaf76cc7fd92477099245e09bb52@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T173000
 SUMMARY:🎬 ¿A DÓNDE VAMOS\, COYOTE? | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2301,7 +2512,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:ec4cee61c66c4e0ef26a99e77594f574@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T190000
 SUMMARY:🎬 Realmente amor | Bibliocinema Mondragón
 LOCATION:Cda. de Micros S/N\, Col. Segunda del Periodista\, Alcaldía Benit
@@ -2315,7 +2526,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:aa2474d87b0c2f5bc5e5a7ec1f6fc794@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T190000
 SUMMARY:🎬 FRAGMENTOS DEL OLVIDO | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2329,7 +2540,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:b3355f7379539a96a3aab671b9b03521@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T190000
 SUMMARY:🎬 El expreso polar | Cine Viajero
 LOCATION:Victoria y 5 de Mayo\, Col. La Asunción\, Alcaldía Iztapalapa\, 
@@ -2343,7 +2554,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:14340c7ce19ee45bcb3b193d1654907a@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T190000
 SUMMARY:🎬 Amelie y los secretos de la lluvia | Cineclub Salón rojo
 LOCATION:República de Cuba $43\, Centro Histórico de la CDMX\, Alcaldía 
@@ -2358,7 +2569,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:d2b431d7510c8c45a07e098aca5044b9@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T190000
 SUMMARY:🎬 Autos\, mota y roncanrol | Cineclub Xicalco
 LOCATION:Cda. de Reforma 3\, Col. San Miguel Xicalco\, Alcaldía Tlalpan\, 
@@ -2372,7 +2583,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:b7e14308c349d889a3d3cbaee113ce48@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T190000
 SUMMARY:🎬 Azul | Cineclub Xicalco
 LOCATION:Cda. de Reforma 3\, Col. San Miguel Xicalco\, Alcaldía Tlalpan\, 
@@ -2386,7 +2597,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:e7b073d7e1fc7934aeffc81d9f1268ae@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T190000
 SUMMARY:🎬 El expreso polar | Cuauhtli Ollin
 LOCATION:Av. Venustiano Carranza N°54\, Col. Cuautepec de Madero\, Alcald
@@ -2400,7 +2611,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:3112f4bab790c59a526d84fa1a18c38b@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T190000
 SUMMARY:🎬 Los que se quedan | UTOPÍA Papalotl
 LOCATION:Datsun (3er. Retorno)\, Reforma Económica 52\, Reforma Política\
@@ -2414,7 +2625,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:0716e5c1afd92ada49c8a6e86aa0702a@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261218T204500
 SUMMARY:🎬 MINOTAURO | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2427,7 +2638,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:9e8a40eb41a74f16878ffd17b8f5bb92@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261219T170000
 SUMMARY:🎬 PUEDES VERLO TODO | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2441,7 +2652,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:2d410711f55ef98460913d437b199bcc@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261219T180000
 SUMMARY:🎬 Los que se quedan | UTOPÍA Atzintli
 LOCATION:Av Ermita Iztapalapa s/n Local 4 Xalapa\, Col. Xalpa\, Alcaldía I
@@ -2455,7 +2666,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:bac11d9d87516e5290e97abcb97a44fc@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261219T200000
 SUMMARY:🎬 AMANTES DE LO AJENO (I LOVE BOOSTERS) | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2468,7 +2679,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:401ee8ee50afa46991529e4a3ca10362@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261220T170000
 SUMMARY:🎬 WILDWOOD: EL BOSQUE SALVAJE | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2482,7 +2693,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:83c21bf64eaec11ba01f5171a4d7b33d@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261220T193000
 SUMMARY:🎬 JOSEPHINE | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2496,7 +2707,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:ae32ddf7ff6ea04e4253ecec635dd8bb@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261222T180000
 SUMMARY:🎬 ÀVIA\, EL JARDÍN DE LA MEMORIA | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2510,7 +2721,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:51944e8e537ce1b1c0764cb1189118b1@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261223T170000
 SUMMARY:🎬 PUEDES VERLO TODO | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2524,7 +2735,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:8ae14d7721de32984fe6ed7358d5ea2f@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261223T200000
 SUMMARY:🎬 HOMBRES ÍNTEGROS | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2538,7 +2749,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:f8e64cc1cf7ae458a2cfa144fdbd6f70@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261226T170000
 SUMMARY:🎬 LA PSICÓPATA [ VICTORIAN PSYCHO ] | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2552,7 +2763,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:e3967df45f9bd922ce61438fa2cd814a@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261226T190000
 SUMMARY:🎬 LA ETERNA ADOLESCENTE | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2566,7 +2777,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:5cea8cd10552993afefef5793716ba9a@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261226T210000
 SUMMARY:🎬 COBARDE | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2579,7 +2790,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:9cdd2595bcbc48157313b698e7760a94@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261227T173000
 SUMMARY:🎬 JOSEPHINE | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2593,7 +2804,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:b8195e3f5a7bf49672c8342f72383fe1@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261227T193000
 SUMMARY:🎬 PUEDES VERLO TODO | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
@@ -2607,7 +2818,7 @@ X-MEXICO-CITY-CINEMA-SOURCE:hay-cine-cdmx
 END:VEVENT
 BEGIN:VEVENT
 UID:6067980edc777e50e8b7cb4e6a8a7e17@mexico-city-cinema-calendar
-DTSTAMP:20261210T033803Z
+DTSTAMP:20261210T233214Z
 DTSTART;TZID=America/Mexico_City:20261229T170000
 SUMMARY:🎬 PUEDES VERLO TODO | Cine Tonalá
 LOCATION:Tonalá 261\, Roma Sur\, Cuauhtémoc\, CDMX
