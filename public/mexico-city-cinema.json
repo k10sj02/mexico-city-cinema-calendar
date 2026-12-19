@@ -1,14 +1,13 @@
 {
-  "generated": "2026-12-18T23:43:21.256587-06:00",
-  "count": 2255,
-  "evening_count": 1095,
+  "generated": "2026-12-19T06:46:10.685109-06:00",
+  "count": 2099,
+  "evening_count": 1016,
   "sources_ok": [
+    "cineya-cdmx",
     "hay-cine-cdmx"
   ],
-  "errors": {
-    "cineya-cdmx": "Unable to fetch https://cineya.lat/mx/ciudad-de-mexico/: Client error '403 Forbidden' for url 'https://cineya.lat/mx/ciudad-de-mexico/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-  },
+  "errors": {},
   "coverage_ends": {
-    "hay-cine-cdmx": "2027-01-07"
+    "hay-cine-cdmx": "2027-01-08"
   }
 }
