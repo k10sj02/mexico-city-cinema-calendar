@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-20T15:55:35.662664-06:00",
-  "count": 1952,
-  "evening_count": 952,
+  "generated": "2026-12-21T00:18:20.625725-06:00",
+  "count": 1795,
+  "evening_count": 885,
   "sources_ok": [
     "cineya-cdmx",
     "hay-cine-cdmx"
   ],
   "errors": {},
   "coverage_ends": {
-    "hay-cine-cdmx": "2027-01-09"
+    "hay-cine-cdmx": "2027-01-10"
   }
 }
