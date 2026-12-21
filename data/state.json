@@ -21134,6 +21134,24 @@
       }
     },
     {
+      "uid": "94ba4ee8589d66ef3d1037de70eaec95@mexico-city-cinema-calendar",
+      "fingerprint": "4dd0c74b228b845f42ffed2448a6aa749aaa7dce5aa23bdc1e5bfed8cfc7dc55",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c17eb78626e4a561905c5895",
+        "title": "WERFWULF",
+        "start": "2027-01-02T21:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "e14d778b8f27017cce782a90ea799e0c@mexico-city-cinema-calendar",
       "fingerprint": "137b2fda510dfd27588b68aa71f84cd78774130f90e3819d042306411342fa94",
       "event": {
@@ -23503,6 +23521,24 @@
         "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18469&visLang=1",
         "description": "Zona: Chapultepec",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "58298f181e1c6e37943fa16405fae2dc@mexico-city-cinema-calendar",
+      "fingerprint": "9a2f9eafa35a0bf9d054811a978dec2a1bb21d513328799dd056aec3125a584d",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "f550ec5ea51daa9b75702160",
+        "title": "WERFWULF",
+        "start": "2027-01-03T18:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -29630,6 +29666,24 @@
       }
     },
     {
+      "uid": "3052eaab19793fd672bcaa210f2f80f8@mexico-city-cinema-calendar",
+      "fingerprint": "ddbebf5b5f8587d540b5c974c4477c68cba38653142f134a228b2f21537d3eb0",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "485d84a157f47b0ec49cc3bd",
+        "title": "WERFWULF",
+        "start": "2027-01-06T17:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "f12aa94de2489ea9f7e7813ff50c39e3@mexico-city-cinema-calendar",
       "fingerprint": "ffabb0dbdd0d7f7b4e3866fec7a8e261f37a5d21c67469ccd89d57587f70f3f6",
       "event": {
@@ -31844,8 +31898,26 @@
       }
     },
     {
+      "uid": "bfb4f52a0da3d6a80ce86c9b3f186c85@mexico-city-cinema-calendar",
+      "fingerprint": "3548f992a2451ad2a74a618d59052b6900a4514262f0913933eca0a4ffe831d8",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "526348e953d498ba0f72cab7",
+        "title": "WERFWULF",
+        "start": "2027-01-10T20:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "bf78d8a9266040f473d6a7950d2b080d@mexico-city-cinema-calendar",
-      "fingerprint": "6b78007abe6e571d6868d0b3c32116ee2ee19fa5a04b1998812dbd8f28ab9a18",
+      "fingerprint": "4a11c6ce68e2e9ce61654451bc3c15dfb1ebfa0fe96447effe50d27bbb447f4a",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "d6b6b9c2e8ef7f730398f891",
@@ -31854,7 +31926,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/dune-parte-3",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -31863,7 +31935,7 @@
     },
     {
       "uid": "1044b66ed612abd871ffb3efef8abc76@mexico-city-cinema-calendar",
-      "fingerprint": "f27806cfd5c694906955e3322d71c5031fcbc516784dd14737f8b3cee8930ea0",
+      "fingerprint": "043573b599f600d34905dc10197fe0fd2867b472a58898f48b3667694153b9b3",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "a6853a672bd0cc0ea3e0fe43",
@@ -31872,348 +31944,6 @@
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescente-1000000012",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "338e3f2a3cbdc2b0f66641a2399f6d28@mexico-city-cinema-calendar",
-      "fingerprint": "c8b1e73162737d4910db5bdd5ef5f8575ba89269abc342b2e214a67cb45988aa",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "349661e3d6a3d8d941f8aef2",
-        "title": "LA ETERNA ADOLESCENTE",
-        "start": "2026-12-22T18:00:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/la-eterna-adolescente",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "0660654e3738b2eda4d1d5f34d86f4c0@mexico-city-cinema-calendar",
-      "fingerprint": "7f38fb1689c58690119d6ee0d6a3fa360cbf0eb67b2c70781693535562f12cf0",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5725a70861c037f0d9eb7845",
-        "title": "MINOTAURO",
-        "start": "2026-12-22T17:20:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/minotauro",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "acffaa0b1c4ab93898a72f6aba4b3f96@mexico-city-cinema-calendar",
-      "fingerprint": "bb81f6da5e9db707e6ed6916cbdfd37e330aedddd1f293f1791870efd346e5bd",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "7f854e43815b3776b9da1358",
-        "title": "Palestina 36",
-        "start": "2026-12-22T14:45:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/palestina-36-588730",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "a8c7bb4501ab5945417abef50298f877@mexico-city-cinema-calendar",
-      "fingerprint": "b2d624237be3834ae146b3bcc64585912e2a4e51c5ef4734c058c3cf678680f6",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c90be0f0ed25af7f7fae8b92",
-        "title": "¿A DÓNDE VAMOS, COYOTE?",
-        "start": "2026-12-26T15:30:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/a-donde-vamos-coyote-1000000008",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "5cea8cd10552993afefef5793716ba9a@mexico-city-cinema-calendar",
-      "fingerprint": "8e708e20ea87f894f32e8f15ff707ca1c8ad8c2fca8942824268511df835a648",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "be958253e00d250bb82df164",
-        "title": "COBARDE",
-        "start": "2026-12-26T21:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "e3967df45f9bd922ce61438fa2cd814a@mexico-city-cinema-calendar",
-      "fingerprint": "5c8847f8928a423ca06d0701848506e60bf70af41531cd42ff3af5abcbb7d75a",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "8a7ef0004039c42f9674df83",
-        "title": "LA ETERNA ADOLESCENTE",
-        "start": "2026-12-26T19:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescente-1000000012",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "2b517bcced862d006ae2529b17c4f7e5@mexico-city-cinema-calendar",
-      "fingerprint": "9e136ea7cb8aa45fdfca8dee5ac3063b97390efac4bee9cbad20a09f3d4094e6",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9fd63adaf566f219f0edb2df",
-        "title": "DIPLO EN EL REINO DE LOS DIBUJOS PERDIDOS",
-        "start": "2026-12-27T16:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/diplo-en-el-reino-de-los-dibujos-2196",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "48ca2697c17e9bcf3bcbf776e7b3c8f5@mexico-city-cinema-calendar",
-      "fingerprint": "ba62fc5a772e9b1d64438b3b74b6a63206b81cbff49c3aa01c21656e4f361922",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "10cee92a6e4c6ce4d4e74599",
-        "title": "COBARDE",
-        "start": "2026-12-30T20:30:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "8df79297fa04d8dfa1f17841701fa5b7@mexico-city-cinema-calendar",
-      "fingerprint": "40afbc7e2e5578c4f0b66aebacca5fd8c86f4d70b96d42d82c8a20a28f823862",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "b11e30d59a41cb34b6a442ec",
-        "title": "AMANTES DE LO AJENO",
-        "start": "2026-12-22T15:40:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "af0b94e9d41a22de527e048cbf1ebec3@mexico-city-cinema-calendar",
-      "fingerprint": "60ff574099db34b88c27194c4f7ca0febc6a91101c7c5015f293253bc8ed3f1b",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "859c62fe7b8894e91c97cd92",
-        "title": "Ciudad de muertos",
-        "start": "2026-12-22T17:40:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "ca02b6cf05076305da3aa13bd45d664f@mexico-city-cinema-calendar",
-      "fingerprint": "42b4fe6344e9b868d24b8d608baa555d8376deee304c5220a1e3eff5a93c5275",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "f58229a239bac9c7b021ef1e",
-        "title": "HASTA UN MOMENTO MÁS TARDE",
-        "start": "2026-12-22T14:00:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/hasta-un-momento-mas-tarde",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "67f26040b90b37e544293a2314487e1a@mexico-city-cinema-calendar",
-      "fingerprint": "49f80962cb72b892c7c7dbc164cabb5828403c35349b8b26617958a01b3f7ba4",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5f42723a0078f2923d9884ee",
-        "title": "LA VENUS ELÉCTRICA",
-        "start": "2026-12-22T17:45:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/la-venus-electrica",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "d3044da20c8646a0f7bab4991f73493b@mexico-city-cinema-calendar",
-      "fingerprint": "569f579927c26619cde0469f2e34fad2dde429035beea93a262178225760eac0",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "525c22adef8a2a1e8b126a86",
-        "title": "NAZA",
-        "start": "2026-12-22T13:45:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/naza",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "8990673d6a690d5e9af3637ca36ab5f2@mexico-city-cinema-calendar",
-      "fingerprint": "28d5c8dc857f61436b796eca9cccdbede6cfa0a1cd7150b9b2591df8092f9697",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9021baeb57e96edc3c1042c6",
-        "title": "PETARDOS & MAGNOLIAS",
-        "start": "2026-12-22T13:30:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/petardos-magnolias",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "53e2304c080a9ef23827a557bd9c719f@mexico-city-cinema-calendar",
-      "fingerprint": "0a28f73f2ec20ff9ca1fb31326f8af3aacda0027f94ef4d84fd8c0c3861f10b8",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ef8a541c07e51a11df0fb692",
-        "title": "RAY GUNN",
-        "start": "2026-12-22T15:30:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/ray-gunn",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "539dce2e6785eccbf9877a46853d9561@mexico-city-cinema-calendar",
-      "fingerprint": "0f85cabb5433c72c2a8dc847485716c6152ebeb1ccf68a4962dd24a6e2b6f66d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c9c9fbd0ef6d236527bd2873",
-        "title": "AMANTES DE LO AJENO",
-        "start": "2026-12-23T15:40:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "94712b517b9fe4e1f7becf125f4b11bd@mexico-city-cinema-calendar",
-      "fingerprint": "be0325798162cb857ecf91e0b01c8db4c1961d9671f088bd8ab00bddd2a2e1af",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "cfbb4e356ef13fadb4a950f1",
-        "title": "Ciudad de muertos",
-        "start": "2026-12-23T17:40:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "9c4e78fd5c5744151680bca96fc3d32b@mexico-city-cinema-calendar",
-      "fingerprint": "a31012546cae4930df856648ba779cb81aca92d97f4b4cfeb61c623c03631b81",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "11b8d251add53341213354b7",
-        "title": "HASTA UN MOMENTO MÁS TARDE",
-        "start": "2026-12-23T14:00:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/hasta-un-momento-mas-tarde",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "8ae14d7721de32984fe6ed7358d5ea2f@mexico-city-cinema-calendar",
-      "fingerprint": "1c2fa530490b23305e66e79b2ce2ad0c98d5cc7662818367c8b10f4ca432f0bc",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c289909ddfdb4840e3db2a30",
-        "title": "HOMBRES ÍNTEGROS",
-        "start": "2026-12-23T20:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/hombres-integros-1000000016",
         "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
@@ -32222,13 +31952,13 @@
       }
     },
     {
-      "uid": "79680ca68a420766f2439a480c3201ae@mexico-city-cinema-calendar",
-      "fingerprint": "f3b54cc487c69c37d4b50523cc4b473b08fbef378243317d2180dfccb24e9e8d",
+      "uid": "338e3f2a3cbdc2b0f66641a2399f6d28@mexico-city-cinema-calendar",
+      "fingerprint": "91afee2f18477acf89f85268e19304c9849e6a931427ab19f09078b95a51b652",
       "event": {
         "source": "hay-cine-cdmx",
-        "source_id": "dae6c5c6e01193d4eefbb18d",
+        "source_id": "349661e3d6a3d8d941f8aef2",
         "title": "LA ETERNA ADOLESCENTE",
-        "start": "2026-12-23T18:00:00-06:00",
+        "start": "2026-12-22T18:00:00-06:00",
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/la-eterna-adolescente",
@@ -32240,8 +31970,350 @@
       }
     },
     {
+      "uid": "0660654e3738b2eda4d1d5f34d86f4c0@mexico-city-cinema-calendar",
+      "fingerprint": "54470c661c703f68ad86afb0e6aab97200c2b5d9d87cdbe7148758cd869defc4",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "5725a70861c037f0d9eb7845",
+        "title": "MINOTAURO",
+        "start": "2026-12-22T17:20:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "acffaa0b1c4ab93898a72f6aba4b3f96@mexico-city-cinema-calendar",
+      "fingerprint": "9e019a6962682744cb5e06c2559d3d7566f40792e5a9a5aa054fa53df592b755",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "7f854e43815b3776b9da1358",
+        "title": "Palestina 36",
+        "start": "2026-12-22T14:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/palestina-36-588730",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "a8c7bb4501ab5945417abef50298f877@mexico-city-cinema-calendar",
+      "fingerprint": "19975154b1556a6220474241b146f22f12c88898da5b81ea1df76cf5cad1c684",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c90be0f0ed25af7f7fae8b92",
+        "title": "¿A DÓNDE VAMOS, COYOTE?",
+        "start": "2026-12-26T15:30:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/a-donde-vamos-coyote-1000000008",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "5cea8cd10552993afefef5793716ba9a@mexico-city-cinema-calendar",
+      "fingerprint": "011c69ad723d83b8de4c3ba702aba1fb4a35f04ba5cc2de2cf430374f33d4437",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "be958253e00d250bb82df164",
+        "title": "COBARDE",
+        "start": "2026-12-26T21:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "e3967df45f9bd922ce61438fa2cd814a@mexico-city-cinema-calendar",
+      "fingerprint": "341fce999261748416c22a680c05f741f37f889d414b5b2b095865464eecb8c6",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "8a7ef0004039c42f9674df83",
+        "title": "LA ETERNA ADOLESCENTE",
+        "start": "2026-12-26T19:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescente-1000000012",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "2b517bcced862d006ae2529b17c4f7e5@mexico-city-cinema-calendar",
+      "fingerprint": "a18679a4d72aa6426c95148f4934300486a51a898f7bc1db4b6731df9c520332",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9fd63adaf566f219f0edb2df",
+        "title": "DIPLO EN EL REINO DE LOS DIBUJOS PERDIDOS",
+        "start": "2026-12-27T16:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/diplo-en-el-reino-de-los-dibujos-2196",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "48ca2697c17e9bcf3bcbf776e7b3c8f5@mexico-city-cinema-calendar",
+      "fingerprint": "66878d374bb24fcded69668dcde2bc79aa7d0d06a45c5635e5966bee10f0ad35",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "10cee92a6e4c6ce4d4e74599",
+        "title": "COBARDE",
+        "start": "2026-12-30T20:30:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "8df79297fa04d8dfa1f17841701fa5b7@mexico-city-cinema-calendar",
+      "fingerprint": "b6432e45aeb00d92e1c9bb2036b420899f0bcfd93155806418e306860a394085",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "b11e30d59a41cb34b6a442ec",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2026-12-22T15:40:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "af0b94e9d41a22de527e048cbf1ebec3@mexico-city-cinema-calendar",
+      "fingerprint": "012ae34c209bd77644b6aff6c2d273a51c529e2000fb314e529e811ca2e38afc",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "859c62fe7b8894e91c97cd92",
+        "title": "Ciudad de muertos",
+        "start": "2026-12-22T17:40:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "ca02b6cf05076305da3aa13bd45d664f@mexico-city-cinema-calendar",
+      "fingerprint": "4020a9678a4db3c4e815b9fe643174cf5596dea897da41ee5f133cd7893186e5",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "f58229a239bac9c7b021ef1e",
+        "title": "HASTA UN MOMENTO MÁS TARDE",
+        "start": "2026-12-22T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/hasta-un-momento-mas-tarde",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "67f26040b90b37e544293a2314487e1a@mexico-city-cinema-calendar",
+      "fingerprint": "db2cf90a3bbe87b9d8f9a4742c0b6c56c3d7e5feac5c2a4a91a7af4127928282",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "5f42723a0078f2923d9884ee",
+        "title": "LA VENUS ELÉCTRICA",
+        "start": "2026-12-22T17:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/la-venus-electrica",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "d3044da20c8646a0f7bab4991f73493b@mexico-city-cinema-calendar",
+      "fingerprint": "6979273349ee2e37e31d811e896bb03c6cde7a38f83c44578a003a8e928fa20f",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "525c22adef8a2a1e8b126a86",
+        "title": "NAZA",
+        "start": "2026-12-22T13:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/naza",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "8990673d6a690d5e9af3637ca36ab5f2@mexico-city-cinema-calendar",
+      "fingerprint": "ff6a0ee52374dd99b9a9b3a0f618ed0d94d9f32db4bda04c448fd1dc0df11f8a",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9021baeb57e96edc3c1042c6",
+        "title": "PETARDOS & MAGNOLIAS",
+        "start": "2026-12-22T13:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/petardos-magnolias",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "53e2304c080a9ef23827a557bd9c719f@mexico-city-cinema-calendar",
+      "fingerprint": "5a16685e5ef9c0eb470fbceeede977e84302c70cd9b6152366951dc0f2ae96c3",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "ef8a541c07e51a11df0fb692",
+        "title": "RAY GUNN",
+        "start": "2026-12-22T15:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ray-gunn",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "539dce2e6785eccbf9877a46853d9561@mexico-city-cinema-calendar",
+      "fingerprint": "18bdb1427771992ef76abbf6c34ab698bb5ddea3316ea527035fd7a90f3ebfa4",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c9c9fbd0ef6d236527bd2873",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2026-12-23T15:40:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "94712b517b9fe4e1f7becf125f4b11bd@mexico-city-cinema-calendar",
+      "fingerprint": "6ba29bb5d0be2f90fcd761469c7bb766904f9f5d2de23009110f567379507631",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "cfbb4e356ef13fadb4a950f1",
+        "title": "Ciudad de muertos",
+        "start": "2026-12-23T17:40:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "9c4e78fd5c5744151680bca96fc3d32b@mexico-city-cinema-calendar",
+      "fingerprint": "36deb6d5c316152aff725a8bd373ccd5e696493538ec342ed8048ab9cc7cbfb8",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "11b8d251add53341213354b7",
+        "title": "HASTA UN MOMENTO MÁS TARDE",
+        "start": "2026-12-23T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/hasta-un-momento-mas-tarde",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "8ae14d7721de32984fe6ed7358d5ea2f@mexico-city-cinema-calendar",
+      "fingerprint": "b03a6d6c5a717710f3a8786853c67db5c89718312dc6d45fb4c62304a4c6185c",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c289909ddfdb4840e3db2a30",
+        "title": "HOMBRES ÍNTEGROS",
+        "start": "2026-12-23T20:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/hombres-integros-1000000016",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "79680ca68a420766f2439a480c3201ae@mexico-city-cinema-calendar",
+      "fingerprint": "4b723853e0791dca1a1b0d67bdd3c90649b6f26b9044763c6f2b472ba27065b7",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "dae6c5c6e01193d4eefbb18d",
+        "title": "LA ETERNA ADOLESCENTE",
+        "start": "2026-12-23T18:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/la-eterna-adolescente",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
       "uid": "928c46048ab735754c937d3aac2da0c1@mexico-city-cinema-calendar",
-      "fingerprint": "31fed851e925ad9555b3636d5eecd43d857dd7cc9c3c7617e78ddbd4ce264a72",
+      "fingerprint": "96292cd4e780785e70c3850443194afacd01d2e94f52dc3ebcdfa821e4dac1f3",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f4dffb57121553a52a325c82",
@@ -32250,7 +32322,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/la-venus-electrica",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -32259,7 +32331,7 @@
     },
     {
       "uid": "1e432d50e792a3544e42b6c780019e82@mexico-city-cinema-calendar",
-      "fingerprint": "580ca901166edfed1a533e0a3a2794fd6f5154650eff0acb3bd0bb1508408e81",
+      "fingerprint": "dee4caeef4744107e06bf0a5f8e4fd2bf6da9d283e451349f0c81acc66c415c9",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "9672427be3fe31cb4dcf5fa7",
@@ -32268,7 +32340,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/naza",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -32277,7 +32349,7 @@
     },
     {
       "uid": "c4c1ac0d4e726427359353d1c05cff6a@mexico-city-cinema-calendar",
-      "fingerprint": "27bf082eca426c87df1ae0bab72936d55c5814287bcec2b8d1972d5aa1286971",
+      "fingerprint": "f8eaa7a0e73cad4847d09dbfcf4591915156487ec81b5b7ad7ccc74b4e60c87a",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f7d099b4272577a70b604f7b",
@@ -32286,7 +32358,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/petardos-magnolias",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -32295,7 +32367,7 @@
     },
     {
       "uid": "de6d87a2f5dbd4a2021a7c76ddf68549@mexico-city-cinema-calendar",
-      "fingerprint": "e03b44bf23c283412d99013ad584b4a2eed5e86161ed5188eb8fe3134c494a99",
+      "fingerprint": "74b041c4189978fbf81e70cd5b4dcf62a0b24bc678b455e832131db048adc16d",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "85071b4203de2cc0f43415f1",
@@ -32304,7 +32376,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/ray-gunn",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
