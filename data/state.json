@@ -2,42 +2,6 @@
   "schema": 1,
   "events": [
     {
-      "uid": "85e74cca11bbc0514e198ae4f7a3bcae@mexico-city-cinema-calendar",
-      "fingerprint": "4776c2f8616e2a3a0fb384281605fa06afb938d116422ba7f46f37d9c7a66e00",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "876aadbbae5ff60789205c8c",
-        "title": "¡Behemoth! Una vida en piezas",
-        "start": "2026-12-21T14:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18052&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "814173e8d94149e579b8f0ac61628444@mexico-city-cinema-calendar",
-      "fingerprint": "7f39097e40a76b441338ab8683487a5bc1842884e71b23f71d988bc911d28d2b",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "0295bc77e01ea807fcb2baec",
-        "title": "¡Behemoth! Una vida en piezas",
-        "start": "2026-12-21T16:30:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18053&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "563dcf38ba771483478d8401ade9fe66@mexico-city-cinema-calendar",
       "fingerprint": "80a018040b4bdb0bdeb82737ad3fc22ac4e3b839853eb807491c5606f0cefeed",
       "event": {
@@ -49,60 +13,6 @@
         "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18054&visLang=1",
         "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "44f84584cb4ab2ce1b104c6548af8084@mexico-city-cinema-calendar",
-      "fingerprint": "a27e529b28e100ca6f0e58554e34808ef8c8c9e2c99a0035fe959f34df3e10f1",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "981d7d0393cffa23f3bca1e8",
-        "title": "¡Behemoth! Una vida en piezas",
-        "start": "2026-12-21T13:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56879&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "921342b9f21709cd05c7347c4320ea47@mexico-city-cinema-calendar",
-      "fingerprint": "7038e65a76aa6bec35fc68079a68c04eb0071c0f507c86fd4a38704d04bea596",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "bc895f4bc9dbf33da48fbf6f",
-        "title": "¡Behemoth! Una vida en piezas",
-        "start": "2026-12-21T15:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56915&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "156c244584b1508de2df05acd25304e4@mexico-city-cinema-calendar",
-      "fingerprint": "bd9c2730b1c7eb75844137b992f49c62be20058e96ce36ba7288dc388c842086",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "88f0c02afea1b26898fe6488",
-        "title": "¡Behemoth! Una vida en piezas",
-        "start": "2026-12-21T18:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56914&visLang=1",
-        "description": "Zona: Churubusco",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -138,42 +48,6 @@
         "venue": "Cineteca Nacional México",
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53598&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "6aaee37bdc3c1d59612b671efd02417a@mexico-city-cinema-calendar",
-      "fingerprint": "811dbb49e426ca038facdca870ef3587a98a46a1142b008885c74e4577b75bb3",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "63e365be81175babb54ab4ec",
-        "title": "¿A dónde vamos, coyote?",
-        "start": "2026-12-21T14:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53619&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "aefbca3e6cc3d9c5633fd3e1bf902cce@mexico-city-cinema-calendar",
-      "fingerprint": "3a0b94d506917c647c6a1cb3ebf55a09f1f2bde2726ec3ba816c40be12290487",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "7f478bc9b6d68234d6cccc0e",
-        "title": "¿A dónde vamos, coyote?",
-        "start": "2026-12-21T18:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53596&visLang=1",
         "description": "Zona: Xoco",
         "runtime_minutes": null,
         "language": "",
@@ -236,24 +110,6 @@
       }
     },
     {
-      "uid": "f2c3b4f1db0f239969ad21219c68e7b9@mexico-city-cinema-calendar",
-      "fingerprint": "030641adc8c416221604c703bc223a24e063fab263b311e66aae90e694ec5b69",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "98a3cc3b4790521104b9df20",
-        "title": "Diamantes",
-        "start": "2026-12-21T18:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53597&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "60cb1fc040b091b5d0f975f9482debaa@mexico-city-cinema-calendar",
       "fingerprint": "9b6826b5c4905d0f9f87df92b43d4c9b8c643522b3682281a05af92dbd1044c9",
       "event": {
@@ -265,24 +121,6 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53610&visLang=1",
         "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "a5fc0f4bf81207ed01602289632643c4@mexico-city-cinema-calendar",
-      "fingerprint": "9ba24b60dba9b94cb8642fefff5c1d0ea3c78b87921cd9bbe31e3118a304f908",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c6a9c1bba9cb79e8c2021bd8",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2026-12-21T15:50:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18075&visLang=1",
-        "description": "Zona: Chapultepec",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -308,60 +146,6 @@
       }
     },
     {
-      "uid": "1eb96ec520d7d3bef43aa0c2bae96f7c@mexico-city-cinema-calendar",
-      "fingerprint": "e93c0a74053e37680eed27999f9f4def1dd7297947865f0bf7666f14286502f9",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "edfb2d8e2a6ee2441b46e383",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2026-12-21T14:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56878&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "dd7f6032b91ec124bc64d8698f339d12@mexico-city-cinema-calendar",
-      "fingerprint": "aa07285906ea52090262ad0e86b3b321ba24e459ed15282feb71ec0f1a02ffbc",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "4e6846e92fd84d48a8a48293",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2026-12-21T16:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56912&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "28f1ac5714eb6b187a7117e788d26979@mexico-city-cinema-calendar",
-      "fingerprint": "2941f4f8cf76cc9285021f4139fb45ad78533e1382bfb248f0361e140aeb3f67",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5cce8a3d93d3d6b1864ae341",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2026-12-21T18:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56911&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "ab2640aa2739d405c60baa984c007b07@mexico-city-cinema-calendar",
       "fingerprint": "10a175c1f82aa46667fc327ca3f22c8e569e471fa5ae76d072b175a4b758f8a3",
       "event": {
@@ -372,60 +156,6 @@
         "venue": "Cineteca Nacional de las Artes",
         "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56910&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b71b4c6cd1e99dcc79cf8175e88801a8@mexico-city-cinema-calendar",
-      "fingerprint": "94f8f7afd90c45a73ea0eba6321894be18a0d3aea2289cb6f82837117a6a7a37",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "69890c1eeb8189ba179f7450",
-        "title": "Doce lunas",
-        "start": "2026-12-21T13:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56881&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "088ddde00d4a6a0b36f04cb45e543bda@mexico-city-cinema-calendar",
-      "fingerprint": "eaf401ba341dc0be9a0fb8e175b1db4a158b71bfb988fe0bf475830d5995ad47",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "6ebe2fd9e4111735af455341",
-        "title": "Doce lunas",
-        "start": "2026-12-21T15:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56901&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b9e3a898bb5a3909041c4bcff03fc86d@mexico-city-cinema-calendar",
-      "fingerprint": "836236751a931c2bc51d30a8abd7212618a6520b8e4c9c3eb71e97747446f20b",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "4c0f13dbb30d37d1307458c0",
-        "title": "Doce lunas",
-        "start": "2026-12-21T17:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56900&visLang=1",
         "description": "Zona: Churubusco",
         "runtime_minutes": null,
         "language": "",
@@ -452,42 +182,6 @@
       }
     },
     {
-      "uid": "4d4e4a7acaf6ac571d4333be77ea9fdf@mexico-city-cinema-calendar",
-      "fingerprint": "44bb3cd519b3b43c6f4efaeb4cb76abfeeba1b002c6713a2aef4636ec7056b13",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "1b4150c666a195b9beae831e",
-        "title": "Duna: parte tres",
-        "start": "2026-12-21T13:05:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18130&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "cbfa407e662dc5187b6c24c80021c299@mexico-city-cinema-calendar",
-      "fingerprint": "5062b1bddd5c44e6b6fa1169fe9b5ae099ca340ce0c2658d8f9b91040b983c76",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "a91e2947171ce3aa51658c3b",
-        "title": "Duna: parte tres",
-        "start": "2026-12-21T16:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18131&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "c388983985e9d5735b06df20d0760d2c@mexico-city-cinema-calendar",
       "fingerprint": "9ecddbebe2fbf77bf174c0638daea5999a69a6d8b849b020eb9811f45f8e1027",
       "event": {
@@ -499,42 +193,6 @@
         "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18132&visLang=1",
         "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "e57bed13e1e8f1cb21a49541c792a18c@mexico-city-cinema-calendar",
-      "fingerprint": "c3fe9907cc4c8316a99e52d79c89064e3be1a8b46392760d0965db4c725df457",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "6cd946a966c7eb47025b7a1f",
-        "title": "Duna: parte tres",
-        "start": "2026-12-21T14:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56894&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "d7926e6eed901c79bd481cd381d10f51@mexico-city-cinema-calendar",
-      "fingerprint": "ef971094c9795147832290a96fb529f39861b6f70ce38b6a4d7905f02cc39e09",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "d7c9e3f4e05aa3c503f38f3b",
-        "title": "Duna: parte tres",
-        "start": "2026-12-21T17:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56917&visLang=1",
-        "description": "Zona: Churubusco",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -560,24 +218,6 @@
       }
     },
     {
-      "uid": "07d0c98b84f6dca4c4dc54ac2b4ddbf4@mexico-city-cinema-calendar",
-      "fingerprint": "03ecc77e61b1196a3138ef1d608d7458e1c9dc3c843971d2fc92705a84210fb7",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "aa4fe93cc72ab4b3dff27440",
-        "title": "Duna: parte tres",
-        "start": "2026-12-21T17:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53634&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "7cc997af52a42f18bb56d4e167df3399@mexico-city-cinema-calendar",
       "fingerprint": "7cbd982b0d4b9d20eab70c9d27e77085676a830f0b3d97b7f08672488cb218d2",
       "event": {
@@ -589,60 +229,6 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53603&visLang=1",
         "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "7eeda083c554978a936a217112f66948@mexico-city-cinema-calendar",
-      "fingerprint": "6a9d0c03728d9653fbab767b94fed693470af6df4e83328e27b60afea6e1a22d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "1c902105ec91c2ac6db41760",
-        "title": "El circo DOB",
-        "start": "2026-12-21T13:35:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18069&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "dbc0a2dcf54ebd67f99cbe218699cebf@mexico-city-cinema-calendar",
-      "fingerprint": "140e8323c3595f6aec0e51d4bbeeec5a6ade87126cf21ec1b4d05cabe5fd50fd",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ce3cde7887ae989986440201",
-        "title": "El circo DOB",
-        "start": "2026-12-21T15:10:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18070&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "44ef8adc2a313f8a620f5d4e2b879fb9@mexico-city-cinema-calendar",
-      "fingerprint": "7521de88bd22332a5094698dd1183433a8151598e25c67366e5e1ede52d1d9b4",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "3bb460bede845b3294689280",
-        "title": "El circo DOB",
-        "start": "2026-12-21T15:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56882&visLang=1",
-        "description": "Zona: Churubusco",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -668,42 +254,6 @@
       }
     },
     {
-      "uid": "fae06a56fba157f67548231bbc60e467@mexico-city-cinema-calendar",
-      "fingerprint": "4c31bed32f48702e33217496e74dd00309d515cfea660e44b2db9e7d1843dca6",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "68146ec5c58694c742c8b226",
-        "title": "El circo SUB",
-        "start": "2026-12-21T16:40:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18071&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b75b4d2e7684744353c82d611b0d01da@mexico-city-cinema-calendar",
-      "fingerprint": "5485622f2b3ffc917b32b2a89c4c308582dfbcc26e115904e0d6667b63e9507e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "dff34d2bb65e3f1de11b6f63",
-        "title": "El circo SUB",
-        "start": "2026-12-21T18:15:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18072&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "a1f3077af67f582eef66ea84316fd113@mexico-city-cinema-calendar",
       "fingerprint": "2791dfd8d1eb4306487e7ec784ed069c1d351030f3ce5da926de5ee16de31c68",
       "event": {
@@ -715,42 +265,6 @@
         "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18073&visLang=1",
         "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "ed25c486160598dfd5b9d96974f9945c@mexico-city-cinema-calendar",
-      "fingerprint": "6937681ca80badd2f18b8271151107fcf6e503e0342fd5eff2dd0447b808f2e1",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "1f01168d268c3cc3ee8a82ad",
-        "title": "El circo SUB",
-        "start": "2026-12-21T13:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56893&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "4fcda045b7e097cb3ea07f0c13eb2e52@mexico-city-cinema-calendar",
-      "fingerprint": "ce7542984b184de2caf30d4243383875df097e4af24ccc7ee53cf6110c9a5f4f",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "7da5b0eccf817994cb5aefcd",
-        "title": "El circo SUB",
-        "start": "2026-12-21T16:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56904&visLang=1",
-        "description": "Zona: Churubusco",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -776,42 +290,6 @@
       }
     },
     {
-      "uid": "0b244b5e4c41168021812ca5ea5f3893@mexico-city-cinema-calendar",
-      "fingerprint": "bb260a0f193f71473cbcc98e7b03fd426085e6be7cba05566115c35cdf1cd22d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e05b900fd70dfb8271bcb208",
-        "title": "El circo SUB",
-        "start": "2026-12-21T16:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53631&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "075249ee8dbfa0d04fbd6202d287e79b@mexico-city-cinema-calendar",
-      "fingerprint": "be09e430090a5b093aa7f3ea9f65d10391143922ebbe781bc09104a96f4064b9",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "a179e6e3d9da6352ebb0dff7",
-        "title": "El sol sale para todos",
-        "start": "2026-12-21T15:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53627&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "0d6fc223332bdc8d78ded54d362536a4@mexico-city-cinema-calendar",
       "fingerprint": "a92b8274da59577f1c34b7f406baaf954d0516cc25008b256abe69f06d5492f1",
       "event": {
@@ -823,42 +301,6 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53602&visLang=1",
         "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "c3c1e4f05cfee586fbf331b7a214ab14@mexico-city-cinema-calendar",
-      "fingerprint": "ad24a50750bb63e2b77914c47e962f31a792f68faffd02739c0f785cfd91a08d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "14061d4552351fac02411f16",
-        "title": "Hasta un momento más tarde",
-        "start": "2026-12-21T14:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56895&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "e111a99d8a46e7cb0e10e56f6a2b76f1@mexico-city-cinema-calendar",
-      "fingerprint": "6f8ec1ef5088cc63160511e8fa43f334f3d6be516af32262edffb557a111e065",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "0bf1dee02b824b256de4534b",
-        "title": "Hasta un momento más tarde",
-        "start": "2026-12-21T16:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56920&visLang=1",
-        "description": "Zona: Churubusco",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -902,60 +344,6 @@
       }
     },
     {
-      "uid": "d9e3e6d0d3ece109e4c5ac285f81bd72@mexico-city-cinema-calendar",
-      "fingerprint": "1e16dce1ea25628d86fbafe63b8829fc55b2030a23f258603c9801d1219ad90d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "dd6bd80441a642ce9a4a686f",
-        "title": "Hombres íntegros",
-        "start": "2026-12-21T13:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18065&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "5ed10788bdadc7eaad5579ca43a852b9@mexico-city-cinema-calendar",
-      "fingerprint": "1cde9a9dcd535c284f454617a657d87ccac7c1f50e6131a0f4e2bc1700f4c0f8",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "d7b388a763a9cbe556be7b2d",
-        "title": "Hombres íntegros",
-        "start": "2026-12-21T15:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18066&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "8176c7c1e069f26cc93c9f613699d848@mexico-city-cinema-calendar",
-      "fingerprint": "1b5279db369ce7e406be342c3acbe11dffa84afd0b3a0b7ecbab78b299f3f1f7",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "629e622c05883ff0b87d27dd",
-        "title": "Hombres íntegros",
-        "start": "2026-12-21T17:10:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18067&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "68914a59216b2988ee90f290b2f5881f@mexico-city-cinema-calendar",
       "fingerprint": "3844bb9e007ba1d2ca5e599d675cabbf347ca65756e69af8ab6e93e1308b8e3f",
       "event": {
@@ -967,42 +355,6 @@
         "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18068&visLang=1",
         "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "155b0fd2a25bdf3ab792b6a5e3625f4d@mexico-city-cinema-calendar",
-      "fingerprint": "6e38e5a1872d431abd06be826d82a8e711808bb1cc8099b6b6a208a5e6fde6a5",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "1394c3f5ec714f2511ffe819",
-        "title": "Josephine. Fragmentos de un crimen",
-        "start": "2026-12-21T14:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56885&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "92f4db2da15695fe5c5241034e1800e8@mexico-city-cinema-calendar",
-      "fingerprint": "6bd1bdb13574e13c1e18a761884f936589fded5a8417899bdb928591201e0d4e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c7c2115f394ebdbe50d41bae",
-        "title": "Josephine. Fragmentos de un crimen",
-        "start": "2026-12-21T16:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56892&visLang=1",
-        "description": "Zona: Churubusco",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -1028,24 +380,6 @@
       }
     },
     {
-      "uid": "2139db67f7bd1e61167acd9a6467bc00@mexico-city-cinema-calendar",
-      "fingerprint": "e583bb8accb18a803c750b9b4844cc3bd40b8f3c6507b13a602b16206b38ace6",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9ae3a380bac0b57c2307f753",
-        "title": "Josephine. Fragmentos de un crimen",
-        "start": "2026-12-21T14:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53620&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "f761cb0c555b4f83200d7b223f33ae32@mexico-city-cinema-calendar",
       "fingerprint": "d8cceedfadc2c096d78c4925b8289f7a49ba2089c4aaa9ea0da87a2690efbc13",
       "event": {
@@ -1057,60 +391,6 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53611&visLang=1",
         "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "34a3e507ad5efde8245d473cf3ae8fda@mexico-city-cinema-calendar",
-      "fingerprint": "3372cc84f0672c1c337f971dbf481957b1187c282ba22869ab994b8f493f4f04",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "0555df4ecb1f4c0a30f4ebbb",
-        "title": "La cena",
-        "start": "2026-12-21T13:15:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18055&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "629c09700e1ec6a40dd5123a24de8191@mexico-city-cinema-calendar",
-      "fingerprint": "6e89050540d38e3367dc3240154a7b8ed79814d5100e9646dfaef6b83d46a6fd",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "23ff858956bbbaa077107533",
-        "title": "La cena",
-        "start": "2026-12-21T15:25:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18056&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b5955c42c6be574bc2f5c08123157c68@mexico-city-cinema-calendar",
-      "fingerprint": "3b19e18c33c9c69559764f32601f05f0d2f3c48acdfe78c4b30e6e3f0d2f7d27",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "246500fc7ba1c2502be7278e",
-        "title": "La cena",
-        "start": "2026-12-21T17:40:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18057&visLang=1",
-        "description": "Zona: Chapultepec",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -1136,24 +416,6 @@
       }
     },
     {
-      "uid": "289c47c21179edf033de1899711e808f@mexico-city-cinema-calendar",
-      "fingerprint": "68a4b25859d9bf5ee3126138078b2db6206a71b15454feb1db83d17e74300c28",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "246fb4bf1e7332f14d72126f",
-        "title": "La cena",
-        "start": "2026-12-21T16:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53600&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "0230d45dfea1d8cf50422c8b1142232c@mexico-city-cinema-calendar",
       "fingerprint": "f959ca9fb75cc996afee7212d5be5ae930bad14448883d84d19bac7624723c85",
       "event": {
@@ -1172,60 +434,6 @@
       }
     },
     {
-      "uid": "a5dfd3ac33d0315d716604cf5db70a2a@mexico-city-cinema-calendar",
-      "fingerprint": "94614d5455df00f03151e7590a5e5bb597d78166e87fafb78cfd35f1ed1fc11c",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "928cbb89462d63612294f990",
-        "title": "La eterna adolescente",
-        "start": "2026-12-21T13:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56880&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "9ff1ef73b79c1f98c8a5679c0eb8f309@mexico-city-cinema-calendar",
-      "fingerprint": "3c2f37f74703f7054d63bb87164d9723ac3c4e88c410c868bf28531782fd0475",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "b8d5f5053ffc3462d2add495",
-        "title": "La eterna adolescente",
-        "start": "2026-12-21T16:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56898&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b4909b8656dd4081f8f11fc140d85aa1@mexico-city-cinema-calendar",
-      "fingerprint": "75dd3ec61a92dfd7a7791e8eb58fe578145bf6ed83ed75fd47eb7294088b830d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "fd20f81a5a9d12c4e00f1fa3",
-        "title": "La eterna adolescente",
-        "start": "2026-12-21T18:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56897&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "0906e12599ca75a910d5a423c71e2652@mexico-city-cinema-calendar",
       "fingerprint": "7cb9881b61dcb5d9ea6032a50be0fa5b37d548fcf67ce2dd82e4942d2115689e",
       "event": {
@@ -1236,96 +444,6 @@
         "venue": "Cineteca Nacional de las Artes",
         "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56896&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "f4228219100ae18bed1238092ad274e7@mexico-city-cinema-calendar",
-      "fingerprint": "630d292d272dfab2d9a7e77432a70d941dfc73a64488d897a89c0bb562442f51",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "230801618559929dcc98b8a9",
-        "title": "La eterna adolescente",
-        "start": "2026-12-21T16:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53632&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "a58415e8a4c68ca69a3cea547fbad72e@mexico-city-cinema-calendar",
-      "fingerprint": "c014b3aee9f00cf48b5ca7a81c19228897b4801b583e70dcdeef67850d238b60",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "f19145b229381e3d14b5fe3a",
-        "title": "La venganza del Charro Negro",
-        "start": "2026-12-21T14:45:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53625&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "45bb5635ef0267a1389adfb97f86b2bd@mexico-city-cinema-calendar",
-      "fingerprint": "8b2786288ead75a6d75b23b66653f92c39396d6a46e1b8b858a9920c795acf09",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "aa54b766615b9447ba0fb829",
-        "title": "Las hijas del viento",
-        "start": "2026-12-21T13:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56884&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "96cb6b3a308bd5937d58986ca80ecb16@mexico-city-cinema-calendar",
-      "fingerprint": "2905132b4a7a1b41b00d19e9f52a9816d6490773ba3d4e7f01d61233368fd9a8",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "d9292ba9afdd37145cdfd8fe",
-        "title": "Las hijas del viento",
-        "start": "2026-12-21T15:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56890&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "5cb90cecf3be840efca88a14297b0511@mexico-city-cinema-calendar",
-      "fingerprint": "9f6bdc3c8cd6cbbb5f471294784f6d876047453e6bf24418c1e865bb6359e9b1",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "be2e281e792e003a92d85d51",
-        "title": "Las hijas del viento",
-        "start": "2026-12-21T17:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56889&visLang=1",
         "description": "Zona: Churubusco",
         "runtime_minutes": null,
         "language": "",
@@ -1388,60 +506,6 @@
       }
     },
     {
-      "uid": "6e19300e76bdb75a522b0213b8000030@mexico-city-cinema-calendar",
-      "fingerprint": "525d8cd5a804daa4dab38d76ebdcd46184068b589a6c70058408c0bb67840d18",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "2416f1508b370cc767da0d3b",
-        "title": "Marcos. Otro mundo es posible",
-        "start": "2026-12-21T18:15:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53612&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "350d31214f875c9a98c5f7503dcee528@mexico-city-cinema-calendar",
-      "fingerprint": "816632b4ead5e71645af03c3e761249d2844358a1f0bddd08680e36c2f1acfa3",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ded55bc437c468a764195517",
-        "title": "Mi amigo el sol",
-        "start": "2026-12-21T14:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56877&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "81e00bf3316e667bc4bc6388f6d61fd5@mexico-city-cinema-calendar",
-      "fingerprint": "cf3f2c4c7acf57049b78d7a8dc222d1c8f7292e95d25f3d8036a51e1225e883a",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "465b12b3e4a7807627ce4a86",
-        "title": "Mi amigo el sol",
-        "start": "2026-12-21T16:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56909&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "c7eca3e001a774e1c6e74e7ea797f852@mexico-city-cinema-calendar",
       "fingerprint": "08464b59bec586b793ee3461ba0b91a67e6eb461f3bffab7a52d56d72cc92109",
       "event": {
@@ -1478,114 +542,6 @@
       }
     },
     {
-      "uid": "1b2d790b49beb7a51aa514ca47cb8c8c@mexico-city-cinema-calendar",
-      "fingerprint": "5298f1c1a611b474e1b6bb5fb64b2ead1d82530fef8ef03bedf78bd25cd0ba95",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e14cb7cdd1baa4afe8f6d37c",
-        "title": "Mi amigo el sol",
-        "start": "2026-12-21T14:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53624&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "002a2301ab753cab075481e3780da813@mexico-city-cinema-calendar",
-      "fingerprint": "c4737bb116fd54130e72a7b021bd13be0f755c9cb3a02d32576d016553afc024",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "38dd83e8812592e7cabfbe0a",
-        "title": "Mi robot y yo",
-        "start": "2026-12-21T14:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18074&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "51050ceac613073939b2152b54af9a93@mexico-city-cinema-calendar",
-      "fingerprint": "0535b80e3f7c6e02679be4cf210319ae1b94dce35707be50fb91f36ff092eee9",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "f5093a132dce36fb92b3c975",
-        "title": "Mi robot y yo",
-        "start": "2026-12-21T18:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18076&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "d528f24f6974df28e3d5e12d73875af9@mexico-city-cinema-calendar",
-      "fingerprint": "8ef87ce09666ec324ed57a7d3b5d60769df7eada6532b8bbf62315827c85da36",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "842d25aaa826dd0469b1e34a",
-        "title": "Mi robot y yo",
-        "start": "2026-12-21T13:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56883&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "a0f89c20371c304d98209794d9092859@mexico-city-cinema-calendar",
-      "fingerprint": "0f52feff4b401088c6008e62155e7894cd70e19c9cd37910da74d41a9d80b684",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e13c7b63aa108d87e1514bd8",
-        "title": "Mi robot y yo",
-        "start": "2026-12-21T15:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56887&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b452d15d74231fed9b63d98600b4989d@mexico-city-cinema-calendar",
-      "fingerprint": "752b8a7b6fe76ce2d1b0fd799d85b54e42c12093cd69bcf759da42c1011314ca",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "1ca0258f83da3567588b4685",
-        "title": "Mi robot y yo",
-        "start": "2026-12-21T17:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56886&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "764e5354022edd0cc06eb97fa45e2873@mexico-city-cinema-calendar",
       "fingerprint": "ff435765e315b184f97989d75c0d0a1d2a57fc68711eec483e3245778528325e",
       "event": {
@@ -1597,78 +553,6 @@
         "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56905&visLang=1",
         "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "ec45807e75100936e42bb8d5a9592182@mexico-city-cinema-calendar",
-      "fingerprint": "d2726685375d61c2921458190b82c2dd3811645c8faf5b0101dd5495426c0ad5",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "8e041725abc70cd5a6bccfc4",
-        "title": "Mi robot y yo",
-        "start": "2026-12-21T15:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53626&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "abf3760a9c035257d8a0ae39373f7c50@mexico-city-cinema-calendar",
-      "fingerprint": "fc83e99c5a39007392edd8fbb55e1a4455f0eccd33cb2f02553fde52d590c5ee",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e86abbef052ddaedd51707c1",
-        "title": "Mi vecino Totoro SUB",
-        "start": "2026-12-21T14:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53621&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b1f4ec9a135fe3ceed1473e6fab357ee@mexico-city-cinema-calendar",
-      "fingerprint": "042f6718837413d8529a37f711524883fb124d02b011a534c2d4a88215763086",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "1413148efbe7e2cbafb72b2c",
-        "title": "Minotauro",
-        "start": "2026-12-21T13:25:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18059&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "d09271c06c773fbc82d114e5436792be@mexico-city-cinema-calendar",
-      "fingerprint": "f314b9551d8c36caf9abcddbd3f0664934cf082beca35d813f6a7670a9bf9abf",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9775607401a6fd34905b0347",
-        "title": "Minotauro",
-        "start": "2026-12-21T16:15:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18060&visLang=1",
-        "description": "Zona: Chapultepec",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -1694,24 +578,6 @@
       }
     },
     {
-      "uid": "a1b27685c42eaa9a4e1cdf1c4066694c@mexico-city-cinema-calendar",
-      "fingerprint": "10e78bacb92a6d32d90126e34d3fb9ca521c609efd7793b57fad6c9ec64249e3",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ad8445cc2194741060424ebf",
-        "title": "Minotauro",
-        "start": "2026-12-21T17:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53635&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "54b9c02d154ad911552e84dd0222f173@mexico-city-cinema-calendar",
       "fingerprint": "b5905cb127d3f65ec8de080ee468c6715fcc6dedae9355db3d715a4f6a471fa7",
       "event": {
@@ -1722,24 +588,6 @@
         "venue": "Cineteca Nacional México",
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53608&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "7a17585dc90af985cff8c8bd518e1009@mexico-city-cinema-calendar",
-      "fingerprint": "258caa9c0a882489f5848155901300914e02721a402e0eaad0f608fd2164932f",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "dae62f59f57addebe9be3006",
-        "title": "Muña Muña",
-        "start": "2026-12-21T16:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53633&visLang=1",
         "description": "Zona: Xoco",
         "runtime_minutes": null,
         "language": "",
@@ -1766,24 +614,6 @@
       }
     },
     {
-      "uid": "0fadfa15898683243abc30b186b95ad8@mexico-city-cinema-calendar",
-      "fingerprint": "6fa57e9d4bec9a1ba6ff0fcd32869fd8bdca1d30b2c051b06d7f9bffe8766e18",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "39ee692610a3b04440c9524c",
-        "title": "Naza",
-        "start": "2026-12-21T14:15:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53622&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "d38d6503bf3d369899cb8217aa12ec62@mexico-city-cinema-calendar",
       "fingerprint": "7ff2dec89ff32d7670097b8ffc28206dea189f0d4c52b6aa618fcc19f3da1a73",
       "event": {
@@ -1795,42 +625,6 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53613&visLang=1",
         "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "3411d7af3f32782fbe6c064e17f18edc@mexico-city-cinema-calendar",
-      "fingerprint": "afae91a74f76c555b3de6ffba38246a966c0f202e301279a54215a42c6cb3888",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "01eae60e463f6ce7ff86dd1e",
-        "title": "Palestina 36",
-        "start": "2026-12-21T14:30:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18062&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "63193acdd69573787a5e7186cfa5196b@mexico-city-cinema-calendar",
-      "fingerprint": "92914774724f1a91ad8804322d4ac6695a7c26fa8b985669bbd875fc072cc968",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "7ba1a8204acf9ca01f832dfe",
-        "title": "Palestina 36",
-        "start": "2026-12-21T17:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18063&visLang=1",
-        "description": "Zona: Chapultepec",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -1856,42 +650,6 @@
       }
     },
     {
-      "uid": "ab9dc57cea779252c8921ccfe1ba856c@mexico-city-cinema-calendar",
-      "fingerprint": "44c7a9c1c09460ad0725b73fc95a91da118318f06d98456d57c3882fc2ca9d99",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "b1b6d7d272de55d7b8ae584a",
-        "title": "Palestina 36",
-        "start": "2026-12-21T14:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56876&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "16f65f4ca00bcbd97440d185129d8a79@mexico-city-cinema-calendar",
-      "fingerprint": "4c4b6202c4e09b101616472a8d5fe62dad35604b16c65d8283f970ed14d51e09",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e433c22e6eaf117d4947238c",
-        "title": "Palestina 36",
-        "start": "2026-12-21T17:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56906&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "63d2124ca2a9c082bdb5ea60ed58e985@mexico-city-cinema-calendar",
       "fingerprint": "68ea935c65fa280a51f781eee3454ade6c68ac16102dffd6209cd0ed2513cb2d",
       "event": {
@@ -1910,42 +668,6 @@
       }
     },
     {
-      "uid": "571697cf993e692a8ccfbdb53f84329c@mexico-city-cinema-calendar",
-      "fingerprint": "77a10238ccb49054d350444fae6f69240604cac81572fdd75ce489f296985487",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "0865408d2f7a60f17428adba",
-        "title": "Punto de fuga",
-        "start": "2026-12-21T16:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53630&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "551ba9e43de81ace52cde0eacaf6796e@mexico-city-cinema-calendar",
-      "fingerprint": "0c8d555b2ec3bc658fb66c970c8f2b7b0a7174b7a6244c1ecb54ed37dd147d90",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9541f2635719f59be210a0dc",
-        "title": "Río de Sapos",
-        "start": "2026-12-21T16:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53629&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "f544102d02bfba01b971ed444af7af1d@mexico-city-cinema-calendar",
       "fingerprint": "4dc36abe8bf4026f9fa94d0b21a5e78fa558a9ac3dd77a9de6846cf59e3dceda",
       "event": {
@@ -1956,42 +678,6 @@
         "venue": "Cineteca Nacional México",
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53604&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "9c7c8c80a71f823ce9691df50e76eb52@mexico-city-cinema-calendar",
-      "fingerprint": "750ffe1f2ab64c4a0b3f7b595d3aaa78544e61825c6e78db4c6ba19624686e1f",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "efec1a29d72d7deb077d1e02",
-        "title": "Salvación",
-        "start": "2026-12-21T18:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53636&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "1e5ada9874def037bc7c6e003199b771@mexico-city-cinema-calendar",
-      "fingerprint": "b79fcce24612592678598ecd1f4b139b7cf9e4a3febc277a2e7f5325680bfa0d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "505743b03f2f800e6fd61f1f",
-        "title": "Wildwood: El Bosque Salvaje SUB",
-        "start": "2026-12-21T15:15:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53628&visLang=1",
         "description": "Zona: Xoco",
         "runtime_minutes": null,
         "language": "",
@@ -31898,6 +30584,24 @@
       }
     },
     {
+      "uid": "ef758948da4e0b9dec1b1e34009e9020@mexico-city-cinema-calendar",
+      "fingerprint": "e01802275355a261b214b437433baf3090517807266acf1c3361d2dd1e40ea44",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "687ac569cde1366a3bb6adc4",
+        "title": "NAZA",
+        "start": "2027-01-09T18:30:00-06:00",
+        "venue": "Cinematógrafo del Chopo",
+        "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
+        "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
+        "description": "Zona: Santa María la Ribera",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "bfb4f52a0da3d6a80ce86c9b3f186c85@mexico-city-cinema-calendar",
       "fingerprint": "3548f992a2451ad2a74a618d59052b6900a4514262f0913933eca0a4ffe831d8",
       "event": {
@@ -31916,8 +30620,1322 @@
       }
     },
     {
+      "uid": "85e74cca11bbc0514e198ae4f7a3bcae@mexico-city-cinema-calendar",
+      "fingerprint": "cac03ef7be8dcf6cfdd9d7e06104fd44a0fa7ff26ada13b76c73a2d4a7c86a7f",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "876aadbbae5ff60789205c8c",
+        "title": "¡Behemoth! Una vida en piezas",
+        "start": "2026-12-21T14:00:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18052&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "814173e8d94149e579b8f0ac61628444@mexico-city-cinema-calendar",
+      "fingerprint": "f80ce49de077d99bf209d3a395c99caf5045c9159ff1449e94a3b7e0d7706dc1",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "0295bc77e01ea807fcb2baec",
+        "title": "¡Behemoth! Una vida en piezas",
+        "start": "2026-12-21T16:30:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18053&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "44f84584cb4ab2ce1b104c6548af8084@mexico-city-cinema-calendar",
+      "fingerprint": "2eb239799e3bc5b31bd530d5ca0701ba3da2bd5a1c386b57403fa50d6991b1a1",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "981d7d0393cffa23f3bca1e8",
+        "title": "¡Behemoth! Una vida en piezas",
+        "start": "2026-12-21T13:00:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56879&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "921342b9f21709cd05c7347c4320ea47@mexico-city-cinema-calendar",
+      "fingerprint": "8f2c61b0bc26289967796f8cdba380589c3570b0c901a83349ea77055f7a0e45",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "bc895f4bc9dbf33da48fbf6f",
+        "title": "¡Behemoth! Una vida en piezas",
+        "start": "2026-12-21T15:30:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56915&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "156c244584b1508de2df05acd25304e4@mexico-city-cinema-calendar",
+      "fingerprint": "3d4d5243fa7e21b576a9175d6dc024d05b96202449c404be3dde7b5d1d076e00",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "88f0c02afea1b26898fe6488",
+        "title": "¡Behemoth! Una vida en piezas",
+        "start": "2026-12-21T18:00:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56914&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "6aaee37bdc3c1d59612b671efd02417a@mexico-city-cinema-calendar",
+      "fingerprint": "1615024af4acd1007e26c4b0ee634e022b3daba7f7105f1196bc5c86b401a79d",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "63e365be81175babb54ab4ec",
+        "title": "¿A dónde vamos, coyote?",
+        "start": "2026-12-21T14:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53619&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "aefbca3e6cc3d9c5633fd3e1bf902cce@mexico-city-cinema-calendar",
+      "fingerprint": "00491dba9715d5f127c193245f8a691175802ec0b382ffc0f5c46dd10d431b67",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "7f478bc9b6d68234d6cccc0e",
+        "title": "¿A dónde vamos, coyote?",
+        "start": "2026-12-21T18:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53596&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "f2c3b4f1db0f239969ad21219c68e7b9@mexico-city-cinema-calendar",
+      "fingerprint": "89c92a17b5138833a91eb6afe64773ae8e25b0cb9ff979bf14ec5f9c5b2d8c68",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "98a3cc3b4790521104b9df20",
+        "title": "Diamantes",
+        "start": "2026-12-21T18:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53597&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "a5fc0f4bf81207ed01602289632643c4@mexico-city-cinema-calendar",
+      "fingerprint": "1cf36669d5691c76d57f48401247ae8052a739cd9060be2844704d69004dd35c",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c6a9c1bba9cb79e8c2021bd8",
+        "title": "Diplo en el reino de los dibujos perdidos",
+        "start": "2026-12-21T15:50:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18075&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "1eb96ec520d7d3bef43aa0c2bae96f7c@mexico-city-cinema-calendar",
+      "fingerprint": "327e10da028554c612a83a3e9400b93b2e094379f32e4dac0e6f2f98a929e445",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "edfb2d8e2a6ee2441b46e383",
+        "title": "Diplo en el reino de los dibujos perdidos",
+        "start": "2026-12-21T14:10:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56878&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "dd7f6032b91ec124bc64d8698f339d12@mexico-city-cinema-calendar",
+      "fingerprint": "56aaeeb46a47b79b9524ee34590c3c801036cdd07cb1996d9efc115619a7251a",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "4e6846e92fd84d48a8a48293",
+        "title": "Diplo en el reino de los dibujos perdidos",
+        "start": "2026-12-21T16:10:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56912&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "28f1ac5714eb6b187a7117e788d26979@mexico-city-cinema-calendar",
+      "fingerprint": "dc245e585a1d107e7c899a6b2bf458241bf20fb9d009a4bb773ffc920972ba38",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "5cce8a3d93d3d6b1864ae341",
+        "title": "Diplo en el reino de los dibujos perdidos",
+        "start": "2026-12-21T18:10:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56911&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "b71b4c6cd1e99dcc79cf8175e88801a8@mexico-city-cinema-calendar",
+      "fingerprint": "9454a556fcbc2582f049c394be4526db4ba0b2d5fa48c9efb1bd0c925cc9e300",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "69890c1eeb8189ba179f7450",
+        "title": "Doce lunas",
+        "start": "2026-12-21T13:50:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56881&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "088ddde00d4a6a0b36f04cb45e543bda@mexico-city-cinema-calendar",
+      "fingerprint": "e76a0d8ed111032254042a1f34c6fefcbc7a8fbf34acc729a0277e5c871acf9b",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "6ebe2fd9e4111735af455341",
+        "title": "Doce lunas",
+        "start": "2026-12-21T15:50:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56901&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "b9e3a898bb5a3909041c4bcff03fc86d@mexico-city-cinema-calendar",
+      "fingerprint": "74db7009f2873eba21e13bafbd518478d4c5a6075da179262b435920cf00e196",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "4c0f13dbb30d37d1307458c0",
+        "title": "Doce lunas",
+        "start": "2026-12-21T17:50:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56900&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "4d4e4a7acaf6ac571d4333be77ea9fdf@mexico-city-cinema-calendar",
+      "fingerprint": "70606ff5a6571f771df3fa292a2c472608f2569d5300c40aa495f317b33326cc",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1b4150c666a195b9beae831e",
+        "title": "Duna: parte tres",
+        "start": "2026-12-21T13:05:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18130&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "cbfa407e662dc5187b6c24c80021c299@mexico-city-cinema-calendar",
+      "fingerprint": "ef18bab45f2d96c2f3b74622e836b5c83e565ab08fca639986548c0965e03ed4",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "a91e2947171ce3aa51658c3b",
+        "title": "Duna: parte tres",
+        "start": "2026-12-21T16:00:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18131&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "e57bed13e1e8f1cb21a49541c792a18c@mexico-city-cinema-calendar",
+      "fingerprint": "e4388d48ea4814528a09a6b0030259b356476028d03724cbb67c0b4cacc756d9",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "6cd946a966c7eb47025b7a1f",
+        "title": "Duna: parte tres",
+        "start": "2026-12-21T14:00:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56894&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "d7926e6eed901c79bd481cd381d10f51@mexico-city-cinema-calendar",
+      "fingerprint": "629ce6d85ed9c6568cf31b73ae65e0505ac80a46ba120f369bada496cb6bd0e2",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "d7c9e3f4e05aa3c503f38f3b",
+        "title": "Duna: parte tres",
+        "start": "2026-12-21T17:00:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56917&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "07d0c98b84f6dca4c4dc54ac2b4ddbf4@mexico-city-cinema-calendar",
+      "fingerprint": "84512db47baf1d4f29692010a49053e5681f46067e7a90b358874efbe13201ea",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "aa4fe93cc72ab4b3dff27440",
+        "title": "Duna: parte tres",
+        "start": "2026-12-21T17:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53634&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "7eeda083c554978a936a217112f66948@mexico-city-cinema-calendar",
+      "fingerprint": "bf954dcde21da9d71938edb9477f3d022e3fca7119ac25400bfbdf364408d0b4",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1c902105ec91c2ac6db41760",
+        "title": "El circo DOB",
+        "start": "2026-12-21T13:35:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18069&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "dbc0a2dcf54ebd67f99cbe218699cebf@mexico-city-cinema-calendar",
+      "fingerprint": "50d33a8f835ed3f5ac3559fc2764e29b90bb20f65fddd538e17eaa8f4d794288",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "ce3cde7887ae989986440201",
+        "title": "El circo DOB",
+        "start": "2026-12-21T15:10:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18070&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "44ef8adc2a313f8a620f5d4e2b879fb9@mexico-city-cinema-calendar",
+      "fingerprint": "1e0d6b38db8382521ce2814f678e0239431f9006b4a7df9df3721359b8decf7a",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "3bb460bede845b3294689280",
+        "title": "El circo DOB",
+        "start": "2026-12-21T15:00:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56882&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "fae06a56fba157f67548231bbc60e467@mexico-city-cinema-calendar",
+      "fingerprint": "a64065915e4076ecfb8a460f86e40d60c8fcdfd26b94676249bab6d8ded06ecc",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "68146ec5c58694c742c8b226",
+        "title": "El circo SUB",
+        "start": "2026-12-21T16:40:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18071&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "b75b4d2e7684744353c82d611b0d01da@mexico-city-cinema-calendar",
+      "fingerprint": "9771cff1a041b34a1aeb202cbb9f2ecfad4c2374a27071fdf19dec80fc6df2c0",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "dff34d2bb65e3f1de11b6f63",
+        "title": "El circo SUB",
+        "start": "2026-12-21T18:15:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18072&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "ed25c486160598dfd5b9d96974f9945c@mexico-city-cinema-calendar",
+      "fingerprint": "bef1bc30d71ee42d47ceceea6cfe671ec1c329a6b0823736f53a29d9eafeda85",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1f01168d268c3cc3ee8a82ad",
+        "title": "El circo SUB",
+        "start": "2026-12-21T13:20:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56893&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "4fcda045b7e097cb3ea07f0c13eb2e52@mexico-city-cinema-calendar",
+      "fingerprint": "9e01512b3d45ddaa02957f9d7ba7518ceaa1a549644e0b5b3ea18f0707014693",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "7da5b0eccf817994cb5aefcd",
+        "title": "El circo SUB",
+        "start": "2026-12-21T16:40:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56904&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "0b244b5e4c41168021812ca5ea5f3893@mexico-city-cinema-calendar",
+      "fingerprint": "d5c2062958ab50e7e3b69b67a169abf183085f636b70136d40dbb379d358979a",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "e05b900fd70dfb8271bcb208",
+        "title": "El circo SUB",
+        "start": "2026-12-21T16:30:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53631&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "075249ee8dbfa0d04fbd6202d287e79b@mexico-city-cinema-calendar",
+      "fingerprint": "07a7267f32d17078da8f412876c13c83bf84f4be7385edfdf7338e8995d365fa",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "a179e6e3d9da6352ebb0dff7",
+        "title": "El sol sale para todos",
+        "start": "2026-12-21T15:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53627&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "c3c1e4f05cfee586fbf331b7a214ab14@mexico-city-cinema-calendar",
+      "fingerprint": "5b5dfa603492993f952dc89876802ae67f7530cb5e34a2896bdfad207331405f",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "14061d4552351fac02411f16",
+        "title": "Hasta un momento más tarde",
+        "start": "2026-12-21T14:30:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56895&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "e111a99d8a46e7cb0e10e56f6a2b76f1@mexico-city-cinema-calendar",
+      "fingerprint": "acadcf1be7f52d0588e50d5a10717bb55e08ccadebf8865c6447b36573d1db4c",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "0bf1dee02b824b256de4534b",
+        "title": "Hasta un momento más tarde",
+        "start": "2026-12-21T16:20:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56920&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "d9e3e6d0d3ece109e4c5ac285f81bd72@mexico-city-cinema-calendar",
+      "fingerprint": "644d5b9d1fa54ee34d4b7c131b8e07a0daef9cb09d5c20b4411ac08f598cdd25",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "dd6bd80441a642ce9a4a686f",
+        "title": "Hombres íntegros",
+        "start": "2026-12-21T13:00:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18065&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "5ed10788bdadc7eaad5579ca43a852b9@mexico-city-cinema-calendar",
+      "fingerprint": "d2ea067b5f4e7388cc0b4cf3b41d713233a0be2155baad1a12a4f7038085a1e5",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "d7b388a763a9cbe556be7b2d",
+        "title": "Hombres íntegros",
+        "start": "2026-12-21T15:00:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18066&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "8176c7c1e069f26cc93c9f613699d848@mexico-city-cinema-calendar",
+      "fingerprint": "4020a1db46bb74f0667225a4a2746ec6fab6f01e0898a5878b2fed96760344a7",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "629e622c05883ff0b87d27dd",
+        "title": "Hombres íntegros",
+        "start": "2026-12-21T17:10:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18067&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "155b0fd2a25bdf3ab792b6a5e3625f4d@mexico-city-cinema-calendar",
+      "fingerprint": "5ed4259cc2a4f73677ff87ff136a1c232ca2c6a4119597f586e4b21182b67227",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1394c3f5ec714f2511ffe819",
+        "title": "Josephine. Fragmentos de un crimen",
+        "start": "2026-12-21T14:20:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56885&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "92f4db2da15695fe5c5241034e1800e8@mexico-city-cinema-calendar",
+      "fingerprint": "19be5f50b244583b1a49096e27605ba27f14bdc1c4f908ab95f296be8429bcd4",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c7c2115f394ebdbe50d41bae",
+        "title": "Josephine. Fragmentos de un crimen",
+        "start": "2026-12-21T16:40:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56892&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "2139db67f7bd1e61167acd9a6467bc00@mexico-city-cinema-calendar",
+      "fingerprint": "99b816205b26a7576f3828138b2a58e78b65bd7c0c82e491532675a73071022d",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9ae3a380bac0b57c2307f753",
+        "title": "Josephine. Fragmentos de un crimen",
+        "start": "2026-12-21T14:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53620&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "34a3e507ad5efde8245d473cf3ae8fda@mexico-city-cinema-calendar",
+      "fingerprint": "ee36dcb51d26ec4ebc3e833a7be5b3ebe11954b5bd032aa4ac347a1dc5e2bdc6",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "0555df4ecb1f4c0a30f4ebbb",
+        "title": "La cena",
+        "start": "2026-12-21T13:15:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18055&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "629c09700e1ec6a40dd5123a24de8191@mexico-city-cinema-calendar",
+      "fingerprint": "7a11abd03839dadb246f0f10bb280e7f2c350823dbc309f3ed0fcdc3e222e5af",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "23ff858956bbbaa077107533",
+        "title": "La cena",
+        "start": "2026-12-21T15:25:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18056&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "b5955c42c6be574bc2f5c08123157c68@mexico-city-cinema-calendar",
+      "fingerprint": "b1c3594cf6fd0710f6f175be41dfa21a52b58c76997f291f46354c16ad4f84d2",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "246500fc7ba1c2502be7278e",
+        "title": "La cena",
+        "start": "2026-12-21T17:40:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18057&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "289c47c21179edf033de1899711e808f@mexico-city-cinema-calendar",
+      "fingerprint": "23f209ed9c349f7febbaf9b63410320b7441e2dfb016a9c97ff817ad6f9c7042",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "246fb4bf1e7332f14d72126f",
+        "title": "La cena",
+        "start": "2026-12-21T16:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53600&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "a5dfd3ac33d0315d716604cf5db70a2a@mexico-city-cinema-calendar",
+      "fingerprint": "ed5f80ddfccb14e8ff9cdae3fdfedd5ddd50c8e92ef99f6e6e8e49b38230dd8e",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "928cbb89462d63612294f990",
+        "title": "La eterna adolescente",
+        "start": "2026-12-21T13:40:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56880&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "9ff1ef73b79c1f98c8a5679c0eb8f309@mexico-city-cinema-calendar",
+      "fingerprint": "eac7418bc2d8167f3128aa7f283ceaa1412385abb247ab55a6c4018af10df8d0",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "b8d5f5053ffc3462d2add495",
+        "title": "La eterna adolescente",
+        "start": "2026-12-21T16:00:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56898&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "b4909b8656dd4081f8f11fc140d85aa1@mexico-city-cinema-calendar",
+      "fingerprint": "0e755e566d2c5c37761d4b3e56f2aed074fd3f0e9500504529e6a44e8e369f10",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "fd20f81a5a9d12c4e00f1fa3",
+        "title": "La eterna adolescente",
+        "start": "2026-12-21T18:20:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56897&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "f4228219100ae18bed1238092ad274e7@mexico-city-cinema-calendar",
+      "fingerprint": "01beea57cd28f3ddb33ef98ab429d706dbf850f6d640edfdabaa2ead23cbf8fc",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "230801618559929dcc98b8a9",
+        "title": "La eterna adolescente",
+        "start": "2026-12-21T16:30:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53632&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "a58415e8a4c68ca69a3cea547fbad72e@mexico-city-cinema-calendar",
+      "fingerprint": "f654de0f5ddd283c1189ce3ef0f23da021ada52ecdadbe9869f950ff9808c06f",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "f19145b229381e3d14b5fe3a",
+        "title": "La venganza del Charro Negro",
+        "start": "2026-12-21T14:45:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53625&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "45bb5635ef0267a1389adfb97f86b2bd@mexico-city-cinema-calendar",
+      "fingerprint": "1fd06f1e8979efad238d7e9b30624a4b48515fe37c332f4a06529065ef66661b",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "aa54b766615b9447ba0fb829",
+        "title": "Las hijas del viento",
+        "start": "2026-12-21T13:10:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56884&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "96cb6b3a308bd5937d58986ca80ecb16@mexico-city-cinema-calendar",
+      "fingerprint": "0ee8c958db1095359164f74531597b74f34bb1a5b60604ddcaeb1865b8960edb",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "d9292ba9afdd37145cdfd8fe",
+        "title": "Las hijas del viento",
+        "start": "2026-12-21T15:10:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56890&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "5cb90cecf3be840efca88a14297b0511@mexico-city-cinema-calendar",
+      "fingerprint": "a4b1176cbba5d2cd046210b151bf83ea897304ae727edee797c1c4a4525d24f0",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "be2e281e792e003a92d85d51",
+        "title": "Las hijas del viento",
+        "start": "2026-12-21T17:10:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56889&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "6e19300e76bdb75a522b0213b8000030@mexico-city-cinema-calendar",
+      "fingerprint": "e765118b3bcee685e5f5ac95dd1e424d250922e39d91fedaa04509aeafa004b5",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "2416f1508b370cc767da0d3b",
+        "title": "Marcos. Otro mundo es posible",
+        "start": "2026-12-21T18:15:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53612&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "350d31214f875c9a98c5f7503dcee528@mexico-city-cinema-calendar",
+      "fingerprint": "8550f8f5775a3e003ac23c0df89ed9e93ef2ba097f5152915cb203d7bcba2a1a",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "ded55bc437c468a764195517",
+        "title": "Mi amigo el sol",
+        "start": "2026-12-21T14:50:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56877&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "81e00bf3316e667bc4bc6388f6d61fd5@mexico-city-cinema-calendar",
+      "fingerprint": "40c008c522c8c16107449043e906343de94758620e7987c78f1dd179c20d6a42",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "465b12b3e4a7807627ce4a86",
+        "title": "Mi amigo el sol",
+        "start": "2026-12-21T16:50:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56909&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "1b2d790b49beb7a51aa514ca47cb8c8c@mexico-city-cinema-calendar",
+      "fingerprint": "1f735c0bd416d72c10ca9a999a7ba881d2ea7039261d0941192ba388aa90a44c",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "e14cb7cdd1baa4afe8f6d37c",
+        "title": "Mi amigo el sol",
+        "start": "2026-12-21T14:30:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53624&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "002a2301ab753cab075481e3780da813@mexico-city-cinema-calendar",
+      "fingerprint": "c4fd6d3650c11ac9582bd15b4a1821be1ced1ec796c9ac2c483e4907faa449a7",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "38dd83e8812592e7cabfbe0a",
+        "title": "Mi robot y yo",
+        "start": "2026-12-21T14:00:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18074&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "51050ceac613073939b2152b54af9a93@mexico-city-cinema-calendar",
+      "fingerprint": "947e45a7a79b2f19d19681b8b392c4fb8bb2417d05b5f647a8ca61660dd3a00f",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "f5093a132dce36fb92b3c975",
+        "title": "Mi robot y yo",
+        "start": "2026-12-21T18:00:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18076&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "d528f24f6974df28e3d5e12d73875af9@mexico-city-cinema-calendar",
+      "fingerprint": "b05065a990efde56dd7610fc33d1a302da6c5b431abe1b935cc6871a6cc7faee",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "842d25aaa826dd0469b1e34a",
+        "title": "Mi robot y yo",
+        "start": "2026-12-21T13:30:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56883&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "a0f89c20371c304d98209794d9092859@mexico-city-cinema-calendar",
+      "fingerprint": "b9fd8b77e56793513fe9776f53589720a8689697eae2c868388f0a135cccd588",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "e13c7b63aa108d87e1514bd8",
+        "title": "Mi robot y yo",
+        "start": "2026-12-21T15:30:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56887&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "b452d15d74231fed9b63d98600b4989d@mexico-city-cinema-calendar",
+      "fingerprint": "b2b29697279a6d4702bd04f30313dd9b8ac692da38dd0efd2fccb59a5659f657",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1ca0258f83da3567588b4685",
+        "title": "Mi robot y yo",
+        "start": "2026-12-21T17:30:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56886&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "ec45807e75100936e42bb8d5a9592182@mexico-city-cinema-calendar",
+      "fingerprint": "c0df5f7acba20f7b415556765d6c75e68cdbaa0cfe277557cb9e29977d5f33fa",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "8e041725abc70cd5a6bccfc4",
+        "title": "Mi robot y yo",
+        "start": "2026-12-21T15:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53626&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "abf3760a9c035257d8a0ae39373f7c50@mexico-city-cinema-calendar",
+      "fingerprint": "71c2f7e24a85af5534fa6e84845dba43577e50c63acdb1d0230261fd16c7d95f",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "e86abbef052ddaedd51707c1",
+        "title": "Mi vecino Totoro SUB",
+        "start": "2026-12-21T14:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53621&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "b1f4ec9a135fe3ceed1473e6fab357ee@mexico-city-cinema-calendar",
+      "fingerprint": "d63eb44e5e10d9021662ee5edfbc60b7019a013b38a2dab3859ef245f84d6a4d",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1413148efbe7e2cbafb72b2c",
+        "title": "Minotauro",
+        "start": "2026-12-21T13:25:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18059&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "d09271c06c773fbc82d114e5436792be@mexico-city-cinema-calendar",
+      "fingerprint": "247dbc1af98c0b5da63350e4b826802c572ebd8f61e0f6ec90ba80843ce947a3",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9775607401a6fd34905b0347",
+        "title": "Minotauro",
+        "start": "2026-12-21T16:15:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18060&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "a1b27685c42eaa9a4e1cdf1c4066694c@mexico-city-cinema-calendar",
+      "fingerprint": "973d122f18e59f07c1f4f416bba9bb99541211206a0f928c52af3fc6f707f8c8",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "ad8445cc2194741060424ebf",
+        "title": "Minotauro",
+        "start": "2026-12-21T17:30:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53635&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "7a17585dc90af985cff8c8bd518e1009@mexico-city-cinema-calendar",
+      "fingerprint": "4286c6f4f30320dad2c06b25b2ce2c0a17bf769015cca7d084d0c7f50f3a2050",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "dae62f59f57addebe9be3006",
+        "title": "Muña Muña",
+        "start": "2026-12-21T16:30:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53633&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "0fadfa15898683243abc30b186b95ad8@mexico-city-cinema-calendar",
+      "fingerprint": "0f523318d8bc7d73b97fb20dec28c64bbfa58bf16d0cac569017625111b9ba38",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "39ee692610a3b04440c9524c",
+        "title": "Naza",
+        "start": "2026-12-21T14:15:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53622&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "3411d7af3f32782fbe6c064e17f18edc@mexico-city-cinema-calendar",
+      "fingerprint": "9d39dec999e537061f693fef8dd5d56d4f028937a83ffeb21d82c5a5fe838e61",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "01eae60e463f6ce7ff86dd1e",
+        "title": "Palestina 36",
+        "start": "2026-12-21T14:30:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18062&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "63193acdd69573787a5e7186cfa5196b@mexico-city-cinema-calendar",
+      "fingerprint": "5623f3be87f43becdce36b0c1752f6c95e17a0853d11e5f59aa94e1abc63385f",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "7ba1a8204acf9ca01f832dfe",
+        "title": "Palestina 36",
+        "start": "2026-12-21T17:00:00-06:00",
+        "venue": "Cineteca Nacional Chapultepec",
+        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18063&visLang=1",
+        "description": "Zona: Chapultepec\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "ab9dc57cea779252c8921ccfe1ba856c@mexico-city-cinema-calendar",
+      "fingerprint": "b83ce0ae6e8b42bc00f2d309cb3ff155550769ade2d3489969c332d435b092d1",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "b1b6d7d272de55d7b8ae584a",
+        "title": "Palestina 36",
+        "start": "2026-12-21T14:40:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56876&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "16f65f4ca00bcbd97440d185129d8a79@mexico-city-cinema-calendar",
+      "fingerprint": "4d936a0690983b84b408e4d6ea5996d61162dd3346ac3c8efaf7ea0d2ccafaba",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "e433c22e6eaf117d4947238c",
+        "title": "Palestina 36",
+        "start": "2026-12-21T17:20:00-06:00",
+        "venue": "Cineteca Nacional de las Artes",
+        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56906&visLang=1",
+        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "571697cf993e692a8ccfbdb53f84329c@mexico-city-cinema-calendar",
+      "fingerprint": "184dbca63111a7b146bd97bdff0aa1af24fae6ffbb2b26ebdb8248d6f1d35618",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "0865408d2f7a60f17428adba",
+        "title": "Punto de fuga",
+        "start": "2026-12-21T16:30:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53630&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "551ba9e43de81ace52cde0eacaf6796e@mexico-city-cinema-calendar",
+      "fingerprint": "68da4f6e0f05c017d2964a6f6dcee3039072a263c0a43173d8bd9d99dd92c856",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9541f2635719f59be210a0dc",
+        "title": "Río de Sapos",
+        "start": "2026-12-21T16:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53629&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "9c7c8c80a71f823ce9691df50e76eb52@mexico-city-cinema-calendar",
+      "fingerprint": "c161efe64645fa603e60c4d4a4cd367318839c9efcde54729ab32b0c1cfc9895",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "efec1a29d72d7deb077d1e02",
+        "title": "Salvación",
+        "start": "2026-12-21T18:00:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53636&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "1e5ada9874def037bc7c6e003199b771@mexico-city-cinema-calendar",
+      "fingerprint": "1703deee4628ee700975c588a9fb4ac3ed98e577fe9b31e25a2522f4f2974b7f",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "505743b03f2f800e6fd61f1f",
+        "title": "Wildwood: El Bosque Salvaje SUB",
+        "start": "2026-12-21T15:15:00-06:00",
+        "venue": "Cineteca Nacional México",
+        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
+        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53628&visLang=1",
+        "description": "Zona: Xoco\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
       "uid": "bf78d8a9266040f473d6a7950d2b080d@mexico-city-cinema-calendar",
-      "fingerprint": "4a11c6ce68e2e9ce61654451bc3c15dfb1ebfa0fe96447effe50d27bbb447f4a",
+      "fingerprint": "2c555a2e76ef0fa912b2cbcc6c26b9b38267f514908ad77e5240cc112ff0a32d",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "d6b6b9c2e8ef7f730398f891",
@@ -31926,7 +31944,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/dune-parte-3",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -31935,7 +31953,7 @@
     },
     {
       "uid": "1044b66ed612abd871ffb3efef8abc76@mexico-city-cinema-calendar",
-      "fingerprint": "043573b599f600d34905dc10197fe0fd2867b472a58898f48b3667694153b9b3",
+      "fingerprint": "dbda97491335ce4bc963b3eb43b46e9e8456470ac6d79a0722f6a91689aaf1e2",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "a6853a672bd0cc0ea3e0fe43",
@@ -31944,348 +31962,6 @@
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescente-1000000012",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "338e3f2a3cbdc2b0f66641a2399f6d28@mexico-city-cinema-calendar",
-      "fingerprint": "91afee2f18477acf89f85268e19304c9849e6a931427ab19f09078b95a51b652",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "349661e3d6a3d8d941f8aef2",
-        "title": "LA ETERNA ADOLESCENTE",
-        "start": "2026-12-22T18:00:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/la-eterna-adolescente",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "0660654e3738b2eda4d1d5f34d86f4c0@mexico-city-cinema-calendar",
-      "fingerprint": "54470c661c703f68ad86afb0e6aab97200c2b5d9d87cdbe7148758cd869defc4",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5725a70861c037f0d9eb7845",
-        "title": "MINOTAURO",
-        "start": "2026-12-22T17:20:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/minotauro",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "acffaa0b1c4ab93898a72f6aba4b3f96@mexico-city-cinema-calendar",
-      "fingerprint": "9e019a6962682744cb5e06c2559d3d7566f40792e5a9a5aa054fa53df592b755",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "7f854e43815b3776b9da1358",
-        "title": "Palestina 36",
-        "start": "2026-12-22T14:45:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/palestina-36-588730",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "a8c7bb4501ab5945417abef50298f877@mexico-city-cinema-calendar",
-      "fingerprint": "19975154b1556a6220474241b146f22f12c88898da5b81ea1df76cf5cad1c684",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c90be0f0ed25af7f7fae8b92",
-        "title": "¿A DÓNDE VAMOS, COYOTE?",
-        "start": "2026-12-26T15:30:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/a-donde-vamos-coyote-1000000008",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "5cea8cd10552993afefef5793716ba9a@mexico-city-cinema-calendar",
-      "fingerprint": "011c69ad723d83b8de4c3ba702aba1fb4a35f04ba5cc2de2cf430374f33d4437",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "be958253e00d250bb82df164",
-        "title": "COBARDE",
-        "start": "2026-12-26T21:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "e3967df45f9bd922ce61438fa2cd814a@mexico-city-cinema-calendar",
-      "fingerprint": "341fce999261748416c22a680c05f741f37f889d414b5b2b095865464eecb8c6",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "8a7ef0004039c42f9674df83",
-        "title": "LA ETERNA ADOLESCENTE",
-        "start": "2026-12-26T19:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescente-1000000012",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "2b517bcced862d006ae2529b17c4f7e5@mexico-city-cinema-calendar",
-      "fingerprint": "a18679a4d72aa6426c95148f4934300486a51a898f7bc1db4b6731df9c520332",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9fd63adaf566f219f0edb2df",
-        "title": "DIPLO EN EL REINO DE LOS DIBUJOS PERDIDOS",
-        "start": "2026-12-27T16:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/diplo-en-el-reino-de-los-dibujos-2196",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "48ca2697c17e9bcf3bcbf776e7b3c8f5@mexico-city-cinema-calendar",
-      "fingerprint": "66878d374bb24fcded69668dcde2bc79aa7d0d06a45c5635e5966bee10f0ad35",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "10cee92a6e4c6ce4d4e74599",
-        "title": "COBARDE",
-        "start": "2026-12-30T20:30:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "8df79297fa04d8dfa1f17841701fa5b7@mexico-city-cinema-calendar",
-      "fingerprint": "b6432e45aeb00d92e1c9bb2036b420899f0bcfd93155806418e306860a394085",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "b11e30d59a41cb34b6a442ec",
-        "title": "AMANTES DE LO AJENO",
-        "start": "2026-12-22T15:40:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "af0b94e9d41a22de527e048cbf1ebec3@mexico-city-cinema-calendar",
-      "fingerprint": "012ae34c209bd77644b6aff6c2d273a51c529e2000fb314e529e811ca2e38afc",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "859c62fe7b8894e91c97cd92",
-        "title": "Ciudad de muertos",
-        "start": "2026-12-22T17:40:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "ca02b6cf05076305da3aa13bd45d664f@mexico-city-cinema-calendar",
-      "fingerprint": "4020a9678a4db3c4e815b9fe643174cf5596dea897da41ee5f133cd7893186e5",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "f58229a239bac9c7b021ef1e",
-        "title": "HASTA UN MOMENTO MÁS TARDE",
-        "start": "2026-12-22T14:00:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/hasta-un-momento-mas-tarde",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "67f26040b90b37e544293a2314487e1a@mexico-city-cinema-calendar",
-      "fingerprint": "db2cf90a3bbe87b9d8f9a4742c0b6c56c3d7e5feac5c2a4a91a7af4127928282",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5f42723a0078f2923d9884ee",
-        "title": "LA VENUS ELÉCTRICA",
-        "start": "2026-12-22T17:45:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/la-venus-electrica",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "d3044da20c8646a0f7bab4991f73493b@mexico-city-cinema-calendar",
-      "fingerprint": "6979273349ee2e37e31d811e896bb03c6cde7a38f83c44578a003a8e928fa20f",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "525c22adef8a2a1e8b126a86",
-        "title": "NAZA",
-        "start": "2026-12-22T13:45:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/naza",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "8990673d6a690d5e9af3637ca36ab5f2@mexico-city-cinema-calendar",
-      "fingerprint": "ff6a0ee52374dd99b9a9b3a0f618ed0d94d9f32db4bda04c448fd1dc0df11f8a",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9021baeb57e96edc3c1042c6",
-        "title": "PETARDOS & MAGNOLIAS",
-        "start": "2026-12-22T13:30:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/petardos-magnolias",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "53e2304c080a9ef23827a557bd9c719f@mexico-city-cinema-calendar",
-      "fingerprint": "5a16685e5ef9c0eb470fbceeede977e84302c70cd9b6152366951dc0f2ae96c3",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ef8a541c07e51a11df0fb692",
-        "title": "RAY GUNN",
-        "start": "2026-12-22T15:30:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/ray-gunn",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "539dce2e6785eccbf9877a46853d9561@mexico-city-cinema-calendar",
-      "fingerprint": "18bdb1427771992ef76abbf6c34ab698bb5ddea3316ea527035fd7a90f3ebfa4",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c9c9fbd0ef6d236527bd2873",
-        "title": "AMANTES DE LO AJENO",
-        "start": "2026-12-23T15:40:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "94712b517b9fe4e1f7becf125f4b11bd@mexico-city-cinema-calendar",
-      "fingerprint": "6ba29bb5d0be2f90fcd761469c7bb766904f9f5d2de23009110f567379507631",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "cfbb4e356ef13fadb4a950f1",
-        "title": "Ciudad de muertos",
-        "start": "2026-12-23T17:40:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "9c4e78fd5c5744151680bca96fc3d32b@mexico-city-cinema-calendar",
-      "fingerprint": "36deb6d5c316152aff725a8bd373ccd5e696493538ec342ed8048ab9cc7cbfb8",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "11b8d251add53341213354b7",
-        "title": "HASTA UN MOMENTO MÁS TARDE",
-        "start": "2026-12-23T14:00:00-06:00",
-        "venue": "Cinemanía Loreto",
-        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
-        "url": "https://www.passline.com/sitio-evento/hasta-un-momento-mas-tarde",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "8ae14d7721de32984fe6ed7358d5ea2f@mexico-city-cinema-calendar",
-      "fingerprint": "b03a6d6c5a717710f3a8786853c67db5c89718312dc6d45fb4c62304a4c6185c",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c289909ddfdb4840e3db2a30",
-        "title": "HOMBRES ÍNTEGROS",
-        "start": "2026-12-23T20:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/hombres-integros-1000000016",
         "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
@@ -32294,13 +31970,13 @@
       }
     },
     {
-      "uid": "79680ca68a420766f2439a480c3201ae@mexico-city-cinema-calendar",
-      "fingerprint": "4b723853e0791dca1a1b0d67bdd3c90649b6f26b9044763c6f2b472ba27065b7",
+      "uid": "338e3f2a3cbdc2b0f66641a2399f6d28@mexico-city-cinema-calendar",
+      "fingerprint": "6e86b543831960c29378f253c8bcae1b5a01756670a981eb5a3d15428538ccd9",
       "event": {
         "source": "hay-cine-cdmx",
-        "source_id": "dae6c5c6e01193d4eefbb18d",
+        "source_id": "349661e3d6a3d8d941f8aef2",
         "title": "LA ETERNA ADOLESCENTE",
-        "start": "2026-12-23T18:00:00-06:00",
+        "start": "2026-12-22T18:00:00-06:00",
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/la-eterna-adolescente",
@@ -32312,8 +31988,350 @@
       }
     },
     {
+      "uid": "0660654e3738b2eda4d1d5f34d86f4c0@mexico-city-cinema-calendar",
+      "fingerprint": "f4ef5ba667d02754fcc3ebce48a1d95289861ee5b6dcc1364fe9a109c5b1a91d",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "5725a70861c037f0d9eb7845",
+        "title": "MINOTAURO",
+        "start": "2026-12-22T17:20:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "acffaa0b1c4ab93898a72f6aba4b3f96@mexico-city-cinema-calendar",
+      "fingerprint": "6df54bb92e2ba428bea8df25011ecd579f605fb85a58464dd36d7b4cb8a66a55",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "7f854e43815b3776b9da1358",
+        "title": "Palestina 36",
+        "start": "2026-12-22T14:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/palestina-36-588730",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "a8c7bb4501ab5945417abef50298f877@mexico-city-cinema-calendar",
+      "fingerprint": "e0f84e9bc3463d31ce746086f24e5c7708e76a36c435e912bfee4d8b447a70a3",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c90be0f0ed25af7f7fae8b92",
+        "title": "¿A DÓNDE VAMOS, COYOTE?",
+        "start": "2026-12-26T15:30:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/a-donde-vamos-coyote-1000000008",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "5cea8cd10552993afefef5793716ba9a@mexico-city-cinema-calendar",
+      "fingerprint": "5f51d9fc372e0f80082ea2590790686bbcb56608b0feefe65af7e1f77c6385a8",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "be958253e00d250bb82df164",
+        "title": "COBARDE",
+        "start": "2026-12-26T21:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "e3967df45f9bd922ce61438fa2cd814a@mexico-city-cinema-calendar",
+      "fingerprint": "ec42855c83aa4d68383f064f27cd77e2a9588adae171a728e804d66af57aae99",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "8a7ef0004039c42f9674df83",
+        "title": "LA ETERNA ADOLESCENTE",
+        "start": "2026-12-26T19:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescente-1000000012",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "2b517bcced862d006ae2529b17c4f7e5@mexico-city-cinema-calendar",
+      "fingerprint": "b2a14d31b69b5a0c5191382905b8091d57e3bf374a7ac492a7f3467a6a42447b",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9fd63adaf566f219f0edb2df",
+        "title": "DIPLO EN EL REINO DE LOS DIBUJOS PERDIDOS",
+        "start": "2026-12-27T16:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/diplo-en-el-reino-de-los-dibujos-2196",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "48ca2697c17e9bcf3bcbf776e7b3c8f5@mexico-city-cinema-calendar",
+      "fingerprint": "5ac8c47a06164de9d92434817086872a4f949d917b41a2d8451cc27b3bd9e606",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "10cee92a6e4c6ce4d4e74599",
+        "title": "COBARDE",
+        "start": "2026-12-30T20:30:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "8df79297fa04d8dfa1f17841701fa5b7@mexico-city-cinema-calendar",
+      "fingerprint": "e11a305675be6a5fea3aed2825a24ecd19aee6483e352e1eb10531c5c9f621f4",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "b11e30d59a41cb34b6a442ec",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2026-12-22T15:40:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "af0b94e9d41a22de527e048cbf1ebec3@mexico-city-cinema-calendar",
+      "fingerprint": "451444169d2308bf8c6ddbb481a7c248ef7455a90eb1363ab474a700cac52227",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "859c62fe7b8894e91c97cd92",
+        "title": "Ciudad de muertos",
+        "start": "2026-12-22T17:40:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "ca02b6cf05076305da3aa13bd45d664f@mexico-city-cinema-calendar",
+      "fingerprint": "920503ef631ec4c25512968933989c125070e39e5fa4f01a3fe54b474e89cbc7",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "f58229a239bac9c7b021ef1e",
+        "title": "HASTA UN MOMENTO MÁS TARDE",
+        "start": "2026-12-22T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/hasta-un-momento-mas-tarde",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "67f26040b90b37e544293a2314487e1a@mexico-city-cinema-calendar",
+      "fingerprint": "9b3223cc87be41999b2228d6d4049b78de7ac5a5fa307f8fb1500c9bed136916",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "5f42723a0078f2923d9884ee",
+        "title": "LA VENUS ELÉCTRICA",
+        "start": "2026-12-22T17:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/la-venus-electrica",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "d3044da20c8646a0f7bab4991f73493b@mexico-city-cinema-calendar",
+      "fingerprint": "fc7f9ac1d20ff4d594824acd6322411e7cc566ebc731ed3128375e3e8efe01c8",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "525c22adef8a2a1e8b126a86",
+        "title": "NAZA",
+        "start": "2026-12-22T13:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/naza",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "8990673d6a690d5e9af3637ca36ab5f2@mexico-city-cinema-calendar",
+      "fingerprint": "9270a8489139c6b3c5bd155aa4bca0fb683891576f78d4bc6d4550a21b12b4c2",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9021baeb57e96edc3c1042c6",
+        "title": "PETARDOS & MAGNOLIAS",
+        "start": "2026-12-22T13:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/petardos-magnolias",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "53e2304c080a9ef23827a557bd9c719f@mexico-city-cinema-calendar",
+      "fingerprint": "2913db4aaf129346d7bb5226b7f7503de18af2322ef05fbd1e7a8596423dc060",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "ef8a541c07e51a11df0fb692",
+        "title": "RAY GUNN",
+        "start": "2026-12-22T15:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ray-gunn",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "539dce2e6785eccbf9877a46853d9561@mexico-city-cinema-calendar",
+      "fingerprint": "06c7a1c93c717ded73a03cd6305a1af0879b4ed4406189f90b4fed468e4bb896",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c9c9fbd0ef6d236527bd2873",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2026-12-23T15:40:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "94712b517b9fe4e1f7becf125f4b11bd@mexico-city-cinema-calendar",
+      "fingerprint": "2644787d1641c19148a9d30e478787feab0c7bf38ffe2c6a2897d203782c99d3",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "cfbb4e356ef13fadb4a950f1",
+        "title": "Ciudad de muertos",
+        "start": "2026-12-23T17:40:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "9c4e78fd5c5744151680bca96fc3d32b@mexico-city-cinema-calendar",
+      "fingerprint": "3fefff659c898f85a994763052c9348c32a3c99e40209b1a840f49f4d0c38004",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "11b8d251add53341213354b7",
+        "title": "HASTA UN MOMENTO MÁS TARDE",
+        "start": "2026-12-23T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/hasta-un-momento-mas-tarde",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "8ae14d7721de32984fe6ed7358d5ea2f@mexico-city-cinema-calendar",
+      "fingerprint": "1a36a5d1cb7e78685a41ffeddf6d193de26041550a61a77669cfb5bc625640d4",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c289909ddfdb4840e3db2a30",
+        "title": "HOMBRES ÍNTEGROS",
+        "start": "2026-12-23T20:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/hombres-integros-1000000016",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "79680ca68a420766f2439a480c3201ae@mexico-city-cinema-calendar",
+      "fingerprint": "4c585cd40b6bcd946a7e21bee533312f9630a4707a2b6ee84d4efc849684a8fe",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "dae6c5c6e01193d4eefbb18d",
+        "title": "LA ETERNA ADOLESCENTE",
+        "start": "2026-12-23T18:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/la-eterna-adolescente",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
       "uid": "928c46048ab735754c937d3aac2da0c1@mexico-city-cinema-calendar",
-      "fingerprint": "96292cd4e780785e70c3850443194afacd01d2e94f52dc3ebcdfa821e4dac1f3",
+      "fingerprint": "19efd71a628228c631fa92726eeb4c498c548caab1cc7ceaca522201dde750fd",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f4dffb57121553a52a325c82",
@@ -32322,7 +32340,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/la-venus-electrica",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -32331,7 +32349,7 @@
     },
     {
       "uid": "1e432d50e792a3544e42b6c780019e82@mexico-city-cinema-calendar",
-      "fingerprint": "dee4caeef4744107e06bf0a5f8e4fd2bf6da9d283e451349f0c81acc66c415c9",
+      "fingerprint": "0affaa1d2cf0be6232a0d0eb9360fc7b28bfe07379ad6fad819a7f127bfc3bb1",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "9672427be3fe31cb4dcf5fa7",
@@ -32340,7 +32358,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/naza",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -32349,7 +32367,7 @@
     },
     {
       "uid": "c4c1ac0d4e726427359353d1c05cff6a@mexico-city-cinema-calendar",
-      "fingerprint": "f8eaa7a0e73cad4847d09dbfcf4591915156487ec81b5b7ad7ccc74b4e60c87a",
+      "fingerprint": "b73c68f9d578f83e4b151a2c691effd831ccfb96d8c20fd78efe31b2c4db58c1",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f7d099b4272577a70b604f7b",
@@ -32358,7 +32376,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/petardos-magnolias",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -32367,7 +32385,7 @@
     },
     {
       "uid": "de6d87a2f5dbd4a2021a7c76ddf68549@mexico-city-cinema-calendar",
-      "fingerprint": "74b041c4189978fbf81e70cd5b4dcf62a0b24bc678b455e832131db048adc16d",
+      "fingerprint": "8f3519abf7aa1d94771d40c5d3846993a8ef32339eef4ee7cd3d31337eda4eff",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "85071b4203de2cc0f43415f1",
@@ -32376,7 +32394,7 @@
         "venue": "Cinemanía Loreto",
         "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
         "url": "https://www.passline.com/sitio-evento/ray-gunn",
-        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: San Ángel\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
