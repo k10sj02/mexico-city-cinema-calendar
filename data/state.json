@@ -254,6 +254,24 @@
       }
     },
     {
+      "uid": "dbb76d9d73f5da0edfc5a2dfaef8be7f@mexico-city-cinema-calendar",
+      "fingerprint": "ed820b94bdc2d690d7bcbd5e3a023274bfab62b678ce4527ae4bd8678fb4b6c7",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "f785e87accf7f2a6a39d891a",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2026-12-26T16:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "cd63dd8edfc8378850ae341f71860324@mexico-city-cinema-calendar",
       "fingerprint": "c18e6dfbbacceaf3fd14eaf3c66d58770e9bc39c8105db3a3b77671edeec117f",
       "event": {
@@ -841,6 +859,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53328&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "f4fb13123572b3f1ea0d00a5b1053949@mexico-city-cinema-calendar",
+      "fingerprint": "f89786f5d1000300a88c0f298a04e10d706d064f3408414f6d64fca9b7ca0824",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "fddebcd99fdac43a68ad79dc",
+        "title": "Duna: parte tres",
+        "start": "2026-12-26T19:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/dune-parte-3",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -2036,6 +2072,42 @@
       }
     },
     {
+      "uid": "a21c22f6c12ff920d6b9712bc20b0aee@mexico-city-cinema-calendar",
+      "fingerprint": "1ca23c1d3b36f5ca1159a145994cafaddc2ae4880ab5b8c88643afba768248a1",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "581feb65b54ef6e550dc55d8",
+        "title": "Minotauro",
+        "start": "2026-12-26T16:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "7d822153f520a2ec07c3abfc4fb6db6b@mexico-city-cinema-calendar",
+      "fingerprint": "db3fc97ba31fd871038306a682ff796bf309fc56ae4b5e27d6de8aecec6822ea",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1a9c7c6310f444d7f2deb9d4",
+        "title": "Minotauro",
+        "start": "2026-12-26T19:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "e8c4a425d9c0025c2e1e424b1d5d5bce@mexico-city-cinema-calendar",
       "fingerprint": "bb60bd2b15d4537f927992ee535cd20fa6ae6a9304be54bfb553d84535de2130",
       "event": {
@@ -2234,6 +2306,60 @@
       }
     },
     {
+      "uid": "9f89b1b6e700a1754be633ea3e1174c9@mexico-city-cinema-calendar",
+      "fingerprint": "3fe698f50985f95a5aff4d6cc5bc8328b6fb6aac0756633abc87fb44b98dee7f",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "01ce7ad14a258c19a2fa8372",
+        "title": "Palestina 36",
+        "start": "2026-12-26T13:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/palestina-36-588730",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "5b99ea95aa2326c61fa7ae6c784ff5b1@mexico-city-cinema-calendar",
+      "fingerprint": "f88cbb5a1e9a12844d0f3d2238adb01fa94fe1ef160e5b7e18533fef47f2dce8",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "587614020c59b429474e2a68",
+        "title": "PUEDES VERLO TODO",
+        "start": "2026-12-26T14:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/puedes-verlo-todo",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "2a21d8bee6c924d14ff8f2dc055f7142@mexico-city-cinema-calendar",
+      "fingerprint": "dac3a857ba643e36295fd5b04ad41727956d582a97031a60701300ddaa81beb5",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "50aea7382b357e4e01725f1e",
+        "title": "PUEDES VERLO TODO",
+        "start": "2026-12-26T18:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/puedes-verlo-todo",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "8627a7351566a3794922d3017aef48c4@mexico-city-cinema-calendar",
       "fingerprint": "46e71723ca345a1ccc3cf9419b8bd607c6737651b62c4503103f77a13726cdd5",
       "event": {
@@ -2263,6 +2389,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53349&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "14f33a0127a295dbf4dccbc9e6f28232@mexico-city-cinema-calendar",
+      "fingerprint": "a79c0ee09a5824095634d223bb13fdf9cc46f5d6c24d20da5d29ed70e508521d",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "0ba73a69b0bf84d0bb751e7f",
+        "title": "RAY GUNN",
+        "start": "2026-12-26T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ray-gunn",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -2594,6 +2738,24 @@
       }
     },
     {
+      "uid": "ebad1338e065f4358d27fea56b0b249e@mexico-city-cinema-calendar",
+      "fingerprint": "e0494b71e0a1abf00e1dd4c4d6525e137b2c87e493a51605bf5e32f5b658ac45",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "6b8376ba8a2e2fd14e640fa3",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2026-12-27T14:15:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "4a30366d314071e1fe46a3df8f9a53f8@mexico-city-cinema-calendar",
       "fingerprint": "f93e5e627a58c133d2eb8d4479e3cc0784b6efe13783804ade3c1d3fbb107755",
       "event": {
@@ -2695,6 +2857,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53367&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "acc4cf5d85d31f3c6b8b6226c450867c@mexico-city-cinema-calendar",
+      "fingerprint": "f09bb819176f3b6cc43d5321fdde60e071f3eefe58d8e0ffef6f40fdf235506e",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "3a55df0a50eda70f264bb87a",
+        "title": "Ciudad de muertos",
+        "start": "2026-12-27T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -3199,6 +3379,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53369&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "e21d3ef313c541e92eb581223f03cf5e@mexico-city-cinema-calendar",
+      "fingerprint": "f1a5557a14f25b34a12286fa61b0996d1f4b841c8e8b318fb1629c95c328b9a4",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "cdf7700edd6e58c5479c6d63",
+        "title": "Duna: parte tres",
+        "start": "2026-12-27T17:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/dune-parte-3",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -4358,6 +4556,42 @@
       }
     },
     {
+      "uid": "1e7508e6f5c32e33a7fc0eaaebaae6ad@mexico-city-cinema-calendar",
+      "fingerprint": "b2087872a1c7661cc7db26c2e27ad1e35ad9de72da61678311a4fefc1eed7acf",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "b55620af8a774b619ade170f",
+        "title": "Minotauro",
+        "start": "2026-12-27T13:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "cf69239007df384b0a10b341b3f1508a@mexico-city-cinema-calendar",
+      "fingerprint": "80b45bcca090364bed6af09ffbdddcfec02a9efa9a31ae4f1117573f396074ea",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "7642ad1e8982e521615ef586",
+        "title": "Minotauro",
+        "start": "2026-12-27T17:10:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "e5c47c8582dffa0359c0daa476ece965@mexico-city-cinema-calendar",
       "fingerprint": "c0f274d65b15284f7b12017bd8c306fdac5d7e3566d2453814ab0761187a9369",
       "event": {
@@ -4567,6 +4801,24 @@
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/puedes-verlo-todo-1000000003",
         "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "714a230570aa795489528f16c3b6b28a@mexico-city-cinema-calendar",
+      "fingerprint": "25ed27d3c88ec2e0fcb44e7c14748551708c11153398e870a6a2557229ecac94",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "e135a3f7902eb7513fd52532",
+        "title": "PUEDES VERLO TODO",
+        "start": "2026-12-27T16:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/puedes-verlo-todo",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -6842,6 +7094,42 @@
       }
     },
     {
+      "uid": "7865f89bc69070d545c5be3511ddc6a2@mexico-city-cinema-calendar",
+      "fingerprint": "a5f1d77ee445e212b8e46e342cd5fc521a85d9dbfcfa17bf02ac704016213200",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1adc2ca9913e13d0eb64ed8f",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2026-12-29T14:15:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "87981f3e4bb1813b2caea869f9de2ec4@mexico-city-cinema-calendar",
+      "fingerprint": "3c02bde8109ea299aadc4b57f0c7952f291da0544bfacaddce18ed45930406aa",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "5cdb95f4bbb48030d0a8cde7",
+        "title": "Àvia, el jardín de la memoria",
+        "start": "2026-12-29T15:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/avia-el-jardin-de-la-memoria",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "a47ba0dacf4cb0d960b45418895162c2@mexico-city-cinema-calendar",
       "fingerprint": "411a99021653195b690824042b1e6e3eac444628b8faa14f03e9d1555764698c",
       "event": {
@@ -6925,6 +7213,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53731&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "e1473701b36f4700fd6af7e854646b82@mexico-city-cinema-calendar",
+      "fingerprint": "f49288dd14b24747aa2d6c9991a1c9be9880546f39cecef2cc45fa3cd49e7154",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "4c77b57bfd0e8b6340a0879c",
+        "title": "Ciudad de muertos",
+        "start": "2026-12-29T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -7375,6 +7681,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53737&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "fb5ac0170c624d0c82bb0e8df7b4ed60@mexico-city-cinema-calendar",
+      "fingerprint": "06b3267678509488534b21a9126e9bb9e29f31d29812bd076f9a73403ef69c94",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "919f85a4f1abf395ca192fb6",
+        "title": "Duna: parte tres",
+        "start": "2026-12-29T17:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/dune-parte-3",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -7886,6 +8210,24 @@
       }
     },
     {
+      "uid": "95561ab3c025d1435066af9ae2d1efa2@mexico-city-cinema-calendar",
+      "fingerprint": "53f4a13b416450f96f413774c072b956855c13cbeddcc178aed986895b786fd0",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "aa18a750869ef63b307d50cf",
+        "title": "La eterna adolescente",
+        "start": "2026-12-29T17:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/la-eterna-adolescente",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "1c72305d8565046c743a5ace9bbfc53c@mexico-city-cinema-calendar",
       "fingerprint": "239f511cb376fa4d284c55c3502f1ac5523c2c6707adc836d529eac10b368db1",
       "event": {
@@ -8354,6 +8696,24 @@
       }
     },
     {
+      "uid": "2b045b7d8b12df509a1bc55a1b6f9f12@mexico-city-cinema-calendar",
+      "fingerprint": "9c625285b8d0e73e69b93f5b99aa545f41c26a1fa1ffbf9c669d0c11f915c30d",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "05ecdd703b9252c31d9c346a",
+        "title": "Minotauro",
+        "start": "2026-12-29T17:10:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "dcab87fecf994fcc63cc8e228d032820@mexico-city-cinema-calendar",
       "fingerprint": "fd309edc42cd72d6bb504a162b7e122f65e967c660c26ca43f1a2949674b85e5",
       "event": {
@@ -8552,6 +8912,24 @@
       }
     },
     {
+      "uid": "0cff185059763ece878fdeaf2d506e97@mexico-city-cinema-calendar",
+      "fingerprint": "c446113e8da65293830838fa35db7dbe12ac7e299a7157adc1b158e11e8f3858",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9d590eda885ef58b314711dc",
+        "title": "Palestina 36",
+        "start": "2026-12-29T14:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/palestina-36-588730",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "6067980edc777e50e8b7cb4e6a8a7e17@mexico-city-cinema-calendar",
       "fingerprint": "8bbaa1bf47b7c6f2e59368e7205479dc7da4f0f8955cf0bcd4bdce88d7d91802",
       "event": {
@@ -8563,6 +8941,24 @@
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/puedes-verlo-todo-1000000003",
         "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "bcae824e6af66041b06857d19562fa33@mexico-city-cinema-calendar",
+      "fingerprint": "29cedec262758778aebeac6c26f467a89ab1ce0af114183143e8ca51341d41c9",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "083b12445ebcd182cb5a9f2f",
+        "title": "PUEDES VERLO TODO",
+        "start": "2026-12-29T16:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/puedes-verlo-todo",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -25815,7 +26211,7 @@
     },
     {
       "uid": "a8c7bb4501ab5945417abef50298f877@mexico-city-cinema-calendar",
-      "fingerprint": "135b0e5883eeea37b001e8a43e671e310805bb2da3ad9c8f86339ae8915e1a46",
+      "fingerprint": "b0511fb359acc73d3bb904f5c0b2df254501b0791b2fdf9906f41010f8321030",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "c90be0f0ed25af7f7fae8b92",
@@ -25824,7 +26220,7 @@
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/a-donde-vamos-coyote-1000000008",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -25833,7 +26229,7 @@
     },
     {
       "uid": "5cea8cd10552993afefef5793716ba9a@mexico-city-cinema-calendar",
-      "fingerprint": "e4fbf8b4d3330640ba30d6e2c473408cb9c8e5a852d317e6c84f0975923e2863",
+      "fingerprint": "3565227d1679abf80f58e40744fb128f73b9663f9b50356945d075fe6b3ff0f8",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "be958253e00d250bb82df164",
@@ -25842,7 +26238,7 @@
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -25851,7 +26247,7 @@
     },
     {
       "uid": "e3967df45f9bd922ce61438fa2cd814a@mexico-city-cinema-calendar",
-      "fingerprint": "4572dcd5d42498e581896ecffa1ea929b7a43b14de9bb7733bf2ab417301bfeb",
+      "fingerprint": "9a48eaa393a91b7f62f98e514164834f41887d4e93d1ee31d6226e84d1000b36",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "8a7ef0004039c42f9674df83",
@@ -25860,7 +26256,7 @@
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescente-1000000012",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -25869,7 +26265,7 @@
     },
     {
       "uid": "2b517bcced862d006ae2529b17c4f7e5@mexico-city-cinema-calendar",
-      "fingerprint": "d66287c1608b30c19c5cdfe268190e14e93afbd10f8fc45e0abdc4e33e511620",
+      "fingerprint": "98ef5aad1e0ea1afcda2d73de6d2090292f31f7f5638b1e60406e3efc76be7c3",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "9fd63adaf566f219f0edb2df",
@@ -25878,7 +26274,7 @@
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/diplo-en-el-reino-de-los-dibujos-2196",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -25887,7 +26283,7 @@
     },
     {
       "uid": "48ca2697c17e9bcf3bcbf776e7b3c8f5@mexico-city-cinema-calendar",
-      "fingerprint": "182f0833b4349b8ba6bdb7ba12209bdf140b342bf3379dabc2c8d0dc35bfeede",
+      "fingerprint": "ba6c6da5bc0c90d603a03385c279a6de5e62effb4f881652633b7a2933524d55",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "10cee92a6e4c6ce4d4e74599",
@@ -25896,7 +26292,7 @@
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
