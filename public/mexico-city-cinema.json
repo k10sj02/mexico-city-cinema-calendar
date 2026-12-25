@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:14:47.785857-06:00",
+  "generated": "2026-12-25T00:57:24.447800-06:00",
   "count": 1461,
   "evening_count": 719,
   "sources_ok": [
@@ -8,6 +8,6 @@
   ],
   "errors": {},
   "coverage_ends": {
-    "hay-cine-cdmx": "2027-01-13"
+    "hay-cine-cdmx": "2027-01-14"
   }
 }
