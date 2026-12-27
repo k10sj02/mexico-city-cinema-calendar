@@ -6950,6 +6950,24 @@
       }
     },
     {
+      "uid": "046f3e62070af3499e63704f0002b95f@mexico-city-cinema-calendar",
+      "fingerprint": "1ce322e436145d4532b00e3cb1586b898800cc4fbbcc44b4e01faea287353f0e",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "2ac34db1b643d8c6ca98b3c8",
+        "title": "Cobarde",
+        "start": "2026-12-30T20:30:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "dd8b2ddd0915e1bf888235db95ffc582@mexico-city-cinema-calendar",
       "fingerprint": "008f3bf4bb9aeef014fd56aa3a38171f2543a50325c5e19b085d7c87dbb79f49",
       "event": {
@@ -23600,6 +23618,24 @@
       }
     },
     {
+      "uid": "7f102619c1a5ddf7f4889415acc71543@mexico-city-cinema-calendar",
+      "fingerprint": "bf6f7b001804ee814bd713055a4bab0a9722731b52cb8e4d0978f27dce41df5d",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "f9a681a10cf753a5e24a37d1",
+        "title": "PALESTINA 36",
+        "start": "2027-01-08T15:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/palestina-36-1000000027",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "c17c5966357b033ac09e5b2831fbd92e@mexico-city-cinema-calendar",
       "fingerprint": "e81d830b2af601c6cb365f456de334f1a8d037da5c0b037f43c8545407558a64",
       "event": {
@@ -23906,139 +23942,67 @@
       }
     },
     {
-      "uid": "046f3e62070af3499e63704f0002b95f@mexico-city-cinema-calendar",
-      "fingerprint": "3bb08e6df3d0499184a5b88db9b3cc80fdf6d7bd5abe5a7deb5092c2904fb8ea",
+      "uid": "6d98a0f0e77e91f90e68b6688d3c925a@mexico-city-cinema-calendar",
+      "fingerprint": "d5abbb5acb23b61df85112a68f9209a436f0d8125cd1387677c761df11d1d572",
       "event": {
         "source": "hay-cine-cdmx",
-        "source_id": "2ac34db1b643d8c6ca98b3c8",
-        "title": "Cobarde",
-        "start": "2026-12-30T20:30:00-06:00",
+        "source_id": "92f7d5654ebf7fb406d86ff1",
+        "title": "LA BOLA NEGRA",
+        "start": "2027-01-16T20:00:00-06:00",
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-bola-negra-1000000025",
+        "description": "Zona: Roma Sur",
         "runtime_minutes": null,
         "language": "",
         "format": "",
-        "status": "CANCELLED"
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "0f52b659827086b5b70a407cc8398f0a@mexico-city-cinema-calendar",
+      "fingerprint": "2a80e9108f7c0eb575e07154f531633c04213d4bf23de96478db2def5612c842",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c13d8b8cfe6c87829d769545",
+        "title": "LA ETERNA ADOLESCENTE",
+        "start": "2027-01-16T15:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-eterna-adolescente-1000000012",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "db1dcf550e678d1e2de6a3b8a0fe8408@mexico-city-cinema-calendar",
+      "fingerprint": "8474e311a5cbf3e54125578e2ad7c276e913ee2e15a22f8429c33c9fe70f1493",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "ba0ad780dac0bb73d5320325",
+        "title": "PALESTINA 36",
+        "start": "2027-01-16T17:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/palestina-36-1000000027",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
       }
     },
     {
       "uid": "58298f181e1c6e37943fa16405fae2dc@mexico-city-cinema-calendar",
-      "fingerprint": "a84886d7f14d584308682613ef725fd0a8acae82dbc9db97fe0b9a956b6ae63a",
+      "fingerprint": "1bbdb9df6c1943e123335cb7a797c4968419893dcc95e8aaf91977b81c234e9d",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f550ec5ea51daa9b75702160",
         "title": "WERFWULF",
         "start": "2027-01-03T18:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonala.mx/movies/werfwulf/",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "3052eaab19793fd672bcaa210f2f80f8@mexico-city-cinema-calendar",
-      "fingerprint": "af0e661a4cd7bb864e9f4ea847b6cbceed39b170f21b4debd2ded7153ea9848f",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "485d84a157f47b0ec49cc3bd",
-        "title": "WERFWULF",
-        "start": "2027-01-06T17:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonala.mx/movies/werfwulf/",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "668e58a7bd7faf0ffe48acb17a795ff1@mexico-city-cinema-calendar",
-      "fingerprint": "c0e85aa8dca8d9f2a2ea637aec5e00ed8ccd94d3c12904a6a5535437fa8e6900",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "eeccc73601a4008f145cabfe",
-        "title": "Cuento de hadas para dormir cocodrilos",
-        "start": "2026-12-29T14:00:00-06:00",
-        "venue": "Cineclub Julia Carranza",
-        "address": "Museo Casa Carranza. Río Lerma #35, Col. Cuauhtémoc, Alcaldía Cuauhtémoc, CP 05600 CDMX",
-        "url": "https://cineenlaciudad.cdmx.gob.mx/pelicula/cuento-de-hadas-para-dormir-cocodrilos/",
-        "description": "Zona: Cuauhtémoc\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "3fdb89061d6731f7bf00cd254fa8f4e4@mexico-city-cinema-calendar",
-      "fingerprint": "13affffc3df77689583c576874a88792323710b16f30617cbaca78d8bd3402f0",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "01abc923e99ddc93ab74e78a",
-        "title": "El expreso polar",
-        "start": "2026-12-29T15:30:00-06:00",
-        "venue": "UTOPÍA Tlallipan",
-        "address": "San Antonio Abad, Col. Centro, Alcaldía Cuauhtémoc, CP 06820 CDMX",
-        "url": "https://cineenlaciudad.cdmx.gob.mx/pelicula/el-expreso-polar/",
-        "description": "Zona: Cuauhtémoc\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "646101d66897befa798f4a388929535d@mexico-city-cinema-calendar",
-      "fingerprint": "a8902245504fc6e7dad6370b81c1eaf613497d834b7835c48b0835e997794279",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ea83424a10dbf98a286685dd",
-        "title": "Realmente amor",
-        "start": "2026-12-30T11:30:00-06:00",
-        "venue": "UTOPÍA Tlallipan",
-        "address": "San Antonio Abad, Col. Centro, Alcaldía Cuauhtémoc, CP 06820 CDMX",
-        "url": "https://cineenlaciudad.cdmx.gob.mx/pelicula/realmente-amor/",
-        "description": "Zona: Cuauhtémoc\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "6dab6aebcc5354ce433e3f6168da18ef@mexico-city-cinema-calendar",
-      "fingerprint": "f3414a7412d68a5ade97521223e885899c993ed30b1b64664f1dbde3027ce71e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "be664523d605057359c7ac08",
-        "title": "Soy Frankelda",
-        "start": "2026-12-30T16:00:00-06:00",
-        "venue": "Barco UTOPÍA",
-        "address": "Anillo Periférico Oriente y Eje 6 Sur, U.H. Vicente Guerrero, Alcaldía Iztapalapa, CP. 09200 CDMX",
-        "url": "https://cineenlaciudad.cdmx.gob.mx/pelicula/soy-frankelda/",
-        "description": "Zona: Iztapalapa\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "94ba4ee8589d66ef3d1037de70eaec95@mexico-city-cinema-calendar",
-      "fingerprint": "e7cbe5897a2237f6a971b36c9985f9eb5cc6f8b95a3dd2cc89471f640d018820",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c17eb78626e4a561905c5895",
-        "title": "WERFWULF",
-        "start": "2027-01-02T21:00:00-06:00",
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonala.mx/movies/werfwulf/",
@@ -24050,8 +24014,116 @@
       }
     },
     {
+      "uid": "3052eaab19793fd672bcaa210f2f80f8@mexico-city-cinema-calendar",
+      "fingerprint": "2a265160eb55038940445a5ef332d35055a0cf4aade89c6716d8adf25209e7b5",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "485d84a157f47b0ec49cc3bd",
+        "title": "WERFWULF",
+        "start": "2027-01-06T17:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "668e58a7bd7faf0ffe48acb17a795ff1@mexico-city-cinema-calendar",
+      "fingerprint": "be6cf60e9e81a05e89d4d27d8051f0dcdccf6558ee9085316fb061980ee10359",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "eeccc73601a4008f145cabfe",
+        "title": "Cuento de hadas para dormir cocodrilos",
+        "start": "2026-12-29T14:00:00-06:00",
+        "venue": "Cineclub Julia Carranza",
+        "address": "Museo Casa Carranza. Río Lerma #35, Col. Cuauhtémoc, Alcaldía Cuauhtémoc, CP 05600 CDMX",
+        "url": "https://cineenlaciudad.cdmx.gob.mx/pelicula/cuento-de-hadas-para-dormir-cocodrilos/",
+        "description": "Zona: Cuauhtémoc\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "3fdb89061d6731f7bf00cd254fa8f4e4@mexico-city-cinema-calendar",
+      "fingerprint": "659cc8696b217c44ecd34e00ba8bf3428c3b9c8e6e3b29b9d297f1e8d9507c64",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "01abc923e99ddc93ab74e78a",
+        "title": "El expreso polar",
+        "start": "2026-12-29T15:30:00-06:00",
+        "venue": "UTOPÍA Tlallipan",
+        "address": "San Antonio Abad, Col. Centro, Alcaldía Cuauhtémoc, CP 06820 CDMX",
+        "url": "https://cineenlaciudad.cdmx.gob.mx/pelicula/el-expreso-polar/",
+        "description": "Zona: Cuauhtémoc\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "646101d66897befa798f4a388929535d@mexico-city-cinema-calendar",
+      "fingerprint": "3333b5ab4bb79c391ea3fd7257692cb1d569730af7fd5ce7c993746735508f22",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "ea83424a10dbf98a286685dd",
+        "title": "Realmente amor",
+        "start": "2026-12-30T11:30:00-06:00",
+        "venue": "UTOPÍA Tlallipan",
+        "address": "San Antonio Abad, Col. Centro, Alcaldía Cuauhtémoc, CP 06820 CDMX",
+        "url": "https://cineenlaciudad.cdmx.gob.mx/pelicula/realmente-amor/",
+        "description": "Zona: Cuauhtémoc\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "6dab6aebcc5354ce433e3f6168da18ef@mexico-city-cinema-calendar",
+      "fingerprint": "d78858c0db95c6d92bf9d49ded78dcbfbaacb4ff3b7e01b79f5164d49c445cfd",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "be664523d605057359c7ac08",
+        "title": "Soy Frankelda",
+        "start": "2026-12-30T16:00:00-06:00",
+        "venue": "Barco UTOPÍA",
+        "address": "Anillo Periférico Oriente y Eje 6 Sur, U.H. Vicente Guerrero, Alcaldía Iztapalapa, CP. 09200 CDMX",
+        "url": "https://cineenlaciudad.cdmx.gob.mx/pelicula/soy-frankelda/",
+        "description": "Zona: Iztapalapa\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "94ba4ee8589d66ef3d1037de70eaec95@mexico-city-cinema-calendar",
+      "fingerprint": "e47941f8e08a570726a968169822aa2b2e1f3966c2c1627f13559497f7494f54",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c17eb78626e4a561905c5895",
+        "title": "WERFWULF",
+        "start": "2027-01-02T21:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
       "uid": "a2ed0ec632634a7af9793bce4dbe63fc@mexico-city-cinema-calendar",
-      "fingerprint": "a4e6c51279435be889af527b2bfe9becd590678af9e25748acb817ba043399e2",
+      "fingerprint": "0959316a656851f64123d677cedf64dea8dd52736bee6c953df384ea695750d6",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "254e0a0844ee78195215b25d",
@@ -24060,7 +24132,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/matine-infantil/los-tres-reyes-magos/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24069,7 +24141,7 @@
     },
     {
       "uid": "ef758948da4e0b9dec1b1e34009e9020@mexico-city-cinema-calendar",
-      "fingerprint": "f7f1eb244ec4196072d1a5f8b0df7ee7c3736260bc38d1e52937fd5a32df19b9",
+      "fingerprint": "96cc4ed176ea7dc3ad1c08579dfb7b2fea36e982d05cc0a07d837a2a38093d79",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "687ac569cde1366a3bb6adc4",
@@ -24078,7 +24150,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24087,7 +24159,7 @@
     },
     {
       "uid": "a9b2a3feba4220738edc4b8de2d84e27@mexico-city-cinema-calendar",
-      "fingerprint": "4604305da5b6160a36f726bc02952658f683ec458557946b800f1dd390c085b1",
+      "fingerprint": "698fd6835eff2588761fb65b5eaed166e83c9efe97952a5793e1127bc65a40f2",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "21a34dd149454e4e184f4784",
@@ -24096,7 +24168,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24105,7 +24177,7 @@
     },
     {
       "uid": "1ba31b8b7308c573d5f1a726b812f317@mexico-city-cinema-calendar",
-      "fingerprint": "06da91eb29e063ea81adfff040d1a5ea63aea5f64f03ecb348dd49e3fc668869",
+      "fingerprint": "792a9555febd69c3899a60543f6375f673e0736966db0e4bc463e3c355cb6f2f",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "77bb94bdb494589e075910df",
@@ -24114,7 +24186,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/matine-infantil/los-tres-reyes-magos/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24123,7 +24195,7 @@
     },
     {
       "uid": "61617a40478f2d7bc72dcb6dec0506b6@mexico-city-cinema-calendar",
-      "fingerprint": "78731f5a48e360862ef396ffbec1b403040e9d83d6e0037c508152c43858ba59",
+      "fingerprint": "3e7f208d4ea1ace952b1074c170bb0cd13419c9115374a5875b60a669e5252ef",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f72c4a2cbe2d1499a0ca70bc",
@@ -24132,7 +24204,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24141,7 +24213,7 @@
     },
     {
       "uid": "c3e40b064210f5a90482350963eb269a@mexico-city-cinema-calendar",
-      "fingerprint": "834a416215d1fe85a4257a0aec544d35f343f0d192f8f470953bd79bc7fd32d2",
+      "fingerprint": "45673252c315dae16eb177c44fe58e714f5dd3ff6aa347c7576b3111d0d9d4fa",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "85ea990606b243e4c0c77d94",
@@ -24150,7 +24222,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24159,7 +24231,7 @@
     },
     {
       "uid": "5e85380ecd18dc90e843b2433bead80c@mexico-city-cinema-calendar",
-      "fingerprint": "272e181020a6b6be6c41e843e8100fcb9dea8ee2a09966fb15a9f8b17209189c",
+      "fingerprint": "c49d6bf3e59ee4db7de669b715376b985fbfe7591f6a7eb1536e7bd8cb21efd8",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "5289f48f80034d015471808a",
@@ -24168,7 +24240,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24177,7 +24249,7 @@
     },
     {
       "uid": "e5133140a94b5cc79464fdad6cc3ebac@mexico-city-cinema-calendar",
-      "fingerprint": "d572330e7766091097cfa313bd8351b1be20b6196d66f923b59270eadd0c54d0",
+      "fingerprint": "1382bb2008c9c703f7fdd6e9e170c26e2f565b75e36463b8c60ece8fc6bbfc6c",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f0b75c059abf931a9296369c",
@@ -24186,7 +24258,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24195,7 +24267,7 @@
     },
     {
       "uid": "6cdb3c9b69acc1f5fa54836d8c11689f@mexico-city-cinema-calendar",
-      "fingerprint": "664fba2742cc61ce90da56f0e39b50e25a34de8f36f4a38c77c25589730c5e04",
+      "fingerprint": "b03dd8976fc8e7f0d984cf5f4b952e7a034271fd8d9713d802aff28a03706770",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "83ba0682fe8cd9418661bcad",
@@ -24204,7 +24276,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24213,7 +24285,7 @@
     },
     {
       "uid": "8a75fd275784dc5811fe650aeb45a494@mexico-city-cinema-calendar",
-      "fingerprint": "d564f53419d92fbf09b05dc6ea641b3c79f9b40bf8aa91c6e706a8d5a355fab4",
+      "fingerprint": "d8c38ad36bbc1b1be15491141dcc4478e3aa2e8c82d474f0fb82066f8b04d03a",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "98a76b18706a6a81846107bb",
@@ -24222,7 +24294,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24231,7 +24303,7 @@
     },
     {
       "uid": "1eb2b08e4ca2dfadcbf1a5e5a7e5f12c@mexico-city-cinema-calendar",
-      "fingerprint": "46cc9a2228a832f92b32e3156e13002b527363d54a62ea6ff533fb0584aadd01",
+      "fingerprint": "4cac750df1659ca46c9b2ce0db640cd4ca37395998e4d0a1ab841917ab1c74bd",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "c82a219559f46e2345cbf8c5",
@@ -24240,7 +24312,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24249,7 +24321,7 @@
     },
     {
       "uid": "c3f87a7d7c61e20d55a2fc4e6dfe4388@mexico-city-cinema-calendar",
-      "fingerprint": "a093363feba706cfe093528361fff38ca7b2ac3381a8006c6de7d7c01c42954e",
+      "fingerprint": "f35ba5dc235946c8d69c93543c24b400a30ace9fffd4507064bfd5c0650af215",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "60216f0b38692982ccf5efbf",
@@ -24258,7 +24330,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24267,7 +24339,7 @@
     },
     {
       "uid": "2b517bcced862d006ae2529b17c4f7e5@mexico-city-cinema-calendar",
-      "fingerprint": "cc38998e648821ab926030face61ade2ce91e2b8d4f452ea6154137109bf77b7",
+      "fingerprint": "e499ddf565e57b857a57ffaf5c5115fead4cd085d17ee6066ca2e1bcd9ee39a6",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "9fd63adaf566f219f0edb2df",
@@ -24276,7 +24348,7 @@
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/diplo-en-el-reino-de-los-dibujos-2196",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -24285,7 +24357,7 @@
     },
     {
       "uid": "48ca2697c17e9bcf3bcbf776e7b3c8f5@mexico-city-cinema-calendar",
-      "fingerprint": "ad144f41dadc38e0972d81497c31184f45a11b9d895d317bea9b9fdffb0c6840",
+      "fingerprint": "c6cc662dd64ce01838177914d03b68296000c17c85df67c66d802847b1e602b3",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "10cee92a6e4c6ce4d4e74599",
@@ -24294,7 +24366,7 @@
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/cobarde-1000000014",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
