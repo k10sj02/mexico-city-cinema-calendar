@@ -1838,6 +1838,24 @@
       }
     },
     {
+      "uid": "666eab2e380cef64b153318afaa0df34@mexico-city-cinema-calendar",
+      "fingerprint": "087bbf38d0b4b28c63807768c6822f242386d34f09fb8d46f708aa18a3f1f7c0",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "bc58988aa310b152eec336b6",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2027-01-02T16:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "f2255ad393312049443055b825d477d6@mexico-city-cinema-calendar",
       "fingerprint": "b16a5638adedb3f8c62648c0fb3b9572dccd9bf67b8af47f69ae9f68b245076b",
       "event": {
@@ -2425,6 +2443,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53538&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "f23dd4221cfaec217bd64d078eab9360@mexico-city-cinema-calendar",
+      "fingerprint": "85b467e1304bf951fae8435fb25653ac12f4350911b2f5f2a47a27cb85b8982c",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "6f82f3b0f41e2bd797ed57a7",
+        "title": "Duna: parte tres",
+        "start": "2027-01-02T19:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/dune-parte-3",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -3710,6 +3746,42 @@
       }
     },
     {
+      "uid": "e16a0a9087196ea34b5109d3403d8cd4@mexico-city-cinema-calendar",
+      "fingerprint": "836d83008670b4196a58ac4c9f1eb2ff88259e74cb2258a42eb2037627edea95",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "34aa77eab1b1ac9acb553bf1",
+        "title": "Minotauro",
+        "start": "2027-01-02T16:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "7c8cef526f30c0035ce23e76e6e370d6@mexico-city-cinema-calendar",
+      "fingerprint": "7b0ae077a3c83503cd374f7320dc01bd32cc065a3dfa68240ded7dfaf80dba68",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "61be1bb66200a5d366156ff0",
+        "title": "Minotauro",
+        "start": "2027-01-02T19:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "bde640f8030514583ca3452b1013b1b5@mexico-city-cinema-calendar",
       "fingerprint": "b343b3404ea3b4d784a9382bfd2276a848844e2e99b160615ad5d29cb581b78d",
       "event": {
@@ -3926,6 +3998,60 @@
       }
     },
     {
+      "uid": "1387501453af1ec604b5d37d758aa614@mexico-city-cinema-calendar",
+      "fingerprint": "49892cd7cd78708ff477acf1fd16a975f70c02c0c3d84fb5d6901521d0510257",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "fb642f483fffc85adbedee95",
+        "title": "Palestina 36",
+        "start": "2027-01-02T13:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/palestina-36-588730",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "3421e160834b0a4a7be00321a28477b5@mexico-city-cinema-calendar",
+      "fingerprint": "8b72be6e5c8b978f69d6af7f397179cccf27013e358a1ed081b1b466ed230010",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "a9fe0e9f9466f98d40144c5b",
+        "title": "PUEDES VERLO TODO",
+        "start": "2027-01-02T14:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/puedes-verlo-todo",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "15b189b0adc26224bf900a07acabfa7b@mexico-city-cinema-calendar",
+      "fingerprint": "57d8b10e1325fc7dc50c61f32de0ea10cb0c24ef4bac0fb89acd0ab8ace4d4a2",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "fa6a61b00e3d6acf032fe874",
+        "title": "PUEDES VERLO TODO",
+        "start": "2027-01-02T18:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/puedes-verlo-todo",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "abce92bf8b601b1b1df2aff3c159218a@mexico-city-cinema-calendar",
       "fingerprint": "e1c07cd11d3da079e9cbe7ec852aad2feb0e58f8e67ca92660b0e0cb9bf5035f",
       "event": {
@@ -3955,6 +4081,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53521&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "6e086989e442f1192e6c465c7b82600d@mexico-city-cinema-calendar",
+      "fingerprint": "fbfdd35a0a2216d2d74800c9d1960c0bfb18077418f34e3020080739c360f214",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "baf3ad2c536cc65298518117",
+        "title": "RAY GUNN",
+        "start": "2027-01-02T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ray-gunn",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -4286,6 +4430,24 @@
       }
     },
     {
+      "uid": "143ee1b01607078e6de206711226cd15@mexico-city-cinema-calendar",
+      "fingerprint": "33d744d2e24954aee7514b2c50433405e81855cce7c3c01599eaf5f6f29d32c3",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "2bcbae995b1572f58e460b78",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2027-01-03T14:15:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "5ee7eb64e8ea4f311c5f2137a9449957@mexico-city-cinema-calendar",
       "fingerprint": "660bfaff78ef502a68e60dbeb00ef96863b51c5af9653327eaf411b43905c032",
       "event": {
@@ -4387,6 +4549,24 @@
         "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57343&visLang=1",
         "description": "Zona: Churubusco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "1bb0ab2ca9f2c7997b13477caa4d4b1d@mexico-city-cinema-calendar",
+      "fingerprint": "7917169136213003085f68a49b73d188f7d46ec8591fb9ac4529825fa47e31b9",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "43d3a1932f2f3693a869d7cd",
+        "title": "Ciudad de muertos",
+        "start": "2027-01-03T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -4873,6 +5053,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53836&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "c73dc288dd33434b706546d3d168104c@mexico-city-cinema-calendar",
+      "fingerprint": "4158328fc7657d521bef98d0fb50a61703be290054fa15ab600f9ed3538a6ff2",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "7e2ee18c0d30f22118d32f73",
+        "title": "Duna: parte tres",
+        "start": "2027-01-03T17:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/dune-parte-3",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -6122,6 +6320,42 @@
       }
     },
     {
+      "uid": "e47e7d3758e12cff3a1bb37420436728@mexico-city-cinema-calendar",
+      "fingerprint": "cc71cc6f09478f1e44665156a60ec1facf18ea4b0ca62f1decce24adec193502",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "cf832ae2050a65e7fed9ca88",
+        "title": "Minotauro",
+        "start": "2027-01-03T13:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "55422ab53ff0417a9773792ff11595c2@mexico-city-cinema-calendar",
+      "fingerprint": "7c6794a80e434d259395813795a5bcf9f38a1525727613fe30fa8428302214c5",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "4942333765658625b0c7bca4",
+        "title": "Minotauro",
+        "start": "2027-01-03T17:10:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "7249b51eece42283449139bf7dad7a4d@mexico-city-cinema-calendar",
       "fingerprint": "8340e250db6477a5b8a20f1f00012c555fa8afe4231d4bfdfd0102ca2b663ae6",
       "event": {
@@ -6331,6 +6565,24 @@
         "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57338&visLang=1",
         "description": "Zona: Churubusco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "dcce2ec130db958f33b0c8299c4d8b30@mexico-city-cinema-calendar",
+      "fingerprint": "0b833ebdd646e38a5c443c642670afb64b81adcb41a9bbb95007344b612b7871",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "aeefa73e1a734a67e6f24cc1",
+        "title": "PUEDES VERLO TODO",
+        "start": "2027-01-03T16:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/puedes-verlo-todo",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -8714,6 +8966,42 @@
       }
     },
     {
+      "uid": "37f9d8e25c133e94683e828daa64caec@mexico-city-cinema-calendar",
+      "fingerprint": "0501a36f6ea15d76c1a7bd8865d3538261242c7ebb8d638d813aaeee82475367",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "6b5177aabb465c987d624695",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2027-01-05T14:15:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "51895bcb017386210d572b2597a79728@mexico-city-cinema-calendar",
+      "fingerprint": "938c819e6c01eb5345fdccc269a26d5111731f2e5c3c384d41d7075377a0003e",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "d8db3a0e44c6af900dd6d45f",
+        "title": "Àvia, el jardín de la memoria",
+        "start": "2027-01-05T15:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/avia-el-jardin-de-la-memoria",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "8a55a5c5847047f27833487df938ed70@mexico-city-cinema-calendar",
       "fingerprint": "8c42edc4e331025406576b8b84e6119bdcd1f956b9014700267855471c2e0cf4",
       "event": {
@@ -8797,6 +9085,24 @@
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/calle-malaga-1000000021",
         "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "ee8b2351dfd88b4d433882fdc04ed14e@mexico-city-cinema-calendar",
+      "fingerprint": "018f9559a3ea316debb813199944286887fde8bc8a5a462bfb184b0bdd5bf6a5",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1a8bf9974ce5fb479c1bee57",
+        "title": "Ciudad de muertos",
+        "start": "2027-01-05T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ciudad-de-muertos",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -9193,6 +9499,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53922&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "107f3bf793b049528b7c2ec10097f605@mexico-city-cinema-calendar",
+      "fingerprint": "daff931756b0f3d88019ee392cc60c82eed9889db0231f4c8ffd18635aaca680",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "6e316e2d5ded90b16ea51376",
+        "title": "Duna: parte tres",
+        "start": "2027-01-05T17:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/dune-parte-3",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -9776,6 +10100,24 @@
       }
     },
     {
+      "uid": "529df5f83aad6f27ab0df89f9caaad5c@mexico-city-cinema-calendar",
+      "fingerprint": "e680597ce8656e2c39eb2e1b3b49c6b904ee88ebe02fd4362630814c6cb60e94",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "953e4f7243835abaca0657c9",
+        "title": "La eterna adolescente",
+        "start": "2027-01-05T17:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/la-eterna-adolescente",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "a72cb138ccd0de454aded81c08233e4f@mexico-city-cinema-calendar",
       "fingerprint": "cd811bfc4f52e757683713d4b1102408c66044603f8bf54b182c52cdb7011b33",
       "event": {
@@ -10262,6 +10604,24 @@
       }
     },
     {
+      "uid": "745a13baeac25be7d1d3d39582ea292f@mexico-city-cinema-calendar",
+      "fingerprint": "6433cf915c568b3e84866f2fb70098033e82c56f699d6274f9ab776f1dfd1f36",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "8d72a62552c9040d8191239b",
+        "title": "Minotauro",
+        "start": "2027-01-05T17:10:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "c79e1fc0c862a1fb2a45e9a8cffd95e8@mexico-city-cinema-calendar",
       "fingerprint": "4ce6ed2e68d5d5d66dc231313ceacb9a252d2584305740db6f73377dc6a02ee0",
       "event": {
@@ -10460,6 +10820,24 @@
       }
     },
     {
+      "uid": "cdf7097072ba90052d727a3b8c7fa2f2@mexico-city-cinema-calendar",
+      "fingerprint": "9fec46784cdcba01eab5db7954a0720d189d959c1892eb02823020748c52141b",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "ca310bbb91369146bcd074cf",
+        "title": "Palestina 36",
+        "start": "2027-01-05T14:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/palestina-36-588730",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "c4e57f2aa75157c740de89c7727e7bc8@mexico-city-cinema-calendar",
       "fingerprint": "aa3ada6dbb6bbf1aafb945555d664fc5d9f0fed2dde65629b363f9a38b28dc74",
       "event": {
@@ -10471,6 +10849,24 @@
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/puedes-verlo-todo-1000000003",
         "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "56571976ce26b73ea4af0b51bd6b536f@mexico-city-cinema-calendar",
+      "fingerprint": "4530f76d8c1f28218ac423512b49034656c106fddb4c92547ed40da28c5d5be0",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "8992be50f5ece84c74626454",
+        "title": "PUEDES VERLO TODO",
+        "start": "2027-01-05T16:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/puedes-verlo-todo",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -10741,6 +11137,42 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53951&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "ff0da1220b5676e68018732ab7aa8432@mexico-city-cinema-calendar",
+      "fingerprint": "58d07ae1459cd60d404e712d3bb2f0c2a580ee3c03c4e7b7d55e8f300613090d",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "71f1f0e313d14b314e565b45",
+        "title": "AMANTES DE LO AJENO",
+        "start": "2027-01-06T14:15:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/amantes-de-lo-ajeno",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "6ac066729f2a175137320812da2bc23e@mexico-city-cinema-calendar",
+      "fingerprint": "c1d52da7f98780083c921ae854f0145a723bda646c85e3bc8a79904a40b87ecd",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "68b6310d4a01822ffe51cf1a",
+        "title": "Àvia, el jardín de la memoria",
+        "start": "2027-01-06T15:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/avia-el-jardin-de-la-memoria",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -11209,6 +11641,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53960&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "1025f3e765696c9e5b852de38e716930@mexico-city-cinema-calendar",
+      "fingerprint": "608cef9fadb1895cecd9d9041b44befb4fa01ccd66e5095eec0a8880c78e6583",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "1cd784656cfe78746beb0452",
+        "title": "Duna: parte tres",
+        "start": "2027-01-06T17:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/dune-parte-3",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -11810,6 +12260,24 @@
       }
     },
     {
+      "uid": "6db9e82402ca43e8f4674ef536aa8e29@mexico-city-cinema-calendar",
+      "fingerprint": "f026c85e829e4f1fba4f1ccedfbca62ba460a3bd105cecff6e304c1da7478521",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "508285c13a862dc8843b0cb7",
+        "title": "La eterna adolescente",
+        "start": "2027-01-06T17:45:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/la-eterna-adolescente",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "e3f3eb1829b9cd73237f6ba56ca7d1f9@mexico-city-cinema-calendar",
       "fingerprint": "76058eaee1cf73d5d0bc2857ed28b3b12807f9311c14134618e137a7b88205a2",
       "event": {
@@ -12368,6 +12836,24 @@
       }
     },
     {
+      "uid": "71f724cd19e0c6e6ae0570542dcbbe5f@mexico-city-cinema-calendar",
+      "fingerprint": "5188d48987b0c28cfb59437e7d6296f37d1173e7649dd1d5822c8054ffc6fe16",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9d7606e1febf1b6f3dc53b85",
+        "title": "MINOTAURO",
+        "start": "2027-01-06T17:10:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/minotauro",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "3f64ac6aa844f87a3881afd196f5424b@mexico-city-cinema-calendar",
       "fingerprint": "5d02fdcb555ed80150ce6f01f3de66d606f693ae5d4a494fe98b8f03b7f34482",
       "event": {
@@ -12566,6 +13052,42 @@
       }
     },
     {
+      "uid": "5cab6ac93a177cbd153b47578d5a6d71@mexico-city-cinema-calendar",
+      "fingerprint": "0025298244e4b101d24b05258cfa0380c2c57df1b56fb329ca03e91b0613e1d5",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c7d9e1e0286840a32179fe8c",
+        "title": "Palestina 36",
+        "start": "2027-01-06T14:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/palestina-36-588730",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "3f8fa02755e7639b76a4914edf33544f@mexico-city-cinema-calendar",
+      "fingerprint": "f90469137d0899b6dc0e53f78f1120d697a93cd8bed22465eda8dae2ac9a0315",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9745e730be91b6395ca3a2cd",
+        "title": "PUEDES VERLO TODO",
+        "start": "2027-01-06T16:30:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/puedes-verlo-todo",
+        "description": "Zona: San Ángel",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "bca9466dc75ec3bd296d2e9a2b4a7cdc@mexico-city-cinema-calendar",
       "fingerprint": "6da4418f0e72c44d56b369503290c23017a292d2c7bedc930e1dfc04d10ea9a8",
       "event": {
@@ -12595,6 +13117,24 @@
         "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53966&visLang=1",
         "description": "Zona: Xoco",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "3ce68258b544876214853bfce61f3c64@mexico-city-cinema-calendar",
+      "fingerprint": "36070b31341f9e5d3aec2e4890a955d3bc6e1bb3eb5b57bc48defe53c283d2fb",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "7c5347a298ceccd992ff3d37",
+        "title": "RAY GUNN",
+        "start": "2027-01-06T14:00:00-06:00",
+        "venue": "Cinemanía Loreto",
+        "address": "Altamirano 46, Tizapán San Ángel, Álvaro Obregón, CDMX",
+        "url": "https://www.passline.com/sitio-evento/ray-gunn",
+        "description": "Zona: San Ángel",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15446,8 +15986,80 @@
       }
     },
     {
+      "uid": "5423c82d9795d02ab6b871f37a5cfebf@mexico-city-cinema-calendar",
+      "fingerprint": "7ab72455a149175eb20f84334d97c31e5dec387623f11dbfe4bb8c0d2f88e8ed",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c3bd716fe2b123b3429bbcb2",
+        "title": "AMANTES DE LO AJENO (I LOVE BOOSTERS)",
+        "start": "2027-01-20T16:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/amantes-de-lo-ajeno-i-love-boosters/",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "fe9004fccdd59c41d5e36c6706ac7977@mexico-city-cinema-calendar",
+      "fingerprint": "645ae6c3ca5f387c730959eb160b2dc7c49e4741f39738fe454f205a1365e5a9",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "e949854e15206a416ba3f199",
+        "title": "HOMBRES ÍNTEGROS",
+        "start": "2027-01-20T14:30:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/hombres-integros-1000000016",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "8a5229c6a59ed0f4f0f9e5765f9dbdbe@mexico-city-cinema-calendar",
+      "fingerprint": "a73a09eb4d2c386d2633d17d430d4953251f37477a86fbcf29e78aa77460eee7",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "9b467f480f2c47528edee846",
+        "title": "LA BOLA NEGRA",
+        "start": "2027-01-20T20:10:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-bola-negra-1000000025",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
+      "uid": "1ae1af05590e02ca26c023e903370c88@mexico-city-cinema-calendar",
+      "fingerprint": "7ed96a8f0e21a54cc82de3005ecc3f171eb9258848b0aa0e5f6eeb1a0a92ee68",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "0b01aa75062c2bf35bf503be",
+        "title": "WERWULF",
+        "start": "2027-01-20T18:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/werwulf-1000000020",
+        "description": "Zona: Roma Sur",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CONFIRMED"
+      }
+    },
+    {
       "uid": "c3faae3af9396743f32cdc403456a3b0@mexico-city-cinema-calendar",
-      "fingerprint": "c4565c6fc74427d427b784c6b1b6aae6b9701298bf290dd0d11dfe5eee36a163",
+      "fingerprint": "51e793c9ab410df6838bdb9be206a2872746ad81f219e9a17118cd032a46b764",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "3c8718af44b115c127e13633",
@@ -15456,7 +16068,7 @@
         "venue": "Cineteca Nacional de las Artes",
         "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
         "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56686&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Churubusco\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15465,7 +16077,7 @@
     },
     {
       "uid": "a2ed0ec632634a7af9793bce4dbe63fc@mexico-city-cinema-calendar",
-      "fingerprint": "0959316a656851f64123d677cedf64dea8dd52736bee6c953df384ea695750d6",
+      "fingerprint": "65574d0d1bcfd17ee1c6dd287e52c42c49d51d3c2a0e600be8547d8f36e16fb4",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "254e0a0844ee78195215b25d",
@@ -15474,7 +16086,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/matine-infantil/los-tres-reyes-magos/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15483,7 +16095,7 @@
     },
     {
       "uid": "ef758948da4e0b9dec1b1e34009e9020@mexico-city-cinema-calendar",
-      "fingerprint": "96cc4ed176ea7dc3ad1c08579dfb7b2fea36e982d05cc0a07d837a2a38093d79",
+      "fingerprint": "d4018f6fa40bb1a46df4c33955bfec31105bc4848d4fc5c630dbbd6d384a5bdc",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "687ac569cde1366a3bb6adc4",
@@ -15492,7 +16104,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15501,7 +16113,7 @@
     },
     {
       "uid": "1ba31b8b7308c573d5f1a726b812f317@mexico-city-cinema-calendar",
-      "fingerprint": "06da91eb29e063ea81adfff040d1a5ea63aea5f64f03ecb348dd49e3fc668869",
+      "fingerprint": "792a9555febd69c3899a60543f6375f673e0736966db0e4bc463e3c355cb6f2f",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "77bb94bdb494589e075910df",
@@ -15510,7 +16122,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/matine-infantil/los-tres-reyes-magos/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15519,48 +16131,12 @@
     },
     {
       "uid": "58298f181e1c6e37943fa16405fae2dc@mexico-city-cinema-calendar",
-      "fingerprint": "775edbf42020f5bc4dc291587279b0e6e2e9838c8bd11f47734bd00ec0ae6490",
+      "fingerprint": "e15383e524a2f17cbc9f494d0564f3a4124a880720e2e0c16e82e6d9a85e6c5a",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f550ec5ea51daa9b75702160",
         "title": "WERFWULF",
         "start": "2027-01-03T18:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonala.mx/movies/werfwulf/",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "3052eaab19793fd672bcaa210f2f80f8@mexico-city-cinema-calendar",
-      "fingerprint": "b7837f92a1f463505d6aca51a1b1181d3c52c83a2777f61e316419568532ffca",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "485d84a157f47b0ec49cc3bd",
-        "title": "WERFWULF",
-        "start": "2027-01-06T17:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonala.mx/movies/werfwulf/",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "94ba4ee8589d66ef3d1037de70eaec95@mexico-city-cinema-calendar",
-      "fingerprint": "470880717fd86554277171a86d854aab0bc71f3e06bb9ff4f6e19fb3f0872f6d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c17eb78626e4a561905c5895",
-        "title": "WERFWULF",
-        "start": "2027-01-02T21:00:00-06:00",
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonala.mx/movies/werfwulf/",
@@ -15572,8 +16148,44 @@
       }
     },
     {
+      "uid": "3052eaab19793fd672bcaa210f2f80f8@mexico-city-cinema-calendar",
+      "fingerprint": "e07af87fc4a890b0c5a15e43746e9c661edae08c6e79bcd69fd528f3097027b8",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "485d84a157f47b0ec49cc3bd",
+        "title": "WERFWULF",
+        "start": "2027-01-06T17:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "94ba4ee8589d66ef3d1037de70eaec95@mexico-city-cinema-calendar",
+      "fingerprint": "aa4d9a28cafd90f2e4516654be0562e92b36295247a76beb8a52cfbddfaaa760",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c17eb78626e4a561905c5895",
+        "title": "WERFWULF",
+        "start": "2027-01-02T21:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
       "uid": "a9b2a3feba4220738edc4b8de2d84e27@mexico-city-cinema-calendar",
-      "fingerprint": "7be0576b4c2024589a3a4c1f56bd6d97d98b21bb47496a6f02f06f027b771fb6",
+      "fingerprint": "a01dbf4de02a0dae73e93937a2fb5c38e08b4acd53300bc8d46e00d8bc3995a6",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "21a34dd149454e4e184f4784",
@@ -15582,7 +16194,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15591,7 +16203,7 @@
     },
     {
       "uid": "61617a40478f2d7bc72dcb6dec0506b6@mexico-city-cinema-calendar",
-      "fingerprint": "f60e1c43b6d181cbe60337d5bc1616f1ebb609f86a44ea8e771a064f189e530c",
+      "fingerprint": "df974a42c183d5c7153259e3bd40e5fdd6e7a684e60b092ecdddc1b6e65a4ef3",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f72c4a2cbe2d1499a0ca70bc",
@@ -15600,7 +16212,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15609,7 +16221,7 @@
     },
     {
       "uid": "c3e40b064210f5a90482350963eb269a@mexico-city-cinema-calendar",
-      "fingerprint": "5b7db5290e99324f4041fe907e6fe279378bb4b406224bd5daf04befe6f07be3",
+      "fingerprint": "a33b9a60a949917d34d8c44e40adc5d1c7893d3ec293e7ff2471a0ba2f1c2dcc",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "85ea990606b243e4c0c77d94",
@@ -15618,7 +16230,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15627,7 +16239,7 @@
     },
     {
       "uid": "5e85380ecd18dc90e843b2433bead80c@mexico-city-cinema-calendar",
-      "fingerprint": "ae6af6c42fded64a8ec18a573fa7587c49d2c9bc864e549ee6efdb2fc38401a2",
+      "fingerprint": "5d01a6cf2eb06743cb3b5c73dd213873d70ff4f7b38d15fd3be8f362ec8287f1",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "5289f48f80034d015471808a",
@@ -15636,7 +16248,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15645,7 +16257,7 @@
     },
     {
       "uid": "e5133140a94b5cc79464fdad6cc3ebac@mexico-city-cinema-calendar",
-      "fingerprint": "311bc2f1e0ec0d604ac46cc5530d6d1154e12ddbe7648a69a77dd66c8304cdf9",
+      "fingerprint": "f02dea21f6d8f5bc4517acbbacfc0fec93101df69bd97283d96cad4fd21ecf9b",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f0b75c059abf931a9296369c",
@@ -15654,7 +16266,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15663,7 +16275,7 @@
     },
     {
       "uid": "6cdb3c9b69acc1f5fa54836d8c11689f@mexico-city-cinema-calendar",
-      "fingerprint": "27490c40f109185b4e1dc97c1824594657ae8e8cc1c51941affd22180ab407b0",
+      "fingerprint": "25b8b8c14abee33ab8d4f3644c5b238b512da59c5d3313c21678b993e6dee44c",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "83ba0682fe8cd9418661bcad",
@@ -15672,7 +16284,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15681,7 +16293,7 @@
     },
     {
       "uid": "8a75fd275784dc5811fe650aeb45a494@mexico-city-cinema-calendar",
-      "fingerprint": "f68e854fdafc9d1c6e7114a804efe76811d84aacc70ddef460f8f4cbb863a10d",
+      "fingerprint": "da558af0ade8166ccfc2f59d0f69cba7bbca3642bac50c066fec5bc734efc130",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "98a76b18706a6a81846107bb",
@@ -15690,7 +16302,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15699,7 +16311,7 @@
     },
     {
       "uid": "1eb2b08e4ca2dfadcbf1a5e5a7e5f12c@mexico-city-cinema-calendar",
-      "fingerprint": "9b84f1c89737b87250d412013c69161b8fc46e552a3fcdce83e290304f5a6ca2",
+      "fingerprint": "27534727c3c3ec950e128b59267fcb06f99c0e6a1a259bf851730864c99b818a",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "c82a219559f46e2345cbf8c5",
@@ -15708,7 +16320,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -15717,7 +16329,7 @@
     },
     {
       "uid": "c3f87a7d7c61e20d55a2fc4e6dfe4388@mexico-city-cinema-calendar",
-      "fingerprint": "52364d48047e20f3325f43e56c1c3cf55ab863104c7c8896c9afcedea3fac246",
+      "fingerprint": "40b711275c39f7a317c882281c4c87e788adf84769f151fd44ec2a2abf6b2e7a",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "60216f0b38692982ccf5efbf",
@@ -15726,7 +16338,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
