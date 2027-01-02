@@ -2,1608 +2,6 @@
   "schema": 1,
   "events": [
     {
-      "uid": "00a823426a71b50fcc6b9e93a09655ac@mexico-city-cinema-calendar",
-      "fingerprint": "0ce358fb64deb387c196621ddb4dfc37437b34fcb3c803a6b6fff076674d0811",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "37713f63bab740f2c38ad271",
-        "title": "¡Lumière! La aventura comienza",
-        "start": "2027-01-01T18:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53500&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b1a7e379103e364e1da86147f4f2a7ea@mexico-city-cinema-calendar",
-      "fingerprint": "30249839c27b4a602648b1d13555903cc63ea7e0f9132b8b67c701b9b5d646a0",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "bfe16a08ff483862d11e82a4",
-        "title": "¿A dónde vamos, coyote?",
-        "start": "2027-01-01T18:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53474&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "0096f8a3bf01c9e3a0968db3920d9486@mexico-city-cinema-calendar",
-      "fingerprint": "4a2d1f9770cb695333bc632824f0bc6f43b2e81463064c15435ddea0531acf2e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "df4a92a031fcdafb2c5d3c74",
-        "title": "Ávia. El jardín de la memoria",
-        "start": "2027-01-01T20:45:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53485&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "f1bab67005ac9583bf03b25d0bf5688d@mexico-city-cinema-calendar",
-      "fingerprint": "2ae31c2650881b085939f7ee3060bdae92c430503d6f6f2a03f15779ca54d32c",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "04e96cd12cf459597be71c69",
-        "title": "Calle Málaga",
-        "start": "2027-01-01T14:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56687&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "d65f3951f8169c497678959969e4dacd@mexico-city-cinema-calendar",
-      "fingerprint": "aa290f093d33294628bf6b9a0f8d17a27827f015576f34ff651911e44bfba7c3",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "6006085ff9fadcf8260effb3",
-        "title": "Calle Málaga",
-        "start": "2027-01-01T17:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57242&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "e3e49971103c68696e8050559bde0569@mexico-city-cinema-calendar",
-      "fingerprint": "10dcbe56651335a6023fd5e3a7cf86834a4abb1875ee8763c84999c393493e40",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c89883f718ac902c611d7a16",
-        "title": "Calle Málaga",
-        "start": "2027-01-01T19:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57243&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "e14eddfe0b647612ca80bed59d95f86c@mexico-city-cinema-calendar",
-      "fingerprint": "4017353bc975b3f1f1d685aca10f2b79c778ed91091d70ff98e2ce22446dbd42",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c4153d801dd2904b4bdc883f",
-        "title": "Cobarde",
-        "start": "2027-01-01T15:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56689&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "4d435c09daf2241a028d9d5faae234de@mexico-city-cinema-calendar",
-      "fingerprint": "9a14f6814a84b85db47846d70357cf3cb7398494740b91d9c9ec39f54f74e40f",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "859f88f963e347e3bda1b904",
-        "title": "Cobarde",
-        "start": "2027-01-01T17:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57247&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "de2ec1f6932181c529a5c0561f088e32@mexico-city-cinema-calendar",
-      "fingerprint": "281d906d14fffd0b9f9c2fdd6ca07c816aa4b8aa1464dd369458c9ba219cdb72",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9b99099c53e0fb65bba7c767",
-        "title": "Cobarde",
-        "start": "2027-01-01T20:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57248&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "ec519eeee3549b1d9b5ae80c1e2f0e27@mexico-city-cinema-calendar",
-      "fingerprint": "190fba9008c94762883ad068358fe47159c5a13bf924fde722c16648ec0eb790",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "84ada467fe6b089db858d0d3",
-        "title": "Cobarde",
-        "start": "2027-01-01T18:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53808&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "cb4e676134c09c25238d49503b9d36c1@mexico-city-cinema-calendar",
-      "fingerprint": "5c8fa682540c942a2d5cd456c866aebc2110db3d351f94edf1cdfc5ccf633c34",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "d69f999c7e3cf4c78c2bb625",
-        "title": "Con Hassan en Gaza",
-        "start": "2027-01-01T18:45:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53502&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "7c6f18bf4b1c2775b91d202c66e4f83b@mexico-city-cinema-calendar",
-      "fingerprint": "a8d4da406c47f984cd869967c96b01c561bc9ee1c8e3f9072dc4e8393cb4a506",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "3e21295544c7e0db8c6daf5b",
-        "title": "Diamantes",
-        "start": "2027-01-01T18:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53484&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "ed42b3a6186fbc909a5be30679e270ff@mexico-city-cinema-calendar",
-      "fingerprint": "da31acc17d042e1bdc0a5222e8e308903063268b57066f78242a3a1bcccd8f6d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "f0a6955c05222b22fb6b7671",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2027-01-01T15:50:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18575&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "ee59c614e99246ea53be491beb720ae1@mexico-city-cinema-calendar",
-      "fingerprint": "eea72fb1e16d6858747210b80c21008f09518f84068c42f327ecede7e2aef2bc",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "094869116a0d34a75a973ad7",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2027-01-01T19:45:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18577&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "3d5ac25e49c6a6c490b7ea21fa829fba@mexico-city-cinema-calendar",
-      "fingerprint": "748382a1b38db1b305eea327544cd60ad9a262ae38c08ace1abdefe5f53cf403",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e7b2acfbb8713907cbc3e10b",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2027-01-01T14:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56692&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "0d24b1d15ede9eb8e6737906e9b77986@mexico-city-cinema-calendar",
-      "fingerprint": "b0506fbc1a17ab6131e2fb638c9a549d9a28c3928fedcd6420f5f3c1bc4112e6",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "b288338c06af6fad1f572065",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2027-01-01T16:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57254&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "86a6a78f23bf7abe274c74e4be1d9e68@mexico-city-cinema-calendar",
-      "fingerprint": "ce3751c75224eee56f414e705e24b2cfeef95872833ecfb5693c722272e2d5f3",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "824b12a491e82cba989e0203",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2027-01-01T18:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57255&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "c00bfe82f2f6d42f5e83ee3fb4185fe2@mexico-city-cinema-calendar",
-      "fingerprint": "faa97c6100ce1d7cbfee8a8df528774b9a8dc22367ed90c84e690a7aaef5e206",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "41f341efa8b4377232fd4ae3",
-        "title": "Diplo en el reino de los dibujos perdidos",
-        "start": "2027-01-01T20:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57256&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "a18e1385d906d47e1881e5d5b57fdd96@mexico-city-cinema-calendar",
-      "fingerprint": "67732f654e67cb38f831e710b83d8d080a0ac42dd543a074d0757af234eba7d2",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c2c898c91a7c502f3787b078",
-        "title": "Duna: parte tres",
-        "start": "2027-01-01T16:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18596&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "c0344cbde72a9cd11bf88ee7218255c7@mexico-city-cinema-calendar",
-      "fingerprint": "9f4fe7325d93cad4c22fddb9db0f6c7922839bbbeefdf014580a3ebf24ec6c7e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "fa24f32bec1e6d917bed58eb",
-        "title": "Duna: parte tres",
-        "start": "2027-01-01T19:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18597&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "a038cf487415764952ca5b957c8653c9@mexico-city-cinema-calendar",
-      "fingerprint": "f36c819fa9c4e88571bc564065102f6c3b4e99235431cf335656734a66fe9549",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "b8b75c2f1f3c800b0552b2e1",
-        "title": "Duna: parte tres",
-        "start": "2027-01-01T14:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56684&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "e7d1d8ac20c2950450dafdac4044e379@mexico-city-cinema-calendar",
-      "fingerprint": "f104792f8cabfb202da87dee0d88de1db5bc338db1a783b999abe1a284d14c7a",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "d86792724448a92cf956eb4e",
-        "title": "Duna: parte tres",
-        "start": "2027-01-01T17:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57234&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "00adf33ff8bf6724e23b0e633a565889@mexico-city-cinema-calendar",
-      "fingerprint": "bc27200177e416bbfff1223fed75110cf23c1accc4a3af23b8f6317ba0e51be3",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9d2779f743683d06db3ea171",
-        "title": "Duna: parte tres",
-        "start": "2027-01-01T20:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57235&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "0b0447061dfc4803345dbfbabe0f4b32@mexico-city-cinema-calendar",
-      "fingerprint": "e5045238bda88de8652ec01b5aa2c22d4e9158a10c7453a3a1a81554706a1a16",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "cd55ffe265b05a759cc37d74",
-        "title": "Duna: parte tres",
-        "start": "2027-01-01T17:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53504&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "ccec90e31d164b630d4bf49e89e76f03@mexico-city-cinema-calendar",
-      "fingerprint": "84fd5497f1da1661863931443f0487b91a41597f1800b79d80f082a6839fe216",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "991d72a87ed82792cc2a3f2a",
-        "title": "Duna: parte tres",
-        "start": "2027-01-01T20:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53505&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "495066b9e48e6024cb481fb3cdd68deb@mexico-city-cinema-calendar",
-      "fingerprint": "0979d2e8e8fdf54b0cb14e7c9633e5292d074c34c88beefd279cf2e3a3127352",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "3cc3fabc57939f625e12551b",
-        "title": "El circo DOB",
-        "start": "2027-01-01T15:10:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18587&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "300cf308abed3ecda4157f8ac19b6dab@mexico-city-cinema-calendar",
-      "fingerprint": "d1ef56e2fa7a95275964326c1777fd9a3755a94a89e145f7c6a6d4a5cf65d295",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "1028550f342f01e80f5e8bad",
-        "title": "El circo DOB",
-        "start": "2027-01-01T16:40:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=19027&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b493486270e7250f11dfb76d36ec263d@mexico-city-cinema-calendar",
-      "fingerprint": "324d4eaf2bbba85462ff0c1440f9a0e6a5969316bc73601531b2783d120925ba",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "49b61ee4ed1ee93adf7c0190",
-        "title": "El circo DOB",
-        "start": "2027-01-01T15:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56694&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "f173d16202fb3c67592fffd3f3a6dedd@mexico-city-cinema-calendar",
-      "fingerprint": "aa368b6258678a7fbcdb96f7ed9231b37a3f26ede6f2a20a2f6d0220fe936883",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "06cb7cf0bd54c915457ce3c4",
-        "title": "El circo DOB",
-        "start": "2027-01-01T18:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57262&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "8193e9c443e403785c1df62ea3c2acd6@mexico-city-cinema-calendar",
-      "fingerprint": "86fb10d5457b1d422e92932d79f8374c65c8bdc6a558bd32b9a222e8d121c27c",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9a4e72edb92b21da40fb67f2",
-        "title": "El circo SUB",
-        "start": "2027-01-01T18:15:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18589&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "11c614dea9a75a997f574491670832d8@mexico-city-cinema-calendar",
-      "fingerprint": "a874ab3377c3bb84f5b30476dff890d624a56ef5f634d8eff5777da05ab8a849",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "0ac4746de92527496b2a3ed2",
-        "title": "El circo SUB",
-        "start": "2027-01-01T20:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18590&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "4d3c22ea89d70a9c525d97f9f953c80f@mexico-city-cinema-calendar",
-      "fingerprint": "c9ca1046bb45a2a53f3addb00f7422b19b1e2bbec2cab37bd3e79ea9aabe6b59",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9dca12df6c01f7da9a064367",
-        "title": "El circo SUB",
-        "start": "2027-01-01T16:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57260&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "3418ad5a361210fa6b60f63333fcdafe@mexico-city-cinema-calendar",
-      "fingerprint": "0e1ad7a4da3fc12e7274c1c4cae2da06fc5104c7b36c0cb0b9ee3c874c7c0b1d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "312788da973c4365fb80fe27",
-        "title": "El circo SUB",
-        "start": "2027-01-01T21:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57261&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "9917a20fbb2e14a3c77035bd3ee28322@mexico-city-cinema-calendar",
-      "fingerprint": "cdb4cc88d50f5b8449f374fdb6b133292b1b10d34366b76cdf511e1909031cde",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c287d95e1bce5d05b8431252",
-        "title": "El circo SUB",
-        "start": "2027-01-01T16:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53495&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "cdb27a37fbbdbef507110faf1bffa9de@mexico-city-cinema-calendar",
-      "fingerprint": "4a36e4ea514d3a7400813fccebf96cbcf1a22d284e0c1b3b111d40d5f655ddd7",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "d057356987e7eef65f46f6b4",
-        "title": "Frío metal",
-        "start": "2027-01-01T16:15:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53491&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "b6f31d7581bdeecb52a7d34e181581dc@mexico-city-cinema-calendar",
-      "fingerprint": "988056dc38b6f53a34c3b2678638dc327b26b40f6b023b3fbca40fe4b15edf14",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "f494427a8ede2bd81605c354",
-        "title": "Hombres íntegros",
-        "start": "2027-01-01T14:50:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18583&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "35f269269cf7bc6d5edf41031d7df345@mexico-city-cinema-calendar",
-      "fingerprint": "21c61f011d5871fe2cbf8d5049e2d1d5543345db84e012d080d8c0b31cb8a6a8",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e602590ae4451e5ca766f86a",
-        "title": "Hombres íntegros",
-        "start": "2027-01-01T16:50:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18584&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "8c62ede2dc2e1f3bb56eee364962859f@mexico-city-cinema-calendar",
-      "fingerprint": "3fb8f90786ceda62e87eff7bd4b08fb1bb1102ded71114ea34fdc7ba66469f39",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e4c727121f2cf846efcd8c7d",
-        "title": "Hombres íntegros",
-        "start": "2027-01-01T18:50:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18585&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "8c44f57708c6b17cb83c798053be8005@mexico-city-cinema-calendar",
-      "fingerprint": "c6af519d406f4cd689e0125fb575b76893b5d80d2620dbcb56c095dbbc817eaf",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "6ae72ba5ad542b1cd6ebff0d",
-        "title": "Josephine. Fragmentos de un crimen",
-        "start": "2027-01-01T14:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56690&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "d5f3b3c27a9a37618351289ba061e8d4@mexico-city-cinema-calendar",
-      "fingerprint": "e15a49279ebb0e83190d3434cc3bf2213dbbdcf9630ca825c18b601f5115ee67",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ff93ac3f95495ff74727a5dd",
-        "title": "Josephine. Fragmentos de un crimen",
-        "start": "2027-01-01T16:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57249&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "4bd46a432972c47a437c64d7193cdaf7@mexico-city-cinema-calendar",
-      "fingerprint": "02f018aaa409e83da28ba5238cd0c74b8fdafae60663c61d1f1f48bbb121cded",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "29733fedc69f4b5fd7b0a463",
-        "title": "Josephine. Fragmentos de un crimen",
-        "start": "2027-01-01T19:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57250&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "36aa3e81a2d7866e2e6990453626c065@mexico-city-cinema-calendar",
-      "fingerprint": "89e294f1e2796f61fbf419d3a5251353c757019ff146555add1067d5678a1d15",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ddeaa06a4c572c025c6faf65",
-        "title": "Josephine. Fragmentos de un crimen",
-        "start": "2027-01-01T21:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53492&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "456051b1172b752b54339e2cd3e09878@mexico-city-cinema-calendar",
-      "fingerprint": "751092648b9513ac951d71f09b7f6323336dfcfeceac3845f73d28cfcb92bca3",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "87d12fb59b9b8d0ff9269151",
-        "title": "La cena",
-        "start": "2027-01-01T15:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18571&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "78b8c09948a2ff85b7f844968caadb3f@mexico-city-cinema-calendar",
-      "fingerprint": "5a2cb8c7c9808f5c31bb5401669ce61c25dd3b667da457508fb8e4c396f77686",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "2a4e0b138f0d79901b5e2d47",
-        "title": "La cena",
-        "start": "2027-01-01T17:15:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18572&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "e9b473c0c7660bf906ae7c063b05f8c8@mexico-city-cinema-calendar",
-      "fingerprint": "051435cad4563980bb4aab522d3ae0c0e2790b4b386e802b37fb81a674be98a7",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5c2953c20de463829f633621",
-        "title": "La cena",
-        "start": "2027-01-01T19:30:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18573&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "2f5b0e09c3fac10e395b8ac72e7d8039@mexico-city-cinema-calendar",
-      "fingerprint": "5bebf19ef3fd70198008f277dc36bc39882e2f911ad9a697d756a1b375828413",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "619cc57da1fc37aa45427f91",
-        "title": "La cena",
-        "start": "2027-01-01T18:15:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53487&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "95bb401cdabb96cd670b7cb3f4e8bedd@mexico-city-cinema-calendar",
-      "fingerprint": "d0ffa8e8c20b4a68550196ad77140b6bfc2ae1a827dd0543c40eb31313b3c5e9",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "f8bf3866b6f73f72d0488f8b",
-        "title": "La eterna adolescente",
-        "start": "2027-01-01T21:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53494&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "2bd7fb2bd09cf816ea82b6a8f9cb319b@mexico-city-cinema-calendar",
-      "fingerprint": "0040934c1a43bc8c921551ae21b24f06899ff14218e558f117c22c8d84bf3595",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ed914f7561b76a184c143b8c",
-        "title": "Las hijas del viento",
-        "start": "2027-01-01T17:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57240&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "554b24a63a60c28c3408471d2d3707cd@mexico-city-cinema-calendar",
-      "fingerprint": "0d7bd8cc353688def7af4a2e06b2e2a6e82710dacdd79a25f38be3adaf912719",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "fa17ab67c89ae1ab159b9718",
-        "title": "Las hijas del viento",
-        "start": "2027-01-01T19:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57241&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "af7292bbd75bb63b47784c919ad68f72@mexico-city-cinema-calendar",
-      "fingerprint": "7bc5eecda889c5cf4f5741f736358be848f187f9a509fc29ae196783363cf20b",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "dba228eb0e12d82fcb758e9b",
-        "title": "Look Back",
-        "start": "2027-01-01T15:30:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18567&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "630b5ffa3c65daa55111d7645491fdba@mexico-city-cinema-calendar",
-      "fingerprint": "75e4be6497f144dd307e1d0b9d7115870a73c7b0f53752e73a0770ed9684371e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5e0607d8e2455991f36592a9",
-        "title": "Look Back",
-        "start": "2027-01-01T17:40:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18568&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "f5cc7c3a764c86a1dc9c2250fef13b07@mexico-city-cinema-calendar",
-      "fingerprint": "fc81be3518245117a9ac47d1d5bd90895cced2edc618398b5407bd97444be371",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "6c7c709174d1d6b7c4905449",
-        "title": "Look Back",
-        "start": "2027-01-01T19:50:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18569&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "bbd48ce878bd46c4a4a4f753178db1cc@mexico-city-cinema-calendar",
-      "fingerprint": "55843741ffa96e36be8e82f59606dc9ab0e87afd2e1a17d15836d29236bb00df",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5c3f26aeba9104fd113e68a2",
-        "title": "Look Back",
-        "start": "2027-01-01T15:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57257&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "0cdcb3ef2d74d2b42f8e409ad802edbe@mexico-city-cinema-calendar",
-      "fingerprint": "9d424c1e2a78f9544f47bf63be78136e479ed4561106629b72b174eadeaf6f4c",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "59c14b23ce593e65de45f547",
-        "title": "Look Back",
-        "start": "2027-01-01T17:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57258&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "e7efe7e7b717de058d6c1eb6b39932f3@mexico-city-cinema-calendar",
-      "fingerprint": "1675da0e508f3e7dd12927e5fba0cb000a230b9f18b36cdea639d0f3fe698c07",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "85f2dcdcb9a0ceba0ff7851e",
-        "title": "Look Back",
-        "start": "2027-01-01T19:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57259&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "9af9bc66736327ae67fdb14c307aead9@mexico-city-cinema-calendar",
-      "fingerprint": "cb03c91008310ba7b7b4754bd9b89cc6b4afb5fcf6ca6c8908815cb187343de2",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "6ebe4fa770db55cfcbf7cd78",
-        "title": "Look Back",
-        "start": "2027-01-01T18:45:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53510&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "cde34aa611742e33dd6e9111a8f67324@mexico-city-cinema-calendar",
-      "fingerprint": "5da52e98f219b905313148091ad68fe55e7de95a6c23413b7f0c903661134840",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "8db838523c3a2fe3a464bf5f",
-        "title": "Look Back",
-        "start": "2027-01-01T21:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53511&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "9818e1b1e203d45697c5efedc64752ee@mexico-city-cinema-calendar",
-      "fingerprint": "f27a15cb406093132be67e6f48c3935e6fb42a95b64700b27e2e5b33b2b91dab",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "df64f6fee7b3224cc2caf95c",
-        "title": "Lumière ¡La aventura continúa!",
-        "start": "2027-01-01T20:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53477&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "f794cb64f10d8243073db6d1e2d340a7@mexico-city-cinema-calendar",
-      "fingerprint": "ce9aed6cafd65e00e8c0e93f66f0f541039f43e186bf2786ab31caa1baa01624",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5cf28fdf05695d42175b6bfc",
-        "title": "Marcos. Otro mundo es posible",
-        "start": "2027-01-01T20:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53490&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "d6094145827eb7a25da50d6a3df329b5@mexico-city-cinema-calendar",
-      "fingerprint": "5b059e55d3bd4731cf9a9819de8cf92a57879493b4491d75a108700544b09ca0",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "d70109074938fc82d7cd38d3",
-        "title": "Mi amigo el sol",
-        "start": "2027-01-01T17:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53497&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "ed94c17b9100778e31ddeae828cbe871@mexico-city-cinema-calendar",
-      "fingerprint": "dc79127a42962d9d52cb89dbaa24237a55e60e92c9a18a2db43b6c1b43d503aa",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "0d6597aaf90752c07c9fbc6e",
-        "title": "Mi robot y yo",
-        "start": "2027-01-01T18:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18576&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "5bdfbe88788451a5c4eb15d2052dba58@mexico-city-cinema-calendar",
-      "fingerprint": "094bc538cb69b9b17b8e05a7d38cc492782a33d8e52bd211bf77cf0af00ba613",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "632d379a5cd667792e0743ed",
-        "title": "Mi robot y yo",
-        "start": "2027-01-01T15:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57244&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "29e4e8a4249084489fed9414eeca16e4@mexico-city-cinema-calendar",
-      "fingerprint": "d728abed5146c1d4f8a751f5969bed326099c0c1449d31dc4640b0dc51c47141",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9bd55f5f83c870c4a2f214e2",
-        "title": "Mi robot y yo",
-        "start": "2027-01-01T17:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57245&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "baae9d8ad3f07dd0b5a0832630228686@mexico-city-cinema-calendar",
-      "fingerprint": "49ac175f5206ef52e154b0b7549d393601dd3881d40aa5b53c2e638668e5f76e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "b9c967df5813338cc364a835",
-        "title": "Mi robot y yo",
-        "start": "2027-01-01T19:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57246&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "bab7c5fa0ef7b68d563751cb3639789d@mexico-city-cinema-calendar",
-      "fingerprint": "5c5b4b80da54617a51394790098b30deddac10822164c2eec1480cc2d7f49153",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9a8c70216c0856a1cacc471b",
-        "title": "Mi robot y yo",
-        "start": "2027-01-01T16:45:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53509&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "a9a254d97ba06a54429ecd3716473497@mexico-city-cinema-calendar",
-      "fingerprint": "55c36f60f54925385f4d159e023213bf833ed1559fc8f5af5b5c86524f53ee5d",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "63a23369765eacfd8dc63f61",
-        "title": "Mi vecino Totoro SUB",
-        "start": "2027-01-01T16:15:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53478&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "29b1ca3474138d1c1247cadd89e95836@mexico-city-cinema-calendar",
-      "fingerprint": "b6fcbcf4b43108efa917606cf682af27e52f088c6c79881ed4abd012c0c4de29",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "305d11bd96fc01d5ac80e9e5",
-        "title": "Minotauro",
-        "start": "2027-01-01T18:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53496&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "a8632dd66bc23073f162a0edb33f8c06@mexico-city-cinema-calendar",
-      "fingerprint": "146cb2eb7ffb71a978d4824654a7845da4920ec603902e34b94851e5df856464",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ba678fce88e30b3bbcf3848a",
-        "title": "Muña Muña",
-        "start": "2027-01-01T19:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53475&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "a46da90984edef50dadccaaacfe35e95@mexico-city-cinema-calendar",
-      "fingerprint": "b6af3980a4cf537b56b9205febcd8676e072ce82f6438e1048b97aece780b527",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e0974776477882cdff8702f4",
-        "title": "Naza",
-        "start": "2027-01-01T16:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53480&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "c89c4faed86cdd27cda04a8a9330cdb2@mexico-city-cinema-calendar",
-      "fingerprint": "f813022963dd1ed9af86934da5d61d890f25f66fab6fc4c0d3b5c69112e713c7",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "a5a07169a8979f8c8f3f5a07",
-        "title": "Naza",
-        "start": "2027-01-01T20:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53473&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "1d5855dc6c46ac337fd4be374632b561@mexico-city-cinema-calendar",
-      "fingerprint": "9e6722783e58cd953abcd818e9f78d733b611039169fe143032511ac5efdfc0e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "3c3bb9d1aea74281a4fb0247",
-        "title": "Palestina 36",
-        "start": "2027-01-01T14:40:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18579&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "3b809a1dbc51ace2d6b7637b4d3250c0@mexico-city-cinema-calendar",
-      "fingerprint": "4bf4e99a2adafaacdb3ab1afa8037c1b6aca39c4a2235314c54363c09c6bd70f",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "b612ed618667bab3aadc30de",
-        "title": "Palestina 36",
-        "start": "2027-01-01T17:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18580&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "54dfdc23d0b4dbbad73c11bc68a8c5f9@mexico-city-cinema-calendar",
-      "fingerprint": "2bc4e1b88f97912f037af0cce7219115c84f9b6c186fd22defbf5341d6d3fc2f",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ec97843928a169e53a5d771d",
-        "title": "Palestina 36",
-        "start": "2027-01-01T19:25:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18581&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "40da708c61d86c2f4dc80754ea3a566f@mexico-city-cinema-calendar",
-      "fingerprint": "6aaa74afb3089027ba4483b240bf15ee953c2f7945491108aca115f626306390",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e053692ad7a801bc0e091698",
-        "title": "Palestina 36",
-        "start": "2027-01-01T16:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57236&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "ee6ef1ed836b70370c98eb41bf58be65@mexico-city-cinema-calendar",
-      "fingerprint": "6e57d14fd33bce5d1c4b531c3eadafcc6f9fbdce8aac4e97b47d81799f8a03b2",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "6006d5994f08a73219c23066",
-        "title": "Palestina 36",
-        "start": "2027-01-01T18:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57237&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "c70314a36ca5678b43ae9496e9440eb6@mexico-city-cinema-calendar",
-      "fingerprint": "bccfe0620fa32fe30f0359ab2273d3c73ea7d05c7db259e89df784281577549b",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "02d6312bb5c9b2fb5623a0fe",
-        "title": "Palestina 36",
-        "start": "2027-01-01T20:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57238&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "8f99161b0484a352554330e714575d16@mexico-city-cinema-calendar",
-      "fingerprint": "4f546737508d8c0b52068fd8437b2b426a471c8263f3fbc70a3c868aeed671e7",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "524fba0b52f726e3d8b64b67",
-        "title": "Punto de fuga",
-        "start": "2027-01-01T16:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53499&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "096290b604ecaa75ed4166b535617369@mexico-city-cinema-calendar",
-      "fingerprint": "88937efb6b5689a23d6775c5f4be34c6e32e9ffc414bcc478266f85cc3bd7021",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "fff3952f1d9efed4f4157ab8",
-        "title": "Punto de fuga",
-        "start": "2027-01-01T21:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53481&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "57b3bdf9a4e9e848d3ff612c761c52d6@mexico-city-cinema-calendar",
-      "fingerprint": "546a8b57c2c6978f10d408519742e9ae7a1c362e0a3493eba9076d5b1866a456",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "74d37d60bb4e3a66d4615d6b",
-        "title": "Salvación",
-        "start": "2027-01-01T15:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53489&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "da4c3c008d8d4039e7979e954920874b@mexico-city-cinema-calendar",
-      "fingerprint": "3aade5f5018dfbab8d25e78051866dd7da6d5342630c8c7faedca254078b919c",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "e43c8fc1c8ce0a438b295a5f",
-        "title": "Un reino para todos nosotros",
-        "start": "2027-01-01T16:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18599&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "df2cbc63f52b468fbad597e03b4be225@mexico-city-cinema-calendar",
-      "fingerprint": "36d0d31188f4e5364b36f97f8e637bb78e47a840b22a063c771b159442d9afaf",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "8b2890df89f0cbadf5551fc3",
-        "title": "Un reino para todos nosotros",
-        "start": "2027-01-01T18:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18600&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "7e6671a97e8801932be4ff96afbe3e36@mexico-city-cinema-calendar",
-      "fingerprint": "493ca4f25bfdf86158902681e9e7135c72bf3c12d8c033d15a962958000f7f03",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "7a1e01c200e4758451a744e7",
-        "title": "Werwulf",
-        "start": "2027-01-01T14:30:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18592&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "19df9ef47feca3bb513e6bc1526a9381@mexico-city-cinema-calendar",
-      "fingerprint": "86d75b262e73e3d5a51825c137fd2d058ce37fcc22029e47f236b38ad264e60a",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "f0c0b0f89357d04829d53046",
-        "title": "Werwulf",
-        "start": "2027-01-01T17:00:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18593&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "8396504c53d6c11c2862281f0585030c@mexico-city-cinema-calendar",
-      "fingerprint": "da7c268515b24fc6952c5b7bec229dff2b231bcee3fc07aa4c8acd8fb4cd1d36",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "85efe5e6d2621bf19604ae41",
-        "title": "Werwulf",
-        "start": "2027-01-01T19:30:00-06:00",
-        "venue": "Cineteca Nacional Chapultepec",
-        "address": "Av. Vasco de Quiroga 1401, Santa Fe, Álvaro Obregón, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=001&txtSessionId=18594&visLang=1",
-        "description": "Zona: Chapultepec",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "79ac9b61b67ad9f65b4a06dbe9ad9829@mexico-city-cinema-calendar",
-      "fingerprint": "f211d154d5c840679103c017852639f9414e37e0c58e4ee53fc12d7b94a90e0e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "9a5d2e96f4cb9c7b4b1eb041",
-        "title": "Werwulf",
-        "start": "2027-01-01T15:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57263&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "10f57b8d4eb7928c07cd84cdd830a593@mexico-city-cinema-calendar",
-      "fingerprint": "12113bcb9975612a73944189c83a26bd2922c4baca2e77c74f4ba6a543715ab7",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "2a7c219e061a831d0bdfc572",
-        "title": "Werwulf",
-        "start": "2027-01-01T18:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57264&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "780c79bb39ff44df74ed4f0d3d113b33@mexico-city-cinema-calendar",
-      "fingerprint": "663bf7cc5a005ee77ff75f25ec5bb83a8a7ecbcf33c038be7f198d0608139240",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "746bb103af44aff4b1f14bbe",
-        "title": "Werwulf",
-        "start": "2027-01-01T20:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57265&visLang=1",
-        "description": "Zona: Churubusco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "0abe71fa743fd2c4c985dc4a6490d354@mexico-city-cinema-calendar",
-      "fingerprint": "ce4485ce393761f3867b565d8f02ec8a5649347afc6fcf7f9974cffe3c22838e",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "5c69e6d6b0b48c881ebc2514",
-        "title": "Werwulf",
-        "start": "2027-01-01T15:30:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53507&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
-      "uid": "20eb5134fe1774fd1356c3a03ab10015@mexico-city-cinema-calendar",
-      "fingerprint": "173153006139e653ce69f3caa6d3cb4ba16f01c006c775d8aaf50640673f3f9c",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "76415afc388b43df1584caa6",
-        "title": "Werwulf",
-        "start": "2027-01-01T21:00:00-06:00",
-        "venue": "Cineteca Nacional México",
-        "address": "Av. México Coyoacán 389, Xoco, Benito Juárez, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=003&txtSessionId=53508&visLang=1",
-        "description": "Zona: Xoco",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CONFIRMED"
-      }
-    },
-    {
       "uid": "e31d349682675d6db5b36d176852b4aa@mexico-city-cinema-calendar",
       "fingerprint": "3cf6c47d23cf2f3e4b4f3b31afc1ef9cb8c0012f9eaeab437478e53cb8f66256",
       "event": {
@@ -15968,206 +14366,62 @@
       }
     },
     {
-      "uid": "bdbeeab2fd405e46fb9e4d75e6b5e948@mexico-city-cinema-calendar",
-      "fingerprint": "af8dab870c8c57f5d00d6afbf93ab592f82b6f42ec16cd98b799889860b383ac",
+      "uid": "56813acac065a2a41008dcf9069de56d@mexico-city-cinema-calendar",
+      "fingerprint": "8d8671cf90011bd2e04c46af4c232a6db11338ecba93c25bcd6e84eeb1e834a4",
       "event": {
         "source": "hay-cine-cdmx",
-        "source_id": "073ae02a61cb13a9a0d5b688",
-        "title": "El circo SUB",
-        "start": "2027-01-01T13:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56695&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "source_id": "02de127fb334cad7f6297be8",
+        "title": "EL GRAN DEBUT",
+        "start": "2027-01-22T21:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/el-gran-debut-1000000023",
+        "description": "Zona: Roma Sur",
         "runtime_minutes": null,
         "language": "",
         "format": "",
-        "status": "CANCELLED"
+        "status": "CONFIRMED"
       }
     },
     {
-      "uid": "bae002494455eb551bea30a6002305ab@mexico-city-cinema-calendar",
-      "fingerprint": "f81a117687f1d562c940957992de6aa0b549202979c7e6944b8308467cf410c8",
+      "uid": "7e3cdc2dff33a0d7dd4471346d31b74d@mexico-city-cinema-calendar",
+      "fingerprint": "c011b156e18075ddb81b3498515dbbc6728c0ba8665770fbd3fa59a11da6d2d4",
       "event": {
         "source": "hay-cine-cdmx",
-        "source_id": "dfbc86327d5127421bb74d28",
-        "title": "La eterna adolescente",
-        "start": "2027-01-01T13:40:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56691&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "source_id": "7408eab14900469596c2cb87",
+        "title": "LA PSICÓPATA [ VICTORIAN PSYCHO ]",
+        "start": "2027-01-22T17:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/la-psicopata-victorian-psycho-1000000013",
+        "description": "Zona: Roma Sur",
         "runtime_minutes": null,
         "language": "",
         "format": "",
-        "status": "CANCELLED"
+        "status": "CONFIRMED"
       }
     },
     {
-      "uid": "2f683e00ae83c6e1d1008eb3b3c9248e@mexico-city-cinema-calendar",
-      "fingerprint": "8713af658bcc00714a2431bce1632699bd2e1a8fbe4afd40ab25579e3c73197f",
+      "uid": "d4a83813fcd4e6c870ec1970b8a81f36@mexico-city-cinema-calendar",
+      "fingerprint": "ca7fe5f68a8f2895767939ae1258b938b3489e09cb24902c0574c870e2308dfa",
       "event": {
         "source": "hay-cine-cdmx",
-        "source_id": "4f0746098f965fabbf643cea",
-        "title": "La eterna adolescente",
-        "start": "2027-01-01T16:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57251&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
+        "source_id": "85076f78ceed24754008655f",
+        "title": "PUEDES VERLO TODO",
+        "start": "2027-01-22T14:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonalaromasur.ordenaboletos.com.mx/cine/puedes-verlo-todo-1000000003",
+        "description": "Zona: Roma Sur",
         "runtime_minutes": null,
         "language": "",
         "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "18eb6fee19c78f8943e759d25f5357c7@mexico-city-cinema-calendar",
-      "fingerprint": "f62f41c529b3a1e3629fabf4a040a68bfa97787af7ff52a2a175fef84bcb6295",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "676668b51654dabb055fce68",
-        "title": "La eterna adolescente",
-        "start": "2027-01-01T18:20:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57252&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "c32063c921d99f0ae8bf67813ef00eb9@mexico-city-cinema-calendar",
-      "fingerprint": "0f5f499f0f91a0d1e0211f45925fe2fb8a5025d53c7a14d681446be7bcc933a4",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "444185dfa099e52738a89a47",
-        "title": "La eterna adolescente",
-        "start": "2027-01-01T20:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57253&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "e7ffad943891f90f2db88ecc7c96662b@mexico-city-cinema-calendar",
-      "fingerprint": "655b6a081eeb2017c592361e8919b68d7816fefdaca26a83260b603f90afddcb",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "3e379ee71112ba56f032ce0a",
-        "title": "Las hijas del viento",
-        "start": "2027-01-01T14:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=57239&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "02367c06e45025d0141af86564ff1a19@mexico-city-cinema-calendar",
-      "fingerprint": "39e76c8f0e42f8bf3088f0d48164267d201ee7d7c348705e3300c1ab260f0016",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "ba55ca5524c76fb69666d011",
-        "title": "Look Back",
-        "start": "2027-01-01T13:10:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56693&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "8f2dc939dfd0723fa1f6202b12b32239@mexico-city-cinema-calendar",
-      "fingerprint": "914463bcdab1d31338e8641a3abd27dbd0ae59da351197ad24191610adb9ee3b",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "37cce610636e229485970fd5",
-        "title": "Mi robot y yo",
-        "start": "2027-01-01T13:30:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56688&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "3628f2dfe642439291013c32b4bc39f2@mexico-city-cinema-calendar",
-      "fingerprint": "bcab388464328730292b673c6318a5a1d8dad798d7404f284d90f87b31bc1f34",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "98103667639ac52d0664a780",
-        "title": "Palestina 36",
-        "start": "2027-01-01T13:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56685&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "8a59d7ad528df9d664a5c6c05a7b7a05@mexico-city-cinema-calendar",
-      "fingerprint": "f117cf7abcb8687a71d9e7bcbcae2fc5ad6349065c2f1632a45aca94280bddff",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "32245e7477d237684ae552d6",
-        "title": "Werwulf",
-        "start": "2027-01-01T13:00:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56696&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "c3faae3af9396743f32cdc403456a3b0@mexico-city-cinema-calendar",
-      "fingerprint": "5d6bfaedfaa5a5841d62db9312a349dc64b92eb80cb100af23f7d1697aeb36ce",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "3c8718af44b115c127e13633",
-        "title": "Las hijas del viento",
-        "start": "2027-01-01T12:50:00-06:00",
-        "venue": "Cineteca Nacional de las Artes",
-        "address": "Av. Río Churubusco 79, Country Club Churubusco, Coyoacán, CDMX",
-        "url": "https://rbvfcn.cinetecanacional.net/Ticketing/visSelectTickets.aspx?cinemacode=002&txtSessionId=56686&visLang=1",
-        "description": "Zona: Churubusco\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
+        "status": "CONFIRMED"
       }
     },
     {
       "uid": "1ba31b8b7308c573d5f1a726b812f317@mexico-city-cinema-calendar",
-      "fingerprint": "6e641c32a2eaad1ed82d2152b01c391147e7a3fb02c8a2fa9e74150c71a7b6b7",
+      "fingerprint": "b3053134ac338c51a14c28bfe9e6a9059cd4c7d41f8322af742b5d149e82ba3e",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "77bb94bdb494589e075910df",
@@ -16176,7 +14430,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/matine-infantil/los-tres-reyes-magos/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -16185,48 +14439,12 @@
     },
     {
       "uid": "58298f181e1c6e37943fa16405fae2dc@mexico-city-cinema-calendar",
-      "fingerprint": "bcb4c558cad965c1bea318e4ffd8705d2ea925c6cee2ab2ce8c4456b48283e31",
+      "fingerprint": "e2b95cfe6bbc15fc56f6acd2aea4661590a6804c747c84b990981a937a093059",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f550ec5ea51daa9b75702160",
         "title": "WERFWULF",
         "start": "2027-01-03T18:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonala.mx/movies/werfwulf/",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "3052eaab19793fd672bcaa210f2f80f8@mexico-city-cinema-calendar",
-      "fingerprint": "0e73de1819fb535dd2bec5963eb3811ba91ab7146cc56df552c502bf1a12cdcb",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "485d84a157f47b0ec49cc3bd",
-        "title": "WERFWULF",
-        "start": "2027-01-06T17:00:00-06:00",
-        "venue": "Cine Tonalá",
-        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
-        "url": "https://cinetonala.mx/movies/werfwulf/",
-        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
-        "runtime_minutes": null,
-        "language": "",
-        "format": "",
-        "status": "CANCELLED"
-      }
-    },
-    {
-      "uid": "94ba4ee8589d66ef3d1037de70eaec95@mexico-city-cinema-calendar",
-      "fingerprint": "73b779a9666460d0547f71f09c76b6292438384680ea96c101a8bca7139f6826",
-      "event": {
-        "source": "hay-cine-cdmx",
-        "source_id": "c17eb78626e4a561905c5895",
-        "title": "WERFWULF",
-        "start": "2027-01-02T21:00:00-06:00",
         "venue": "Cine Tonalá",
         "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
         "url": "https://cinetonala.mx/movies/werfwulf/",
@@ -16238,8 +14456,44 @@
       }
     },
     {
+      "uid": "3052eaab19793fd672bcaa210f2f80f8@mexico-city-cinema-calendar",
+      "fingerprint": "298e064687674d3de30797bd0deabf816eaa3b2aa1c375a990bf86c84c8a86f4",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "485d84a157f47b0ec49cc3bd",
+        "title": "WERFWULF",
+        "start": "2027-01-06T17:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
+      "uid": "94ba4ee8589d66ef3d1037de70eaec95@mexico-city-cinema-calendar",
+      "fingerprint": "88738e37f520eac685081b747d94802afaaa3b0a3c07a314cbaa3ec9febce344",
+      "event": {
+        "source": "hay-cine-cdmx",
+        "source_id": "c17eb78626e4a561905c5895",
+        "title": "WERFWULF",
+        "start": "2027-01-02T21:00:00-06:00",
+        "venue": "Cine Tonalá",
+        "address": "Tonalá 261, Roma Sur, Cuauhtémoc, CDMX",
+        "url": "https://cinetonala.mx/movies/werfwulf/",
+        "description": "Zona: Roma Sur\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "runtime_minutes": null,
+        "language": "",
+        "format": "",
+        "status": "CANCELLED"
+      }
+    },
+    {
       "uid": "a9b2a3feba4220738edc4b8de2d84e27@mexico-city-cinema-calendar",
-      "fingerprint": "8616065dbde2f3195a0cbeb291893bee99630fdd2905f35a5df7541c28ac5a7f",
+      "fingerprint": "abf978969f3ffa9708b19b9346a03d07677015b223afc9ca82e3d0a05bbcbd95",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "21a34dd149454e4e184f4784",
@@ -16248,7 +14502,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -16257,7 +14511,7 @@
     },
     {
       "uid": "61617a40478f2d7bc72dcb6dec0506b6@mexico-city-cinema-calendar",
-      "fingerprint": "eea007504e8c8db99d88878a2cb6d8d000f7905c6f0fc9e0c997eec58d09168f",
+      "fingerprint": "4a09562873c2014af0064e7756d82c603393a55d9456583127828abb331cd0fa",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f72c4a2cbe2d1499a0ca70bc",
@@ -16266,7 +14520,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -16275,7 +14529,7 @@
     },
     {
       "uid": "c3e40b064210f5a90482350963eb269a@mexico-city-cinema-calendar",
-      "fingerprint": "11f36b12d7e260297df1527df6daffea7c6dc760eee7f9763cb73a2acb61dae5",
+      "fingerprint": "f388872fb53b2251061c83965ecf7ce29dc2b8459f3f4825756af3ac82f79d6c",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "85ea990606b243e4c0c77d94",
@@ -16284,7 +14538,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -16293,7 +14547,7 @@
     },
     {
       "uid": "5e85380ecd18dc90e843b2433bead80c@mexico-city-cinema-calendar",
-      "fingerprint": "ea728e138f0152425d1c167538e054860990388840d4122e73dca449def10ff7",
+      "fingerprint": "ea9d18ee062b8fc00c18a7fd452107517a3b5e4409eaf30242d4702f78331343",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "5289f48f80034d015471808a",
@@ -16302,7 +14556,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -16311,7 +14565,7 @@
     },
     {
       "uid": "e5133140a94b5cc79464fdad6cc3ebac@mexico-city-cinema-calendar",
-      "fingerprint": "d262cbaa63397c425f4283e279b80653e9269ef5e27b052d8210b7f9f050e180",
+      "fingerprint": "ba29814a2ba128f111de746fa16791528de82c0ba424a84a1aa8d2510abfa4f8",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "f0b75c059abf931a9296369c",
@@ -16320,7 +14574,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -16329,7 +14583,7 @@
     },
     {
       "uid": "6cdb3c9b69acc1f5fa54836d8c11689f@mexico-city-cinema-calendar",
-      "fingerprint": "c8d4699a06a9de17e71fb1224a87410d2162760a07de6265a8f4323d4aff32d7",
+      "fingerprint": "f5c8d906bda1ffbb4160ae0d1a897973ae54b1e79935f0120ea7f88fe4683a1e",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "83ba0682fe8cd9418661bcad",
@@ -16338,7 +14592,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -16347,7 +14601,7 @@
     },
     {
       "uid": "8a75fd275784dc5811fe650aeb45a494@mexico-city-cinema-calendar",
-      "fingerprint": "f79e1f757b8238f90d74b13a43b6570421d16ea5e483ddfd87a34070f527930d",
+      "fingerprint": "548f869c9ee6fb55ffcd418d68043c4b7ec6215c0b953cf388dd79fb7919107d",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "98a76b18706a6a81846107bb",
@@ -16356,7 +14610,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -16365,7 +14619,7 @@
     },
     {
       "uid": "1eb2b08e4ca2dfadcbf1a5e5a7e5f12c@mexico-city-cinema-calendar",
-      "fingerprint": "b0f164af239d169629f51977c0d6fdf2f7b7881e8ace86b3415504bee7d5976e",
+      "fingerprint": "681727bb9857f4908281402453237bd43dd66a3142d56061247b4e903e5381a6",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "c82a219559f46e2345cbf8c5",
@@ -16374,7 +14628,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/cineastas-mexicanos-contemporaneos/rats/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
@@ -16383,7 +14637,7 @@
     },
     {
       "uid": "c3f87a7d7c61e20d55a2fc4e6dfe4388@mexico-city-cinema-calendar",
-      "fingerprint": "033c55085ede4b4021b750e98ae46976cfcdb56bb47af33697a7bba59daca697",
+      "fingerprint": "0b048d2511552e370e06d6788fec41a7de77e08fbcf7fba1b317e77b0d582254",
       "event": {
         "source": "hay-cine-cdmx",
         "source_id": "60216f0b38692982ccf5efbf",
@@ -16392,7 +14646,7 @@
         "venue": "Cinematógrafo del Chopo",
         "address": "Dr. Enrique González Martínez 10, Santa María la Ribera, Cuauhtémoc, CDMX",
         "url": "https://www.filmoteca.unam.mx/exhibiciones/estrenos/naza/",
-        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
+        "description": "Zona: Santa María la Ribera\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.\nRemoved from source schedule.",
         "runtime_minutes": null,
         "language": "",
         "format": "",
